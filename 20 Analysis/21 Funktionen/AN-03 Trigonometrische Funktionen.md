@@ -9,10 +9,10 @@ thema: "21 Funktionen"
 semester: "Q1"
 lk: nein
 lk_hinweis: ""
-status: transkribiert
-lernblatt: false
-uebungsblatt: false
-karteikarten: false
+status: fertig
+lernblatt: true
+uebungsblatt: true
+karteikarten: true
 quellen:
   - "[[Merkteil#Seite 7]]"
   - "[[Merkteil#Seite 8]]"
@@ -38,10 +38,10 @@ quellen:
 - [[GR-03 Goniometrische und Wurzelgleichungen]]
 
 ## Blätter
-- Lernblatt: _noch nicht erstellt_
-- Übungsblatt: _noch nicht erstellt_
-- Lösungen: _noch nicht erstellt_
-- Karteikarten: _noch nicht erstellt_
+- Lernblatt: [[AN-03 Trigonometrische Funktionen – Lernblatt]]
+- Übungsblatt: [[AN-03 Trigonometrische Funktionen – Übung]]
+- Lösungen: [[AN-03 Trigonometrische Funktionen – Lösungen]]
+- Karteikarten: [[AN-03 Trigonometrische Funktionen – Karteikarten]]
 
 ## Quellen in den Aufzeichnungen
 - [[Merkteil#Seite 7]] – Differenzieren trig. Funktionen: $f(x)=a\sin x\Rightarrow f'=a\cos x$; Produktregel $g(x)=x\sin x$ …

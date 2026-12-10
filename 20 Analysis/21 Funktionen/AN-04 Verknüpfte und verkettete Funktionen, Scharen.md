@@ -9,10 +9,10 @@ thema: "21 Funktionen"
 semester: "Q1"
 lk: teilweise
 lk_hinweis: "Scharen, beliebige Verkettung"
-status: transkribiert
-lernblatt: false
-uebungsblatt: false
-karteikarten: false
+status: fertig
+lernblatt: true
+uebungsblatt: true
+karteikarten: true
 quellen:
   - "[[Merkteil#Seite 21]]"
   - "[[Grundkursfunktionstypen#Seite 1]]"
@@ -30,10 +30,10 @@ quellen:
 - [[AN-09 Graph von f, f', F]]
 
 ## Blätter
-- Lernblatt: _noch nicht erstellt_
-- Übungsblatt: _noch nicht erstellt_
-- Lösungen: _noch nicht erstellt_
-- Karteikarten: _noch nicht erstellt_
+- Lernblatt: [[AN-04 Verknüpfte und verkettete Funktionen, Scharen – Lernblatt]]
+- Übungsblatt: [[AN-04 Verknüpfte und verkettete Funktionen, Scharen – Übung]]
+- Lösungen: [[AN-04 Verknüpfte und verkettete Funktionen, Scharen – Lösungen]]
+- Karteikarten: [[AN-04 Verknüpfte und verkettete Funktionen, Scharen – Karteikarten]]
 
 ## Quellen in den Aufzeichnungen
 - [[Merkteil#Seite 21]] – Funktionsscharen: Funktionen mit weiterer Variable a, Schreibweise $f_a$. Ortskurven beschreiben die Veränderu …

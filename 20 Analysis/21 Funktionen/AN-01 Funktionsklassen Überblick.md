@@ -9,10 +9,10 @@ thema: "21 Funktionen"
 semester: "Q1"
 lk: teilweise
 lk_hinweis: "ln, Wurzel, negative Exponenten"
-status: transkribiert
-lernblatt: false
-uebungsblatt: false
-karteikarten: false
+status: fertig
+lernblatt: true
+uebungsblatt: true
+karteikarten: true
 quellen:
   - "[[Merkteil#Seite 6]]"
   - "[[Merkteil#Seite 33]]"
@@ -41,10 +41,10 @@ quellen:
 - [[AN-03 Trigonometrische Funktionen]]
 
 ## Blätter
-- Lernblatt: _noch nicht erstellt_
-- Übungsblatt: _noch nicht erstellt_
-- Lösungen: _noch nicht erstellt_
-- Karteikarten: _noch nicht erstellt_
+- Lernblatt: [[AN-01 Funktionsklassen Überblick – Lernblatt]]
+- Übungsblatt: [[AN-01 Funktionsklassen Überblick – Übung]]
+- Lösungen: [[AN-01 Funktionsklassen Überblick – Lösungen]]
+- Karteikarten: [[AN-01 Funktionsklassen Überblick – Karteikarten]]
 
 ## Quellen in den Aufzeichnungen
 - [[Merkteil#Seite 6]] – Wurzelfunktion $f:\mathbb R^+\to\mathbb R$, $x\mapsto\sqrt x=x^{1/2}$ (Umkehrung von $x^2$), Wertetabelle 0…9 …

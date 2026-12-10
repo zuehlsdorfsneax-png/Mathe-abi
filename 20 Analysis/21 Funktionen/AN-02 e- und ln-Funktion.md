@@ -9,10 +9,10 @@ thema: "21 Funktionen"
 semester: "Q1"
 lk: teilweise
 lk_hinweis: "ln nur LK"
-status: transkribiert
-lernblatt: false
-uebungsblatt: false
-karteikarten: false
+status: fertig
+lernblatt: true
+uebungsblatt: true
+karteikarten: true
 quellen:
   - "[[Merkteil#Seite 3]]"
   - "[[Merkteil#Seite 4]]"
@@ -41,10 +41,10 @@ quellen:
 - [[AN-12 Stammfunktionen und Hauptsatz]]
 
 ## Blätter
-- Lernblatt: _noch nicht erstellt_
-- Übungsblatt: _noch nicht erstellt_
-- Lösungen: _noch nicht erstellt_
-- Karteikarten: _noch nicht erstellt_
+- Lernblatt: [[AN-02 e- und ln-Funktion – Lernblatt]]
+- Übungsblatt: [[AN-02 e- und ln-Funktion – Übung]]
+- Lösungen: [[AN-02 e- und ln-Funktion – Lösungen]]
+- Karteikarten: [[AN-02 e- und ln-Funktion – Karteikarten]]
 
 ## Quellen in den Aufzeichnungen
 - [[Merkteil#Seite 3]] – Analyse $f(x)=\ln(x)$: Nullstellen z. B. $\ln(2x+1)=0\Rightarrow x=0$; $\ln(x^2)=0\Rightarrow x^2=1$ …

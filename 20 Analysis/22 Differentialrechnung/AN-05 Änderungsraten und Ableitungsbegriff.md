@@ -9,10 +9,10 @@ thema: "22 Differentialrechnung"
 semester: "Q1"
 lk: teilweise
 lk_hinweis: "Grenzwert zur Ableitung nutzen"
-status: transkribiert
-lernblatt: false
-uebungsblatt: false
-karteikarten: false
+status: fertig
+lernblatt: true
+uebungsblatt: true
+karteikarten: true
 quellen:
   - "[[Aufgaben#Seite 25]]"
   - "[[Aufgaben#Seite 26]]"
@@ -37,10 +37,10 @@ quellen:
 - [[AN-11 Bestand und bestimmtes Integral]]
 
 ## Blätter
-- Lernblatt: _noch nicht erstellt_
-- Übungsblatt: _noch nicht erstellt_
-- Lösungen: _noch nicht erstellt_
-- Karteikarten: _noch nicht erstellt_
+- Lernblatt: [[AN-05 Änderungsraten und Ableitungsbegriff – Lernblatt]]
+- Übungsblatt: [[AN-05 Änderungsraten und Ableitungsbegriff – Übung]]
+- Lösungen: [[AN-05 Änderungsraten und Ableitungsbegriff – Lösungen]]
+- Karteikarten: [[AN-05 Änderungsraten und Ableitungsbegriff – Karteikarten]]
 
 ## Quellen in den Aufzeichnungen
 - [[Aufgaben#Seite 25]] – Ableitung von $f(x)=\tfrac12\cdot2^x$ an der Stelle 0 mit h-Methode: $\frac12\lim\frac{2^h-1}h$, Tabelle …
