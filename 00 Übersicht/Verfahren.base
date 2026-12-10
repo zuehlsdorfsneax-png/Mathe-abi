@@ -1,0 +1,33 @@
+filters:
+  and:
+    - 'typ == "verfahren"'
+formulas:
+  sachgebiet: 'if(id.startsWith("AG"), "Analytische Geometrie", if(id.startsWith("AN"), "Analysis", if(id.startsWith("GR"), "Grundlagen", "Stochastik")))'
+properties:
+  note.id:
+    displayName: ID
+  note.titel:
+    displayName: Verfahren
+  note.thema:
+    displayName: Thema
+  note.braucht:
+    displayName: braucht
+  note.pdf:
+    displayName: A4
+  formula.sachgebiet:
+    displayName: Sachgebiet
+views:
+  - type: table
+    name: Alle Verfahren
+    groupBy:
+      property: formula.sachgebiet
+      direction: ASC
+    sort:
+      - property: note.id
+        direction: ASC
+    order:
+      - note.id
+      - file.name
+      - note.thema
+      - note.braucht
+      - note.pdf

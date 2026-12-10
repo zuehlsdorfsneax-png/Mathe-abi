@@ -17,7 +17,8 @@ Louis will die Blätter **so visuell wie möglich** (siehe Abschnitt *Visuelle G
 | Ordner | Inhalt |
 | --- | --- |
 | `00 Übersicht/` | Start (mit `Fortschritt.base`), Themenlandkarte, Prüfungsformat, Operatoren, Anleitung |
-| `10 Grundlagen/` … `40 Stochastik/` | Themen-Notizen (`GR-`, `AN-`, `AG-`, `ST-`) und ihre Blätter |
+| `10 Grundlagen/` … `40 Stochastik/` | Je Sachgebiet eine `<Sachgebiet> – Übersicht.md`; je Thema ein eigener Ordner `<ID> <Titel>/` mit Themen-Notiz, Übung, Lösungen, Karteikarten und Unterordner `Verfahren/` |
+| `95 Archiv/` | Überholtes, z. B. `Alte Lernblätter/` (durch Verfahrens-Notizen ersetzt) |
 | `90 Nicht prüfungsrelevant/` | Aussortiertes, nicht gelöscht |
 | `91 Eingang/` | PDFs von Louis, **nie verändern oder umbenennen**. Große GoodNotes-Exporte liegen hier als verkleinerte Kopie (Seiten als JPEG, ca. 190 dpi); die Originale sind die ZIPs in den Projektdateien (`Mathe.zip`, `Mathe 2.zip`) |
 | `92 Transkripte/` | Ein Transkript pro PDF, gleicher Dateiname wie die PDF |
@@ -25,7 +26,7 @@ Louis will die Blätter **so visuell wie möglich** (siehe Abschnitt *Visuelle G
 | `99 Anhänge/` | Bilder; Name `<PDF-Name>-s<Seite>-<n>.png`. Unterordner `Skizzen/` (Excalidraw) und `Desmos-Cache/` (vom Plugin, nicht anfassen) |
 
 ## Dateinamen (verbindlich)
-Alle Blätter liegen im selben Ordner wie die Themen-Notiz:
+Alle Blätter liegen im Themen-Ordner `<ID> <Titel>/` neben der Themen-Notiz (alte Lernblätter im Archiv):
 - `AN-06 Ableitungsregeln.md` (Themen-Notiz, existiert schon, Name nie ändern)
 - `AN-06 Ableitungsregeln – Lernblatt.md`
 - `AN-06 Ableitungsregeln – Übung.md`
@@ -75,7 +76,7 @@ Nach dem Erstellen eines Blatts: in der Themen-Notiz `lernblatt`/`uebungsblatt`/
 **Karteikarten:** eigene Datei nach `Vorlage Karteikarten`, Tag in der ersten Zeile nach dem Frontmatter: `#karteikarten/grundlagen`, `#karteikarten/analysis`, `#karteikarten/geometrie` oder `#karteikarten/stochastik` (ein Stapel je Sachgebiet). 8–15 Karten aus den Merksätzen und Formeln des Lernblatts. Einzeilig `Frage::Antwort`, mehrzeilig Frage, Zeile mit `?`, Antwort. LaTeX in Karten ist erlaubt. Keine `==Markierungen==` als Lückentext (abgeschaltet). Das Plugin schreibt Wiederholungsdaten als `<!--SR:...-->` in die Datei: diese Kommentare nie löschen oder ändern.
 
 ## Verfahrens-Notizen (seit 2026-12-10, Louis' Wunsch)
-- Ein Verfahren = eine Notiz in `<Unterordner>/Verfahren/`, z. B. `AG-10a Abstand mit Hesse.md` (`typ: verfahren`, `braucht:` Wikilinks, Abschnitt *Weiter mit*), daneben das A4-PDF gleichen Namens im Layout „Verfahren – Schritt für Schritt“ (eine Seite).
+- Ein Verfahren = eine Notiz in `<Themen-Ordner>/Verfahren/`, z. B. `AG-10a Abstand mit Hesse.md` (`typ: verfahren`, `braucht:` Wikilinks, Abschnitte *Weiter mit* und *Siehe auch*), daneben das A4-PDF gleichen Namens im Layout „Verfahren – Schritt für Schritt“ (eine Seite).
 - Nur Louis' eigene Inhalte, keine *(Ergänzung)*-Teile. Die Themen-Notiz listet ihre Verfahren zwischen `<!-- verfahren:start -->` und `<!-- verfahren:end -->`.
 - Erzeugt aus den Lernblatt-Dateien mit dem Generator in den Projektdateien (`lernblaetter-pdf/_generator/`).
 
