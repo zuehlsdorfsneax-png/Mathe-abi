@@ -9,10 +9,10 @@ thema: "22 Differentialrechnung"
 semester: "Q1"
 lk: nein
 lk_hinweis: ""
-status: transkribiert
-lernblatt: false
-uebungsblatt: false
-karteikarten: false
+status: fertig
+lernblatt: true
+uebungsblatt: true
+karteikarten: true
 quellen:
   - "[[Merkteil#Seite 16]]"
   - "[[Merkteil#Seite 17]]"
@@ -31,10 +31,10 @@ quellen:
 - [[AN-05 Änderungsraten und Ableitungsbegriff]]
 
 ## Blätter
-- Lernblatt: _noch nicht erstellt_
-- Übungsblatt: _noch nicht erstellt_
-- Lösungen: _noch nicht erstellt_
-- Karteikarten: _noch nicht erstellt_
+- Lernblatt: [[AN-10 Tangenten, Normalen, Schnittwinkel – Lernblatt]]
+- Übungsblatt: [[AN-10 Tangenten, Normalen, Schnittwinkel – Übung]]
+- Lösungen: [[AN-10 Tangenten, Normalen, Schnittwinkel – Lösungen]]
+- Karteikarten: [[AN-10 Tangenten, Normalen, Schnittwinkel – Karteikarten]]
 
 ## Quellen in den Aufzeichnungen
 - [[Merkteil#Seite 16]] – Erinnerung e-Funktion: $f'(x)=\lim_{h\to0}\frac{e^{x+h}-e^x}{h}=e^x$; Kettenregel $g(x)=e^{2x^2}$ …

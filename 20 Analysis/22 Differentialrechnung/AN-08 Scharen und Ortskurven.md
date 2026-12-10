@@ -9,10 +9,10 @@ thema: "22 Differentialrechnung"
 semester: "Q1"
 lk: ja
 lk_hinweis: ""
-status: transkribiert
-lernblatt: false
-uebungsblatt: false
-karteikarten: false
+status: fertig
+lernblatt: true
+uebungsblatt: true
+karteikarten: true
 quellen:
   - "[[Merkteil#Seite 17]]"
   - "[[Merkteil#Seite 18]]"
@@ -34,10 +34,10 @@ quellen:
 - [[AN-07 Kurvendiskussion]]
 
 ## Blätter
-- Lernblatt: _noch nicht erstellt_
-- Übungsblatt: _noch nicht erstellt_
-- Lösungen: _noch nicht erstellt_
-- Karteikarten: _noch nicht erstellt_
+- Lernblatt: [[AN-08 Scharen und Ortskurven – Lernblatt]]
+- Übungsblatt: [[AN-08 Scharen und Ortskurven – Übung]]
+- Lösungen: [[AN-08 Scharen und Ortskurven – Lösungen]]
+- Karteikarten: [[AN-08 Scharen und Ortskurven – Karteikarten]]
 
 ## Quellen in den Aufzeichnungen
 - [[Merkteil#Seite 17]] – Merkkästen (gelb): Tangente an Punkt: gesuchte Stelle x in $f'$ → m; x in f → y; in $y=mx+n$ einsetzen, n alle …

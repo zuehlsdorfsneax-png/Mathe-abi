@@ -9,10 +9,10 @@ thema: "22 Differentialrechnung"
 semester: "Q1/Q2"
 lk: nein
 lk_hinweis: ""
-status: transkribiert
-lernblatt: false
-uebungsblatt: false
-karteikarten: false
+status: fertig
+lernblatt: true
+uebungsblatt: true
+karteikarten: true
 quellen:
   - "[[Merkteil#Seite 16]]"
   - "[[Aufgaben#Seite 6]]"
@@ -31,10 +31,10 @@ quellen:
 - [[AN-13 Flächenberechnung]]
 
 ## Blätter
-- Lernblatt: _noch nicht erstellt_
-- Übungsblatt: _noch nicht erstellt_
-- Lösungen: _noch nicht erstellt_
-- Karteikarten: _noch nicht erstellt_
+- Lernblatt: [[AN-09 Graph von f, f', F – Lernblatt]]
+- Übungsblatt: [[AN-09 Graph von f, f', F – Übung]]
+- Lösungen: [[AN-09 Graph von f, f', F – Lösungen]]
+- Karteikarten: [[AN-09 Graph von f, f', F – Karteikarten]]
 
 ## Quellen in den Aufzeichnungen
 - [[Merkteil#Seite 16]] – Erinnerung e-Funktion: $f'(x)=\lim_{h\to0}\frac{e^{x+h}-e^x}{h}=e^x$; Kettenregel $g(x)=e^{2x^2}$ …
