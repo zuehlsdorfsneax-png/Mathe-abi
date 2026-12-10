@@ -9,10 +9,10 @@ thema: "22 Differentialrechnung"
 semester: "Q1"
 lk: teilweise
 lk_hinweis: "Kettenregel allgemein; GK nur lineare/quadratische innere Funktion"
-status: transkribiert
-lernblatt: false
-uebungsblatt: false
-karteikarten: false
+status: fertig
+lernblatt: true
+uebungsblatt: true
+karteikarten: true
 quellen:
   - "[[Merkteil#Seite 7]]"
   - "[[Merkteil#Seite 8]]"
@@ -42,10 +42,10 @@ quellen:
 - [[AN-11 Bestand und bestimmtes Integral]]
 
 ## Blätter
-- Lernblatt: _noch nicht erstellt_
-- Übungsblatt: _noch nicht erstellt_
-- Lösungen: _noch nicht erstellt_
-- Karteikarten: _noch nicht erstellt_
+- Lernblatt: [[AN-06 Ableitungsregeln – Lernblatt]]
+- Übungsblatt: [[AN-06 Ableitungsregeln – Übung]]
+- Lösungen: [[AN-06 Ableitungsregeln – Lösungen]]
+- Karteikarten: [[AN-06 Ableitungsregeln – Karteikarten]]
 
 ## Quellen in den Aufzeichnungen
 - [[Merkteil#Seite 7]] – Differenzieren trig. Funktionen: $f(x)=a\sin x\Rightarrow f'=a\cos x$; Produktregel $g(x)=x\sin x$ …
