@@ -28,6 +28,11 @@ quellen:
 ## Verwandte Themen
 - [[ST-05 Vierfeldertafel und bedingte Wahrscheinlichkeit]]
 
+<!-- verfahren:start -->
+## Verfahren (je ein A4-Blatt)
+- [[ST-02 Verkürztes Baumdiagramm]] · [[ST-02 Verkürztes Baumdiagramm.pdf|A4]]
+<!-- verfahren:end -->
+
 ## Blätter
 - Lernblatt: [[ST-02 Baumdiagramme und Pfadregeln – Lernblatt]]
 - Übungsblatt: [[ST-02 Baumdiagramme und Pfadregeln – Übung]]

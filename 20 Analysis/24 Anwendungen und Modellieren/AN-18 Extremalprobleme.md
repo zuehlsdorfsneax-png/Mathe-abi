@@ -27,6 +27,11 @@ quellen:
 ## Verwandte Themen
 - [[AN-07 Kurvendiskussion]]
 
+<!-- verfahren:start -->
+## Verfahren (je ein A4-Blatt)
+- [[AN-18 Extremalproblem lösen]] · [[AN-18 Extremalproblem lösen.pdf|A4]]
+<!-- verfahren:end -->
+
 ## Blätter
 - Lernblatt: [[AN-18 Extremalprobleme – Lernblatt]]
 - Übungsblatt: [[AN-18 Extremalprobleme – Übung]]

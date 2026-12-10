@@ -37,6 +37,13 @@ quellen:
 ## Verwandte Themen
 - [[GR-03 Goniometrische und Wurzelgleichungen]]
 
+<!-- verfahren:start -->
+## Verfahren (je ein A4-Blatt)
+- [[AN-03a Sinus – Eigenschaften aus dem Term]] · [[AN-03a Sinus – Eigenschaften aus dem Term.pdf|A4]]
+- [[AN-03b Sinus – Funktionsterm aus dem Graphen]] · [[AN-03b Sinus – Funktionsterm aus dem Graphen.pdf|A4]]
+- [[AN-03c Sinus – Nullstellen und Extrema]] · [[AN-03c Sinus – Nullstellen und Extrema.pdf|A4]]
+<!-- verfahren:end -->
+
 ## Blätter
 - Lernblatt: [[AN-03 Trigonometrische Funktionen – Lernblatt]]
 - Übungsblatt: [[AN-03 Trigonometrische Funktionen – Übung]]

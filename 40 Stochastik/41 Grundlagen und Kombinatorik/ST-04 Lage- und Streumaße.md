@@ -32,6 +32,12 @@ quellen:
 ## Verwandte Themen
 - [[ST-07 Zufallsgrößen]]
 
+<!-- verfahren:start -->
+## Verfahren (je ein A4-Blatt)
+- [[ST-04a Lage- und Streumaße einer Liste]] · [[ST-04a Lage- und Streumaße einer Liste.pdf|A4]]
+- [[ST-04b Boxplot]] · [[ST-04b Boxplot.pdf|A4]]
+<!-- verfahren:end -->
+
 ## Blätter
 - Lernblatt: [[ST-04 Lage- und Streumaße – Lernblatt]]
 - Übungsblatt: [[ST-04 Lage- und Streumaße – Übung]]

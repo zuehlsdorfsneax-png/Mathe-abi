@@ -36,6 +36,13 @@ quellen:
 ## Verwandte Themen
 - [[AN-11 Bestand und bestimmtes Integral]]
 
+<!-- verfahren:start -->
+## Verfahren (je ein A4-Blatt)
+- [[AN-05a Mittlere Änderungsrate]] · [[AN-05a Mittlere Änderungsrate.pdf|A4]]
+- [[AN-05b Lokale Änderungsrate mit der h-Methode]] · [[AN-05b Lokale Änderungsrate mit der h-Methode.pdf|A4]]
+- [[AN-05c Lokale Rate näherungsweise]] · [[AN-05c Lokale Rate näherungsweise.pdf|A4]]
+<!-- verfahren:end -->
+
 ## Blätter
 - Lernblatt: [[AN-05 Änderungsraten und Ableitungsbegriff – Lernblatt]]
 - Übungsblatt: [[AN-05 Änderungsraten und Ableitungsbegriff – Übung]]

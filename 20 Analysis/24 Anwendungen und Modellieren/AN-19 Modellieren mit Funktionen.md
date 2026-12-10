@@ -31,6 +31,13 @@ quellen:
 - [[AN-02 e- und ln-Funktion]]
 - [[AN-11 Bestand und bestimmtes Integral]]
 
+<!-- verfahren:start -->
+## Verfahren (je ein A4-Blatt)
+- [[AN-19a Sachaufgabe lösen]] · [[AN-19a Sachaufgabe lösen.pdf|A4]]
+- [[AN-19b Stärkste Änderung]] · [[AN-19b Stärkste Änderung.pdf|A4]]
+- [[AN-19c Modell mit e-Funktion]] · [[AN-19c Modell mit e-Funktion.pdf|A4]]
+<!-- verfahren:end -->
+
 ## Blätter
 - Lernblatt: [[AN-19 Modellieren mit Funktionen – Lernblatt]]
 - Übungsblatt: [[AN-19 Modellieren mit Funktionen – Übung]]

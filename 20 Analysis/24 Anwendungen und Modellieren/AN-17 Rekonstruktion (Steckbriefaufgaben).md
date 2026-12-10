@@ -33,6 +33,13 @@ quellen:
 - [[GR-04 Lineare Gleichungssysteme (Gauß)]]
 - [[AN-07 Kurvendiskussion]]
 
+<!-- verfahren:start -->
+## Verfahren (je ein A4-Blatt)
+- [[AN-17a Steckbrief – Funktion 3. Grades]] · [[AN-17a Steckbrief – Funktion 3. Grades.pdf|A4]]
+- [[AN-17b Parabel durch drei Punkte]] · [[AN-17b Parabel durch drei Punkte.pdf|A4]]
+- [[AN-17c Steckbrief mit Symmetrie]] · [[AN-17c Steckbrief mit Symmetrie.pdf|A4]]
+<!-- verfahren:end -->
+
 ## Blätter
 - Lernblatt: [[AN-17 Rekonstruktion (Steckbriefaufgaben) – Lernblatt]]
 - Übungsblatt: [[AN-17 Rekonstruktion (Steckbriefaufgaben) – Übung]]

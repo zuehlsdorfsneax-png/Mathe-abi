@@ -4,7 +4,7 @@ id: AG-06c
 titel: "Schnittgerade zweier Ebenen"
 aliases: [AG-06c]
 thema: "[[AG-06 Lagebeziehungen mit Ebenen]]"
-braucht: ["[[AG-05c Parameterform in Koordinatenform]]", "[[GR-04 Lineare Gleichungssysteme (Gauß)]]"]
+braucht: ["[[AG-05c Parameterform in Koordinatenform]]", "[[GR-04a LGS mit drei Variablen (Gauß)]]"]
 pdf: "[[AG-06c Schnittgerade zweier Ebenen.pdf]]"
 tags: [verfahren/geometrie]
 ---
@@ -13,7 +13,7 @@ tags: [verfahren/geometrie]
 
 *Ohne Herleitung: was du anwendest, was du dafür brauchst, was du machst.* · Thema: [[AG-06 Lagebeziehungen mit Ebenen]] · A4-Blatt: [[AG-06c Schnittgerade zweier Ebenen.pdf|PDF]]
 
-**braucht:** [[AG-05c Parameterform in Koordinatenform]] · [[GR-04 Lineare Gleichungssysteme (Gauß)]]
+**braucht:** [[AG-05c Parameterform in Koordinatenform]] · [[GR-04a LGS mit drei Variablen (Gauß)]]
 
 ![[skizze-schnittgerade.svg|300]]
 

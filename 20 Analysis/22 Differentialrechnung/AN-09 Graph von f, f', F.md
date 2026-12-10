@@ -30,6 +30,13 @@ quellen:
 - [[AN-06 Ableitungsregeln]]
 - [[AN-13 Flächenberechnung]]
 
+<!-- verfahren:start -->
+## Verfahren (je ein A4-Blatt)
+- [[AN-09a Vom Graphen von f zum Graphen von f′]] · [[AN-09a Vom Graphen von f zum Graphen von f′.pdf|A4]]
+- [[AN-09b Vom Graphen von f′ zurück zu f]] · [[AN-09b Vom Graphen von f′ zurück zu f.pdf|A4]]
+- [[AN-09c Stammfunktion F aus dem Graphen von f]] · [[AN-09c Stammfunktion F aus dem Graphen von f.pdf|A4]]
+<!-- verfahren:end -->
+
 ## Blätter
 - Lernblatt: [[AN-09 Graph von f, f', F – Lernblatt]]
 - Übungsblatt: [[AN-09 Graph von f, f', F – Übung]]

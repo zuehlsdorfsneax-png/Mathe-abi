@@ -27,6 +27,12 @@ quellen:
 ## Verwandte Themen
 - [[AN-02 e- und ln-Funktion]]
 
+<!-- verfahren:start -->
+## Verfahren (je ein A4-Blatt)
+- [[GR-05a Umkehrfunktion berechnen]] · [[GR-05a Umkehrfunktion berechnen.pdf|A4]]
+- [[GR-05b Umkehrfunktion von Exponentialfunktionen]] · [[GR-05b Umkehrfunktion von Exponentialfunktionen.pdf|A4]]
+<!-- verfahren:end -->
+
 ## Blätter
 - Lernblatt: [[GR-05 Umkehrfunktionen – Lernblatt]]
 - Übungsblatt: [[GR-05 Umkehrfunktionen – Übung]]

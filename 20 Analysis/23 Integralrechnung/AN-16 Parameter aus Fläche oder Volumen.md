@@ -29,6 +29,12 @@ quellen:
 - [[AN-13 Flächenberechnung]]
 - [[AN-15 Rotationskörper]]
 
+<!-- verfahren:start -->
+## Verfahren (je ein A4-Blatt)
+- [[AN-16a Parameter in der Funktion]] · [[AN-16a Parameter in der Funktion.pdf|A4]]
+- [[AN-16b Grenze gesucht]] · [[AN-16b Grenze gesucht.pdf|A4]]
+<!-- verfahren:end -->
+
 ## Blätter
 - Lernblatt: [[AN-16 Parameter aus Fläche oder Volumen – Lernblatt]]
 - Übungsblatt: [[AN-16 Parameter aus Fläche oder Volumen – Übung]]

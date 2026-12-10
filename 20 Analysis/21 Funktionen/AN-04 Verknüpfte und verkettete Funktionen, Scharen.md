@@ -29,6 +29,12 @@ quellen:
 - [[AN-08 Scharen und Ortskurven]]
 - [[AN-09 Graph von f, f', F]]
 
+<!-- verfahren:start -->
+## Verfahren (je ein A4-Blatt)
+- [[AN-04a Funktionsschar untersuchen]] · [[AN-04a Funktionsschar untersuchen.pdf|A4]]
+- [[AN-04b Bestimmtes Mitglied der Schar finden]] · [[AN-04b Bestimmtes Mitglied der Schar finden.pdf|A4]]
+<!-- verfahren:end -->
+
 ## Blätter
 - Lernblatt: [[AN-04 Verknüpfte und verkettete Funktionen, Scharen – Lernblatt]]
 - Übungsblatt: [[AN-04 Verknüpfte und verkettete Funktionen, Scharen – Übung]]

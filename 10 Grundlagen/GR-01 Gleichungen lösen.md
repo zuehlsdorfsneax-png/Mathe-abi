@@ -36,6 +36,13 @@ quellen:
 - [[AN-07 Kurvendiskussion]]
 - [[AN-17 Rekonstruktion (Steckbriefaufgaben)]]
 
+<!-- verfahren:start -->
+## Verfahren (je ein A4-Blatt)
+- [[GR-01a pq-Formel]] · [[GR-01a pq-Formel.pdf|A4]]
+- [[GR-01b Ausklammern und Nullprodukt]] · [[GR-01b Ausklammern und Nullprodukt.pdf|A4]]
+- [[GR-01c Polynomdivision]] · [[GR-01c Polynomdivision.pdf|A4]]
+<!-- verfahren:end -->
+
 ## Blätter
 - Lernblatt: [[GR-01 Gleichungen lösen – Lernblatt]]
 - Übungsblatt: [[GR-01 Gleichungen lösen – Übung]]

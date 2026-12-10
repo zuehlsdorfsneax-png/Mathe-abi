@@ -31,6 +31,12 @@ quellen:
 ## Verwandte Themen
 - [[AN-12 Stammfunktionen und Hauptsatz]]
 
+<!-- verfahren:start -->
+## Verfahren (je ein A4-Blatt)
+- [[AN-13a Fläche zwischen Graph und x-Achse]] · [[AN-13a Fläche zwischen Graph und x-Achse.pdf|A4]]
+- [[AN-13b Fläche zwischen zwei Graphen]] · [[AN-13b Fläche zwischen zwei Graphen.pdf|A4]]
+<!-- verfahren:end -->
+
 ## Blätter
 - Lernblatt: [[AN-13 Flächenberechnung – Lernblatt]]
 - Übungsblatt: [[AN-13 Flächenberechnung – Übung]]

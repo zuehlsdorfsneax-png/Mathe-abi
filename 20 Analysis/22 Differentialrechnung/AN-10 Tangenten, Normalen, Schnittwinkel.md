@@ -30,6 +30,12 @@ quellen:
 ## Verwandte Themen
 - [[AN-05 Änderungsraten und Ableitungsbegriff]]
 
+<!-- verfahren:start -->
+## Verfahren (je ein A4-Blatt)
+- [[AN-10a Tangente an einer Stelle]] · [[AN-10a Tangente an einer Stelle.pdf|A4]]
+- [[AN-10b Steigungs- und Schnittwinkel]] · [[AN-10b Steigungs- und Schnittwinkel.pdf|A4]]
+<!-- verfahren:end -->
+
 ## Blätter
 - Lernblatt: [[AN-10 Tangenten, Normalen, Schnittwinkel – Lernblatt]]
 - Übungsblatt: [[AN-10 Tangenten, Normalen, Schnittwinkel – Übung]]

@@ -4,7 +4,7 @@ id: AG-04b
 titel: "Lage zweier Geraden und Schnittpunkt"
 aliases: [AG-04b]
 thema: "[[AG-04 Geraden]]"
-braucht: ["[[AG-04a Geradengleichung und Punktprobe]]", "[[AG-03a Kollinearität und drei Punkte auf einer Geraden]]", "[[GR-04 Lineare Gleichungssysteme (Gauß)]]"]
+braucht: ["[[AG-04a Geradengleichung und Punktprobe]]", "[[AG-03a Kollinearität und drei Punkte auf einer Geraden]]", "[[GR-04a LGS mit drei Variablen (Gauß)]]"]
 pdf: "[[AG-04b Lage zweier Geraden und Schnittpunkt.pdf]]"
 tags: [verfahren/geometrie]
 ---
@@ -13,7 +13,7 @@ tags: [verfahren/geometrie]
 
 *Ohne Herleitung: was du anwendest, was du dafür brauchst, was du machst.* · Thema: [[AG-04 Geraden]] · A4-Blatt: [[AG-04b Lage zweier Geraden und Schnittpunkt.pdf|PDF]]
 
-**braucht:** [[AG-04a Geradengleichung und Punktprobe]] · [[AG-03a Kollinearität und drei Punkte auf einer Geraden]] · [[GR-04 Lineare Gleichungssysteme (Gauß)]]
+**braucht:** [[AG-04a Geradengleichung und Punktprobe]] · [[AG-03a Kollinearität und drei Punkte auf einer Geraden]] · [[GR-04a LGS mit drei Variablen (Gauß)]]
 
 ![[Merk-s20-1.png|300]]
 *Merkheft S. 20*

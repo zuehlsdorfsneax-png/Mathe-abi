@@ -35,6 +35,13 @@ quellen:
 - [[AN-06 Ableitungsregeln]]
 - [[AN-08 Scharen und Ortskurven]]
 
+<!-- verfahren:start -->
+## Verfahren (je ein A4-Blatt)
+- [[AN-07a Extrempunkte]] · [[AN-07a Extrempunkte.pdf|A4]]
+- [[AN-07b Wendepunkte]] · [[AN-07b Wendepunkte.pdf|A4]]
+- [[AN-07c Nullstellen und Symmetrie]] · [[AN-07c Nullstellen und Symmetrie.pdf|A4]]
+<!-- verfahren:end -->
+
 ## Blätter
 - Lernblatt: [[AN-07 Kurvendiskussion – Lernblatt]]
 - Übungsblatt: [[AN-07 Kurvendiskussion – Übung]]

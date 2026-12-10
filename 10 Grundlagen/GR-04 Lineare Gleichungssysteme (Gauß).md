@@ -40,6 +40,12 @@ quellen:
 - [[AG-04 Geraden]]
 - [[AG-06 Lagebeziehungen mit Ebenen]]
 
+<!-- verfahren:start -->
+## Verfahren (je ein A4-Blatt)
+- [[GR-04a LGS mit drei Variablen (Gauß)]] · [[GR-04a LGS mit drei Variablen (Gauß).pdf|A4]]
+- [[GR-04b LGS mit zwei Variablen]] · [[GR-04b LGS mit zwei Variablen.pdf|A4]]
+<!-- verfahren:end -->
+
 ## Blätter
 - Lernblatt: [[GR-04 Lineare Gleichungssysteme (Gauß) – Lernblatt]]
 - Übungsblatt: [[GR-04 Lineare Gleichungssysteme (Gauß) – Übung]]

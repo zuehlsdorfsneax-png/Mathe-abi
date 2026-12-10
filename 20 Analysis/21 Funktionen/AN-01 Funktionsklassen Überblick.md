@@ -40,6 +40,13 @@ quellen:
 - [[AN-02 e- und ln-Funktion]]
 - [[AN-03 Trigonometrische Funktionen]]
 
+<!-- verfahren:start -->
+## Verfahren (je ein A4-Blatt)
+- [[AN-01a Parabel – Scheitelpunktform und Nullstellen]] · [[AN-01a Parabel – Scheitelpunktform und Nullstellen.pdf|A4]]
+- [[AN-01b Exponentialfunktion aus zwei Punkten]] · [[AN-01b Exponentialfunktion aus zwei Punkten.pdf|A4]]
+- [[AN-01c Ganzrationale Funktion – Grad und Verlauf]] · [[AN-01c Ganzrationale Funktion – Grad und Verlauf.pdf|A4]]
+<!-- verfahren:end -->
+
 ## Blätter
 - Lernblatt: [[AN-01 Funktionsklassen Überblick – Lernblatt]]
 - Übungsblatt: [[AN-01 Funktionsklassen Überblick – Übung]]

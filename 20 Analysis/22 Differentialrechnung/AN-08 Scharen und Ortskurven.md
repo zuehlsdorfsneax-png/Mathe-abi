@@ -33,6 +33,12 @@ quellen:
 - [[AN-04 Verknüpfte und verkettete Funktionen, Scharen]]
 - [[AN-07 Kurvendiskussion]]
 
+<!-- verfahren:start -->
+## Verfahren (je ein A4-Blatt)
+- [[AN-08a Ortskurve der Wendepunkte]] · [[AN-08a Ortskurve der Wendepunkte.pdf|A4]]
+- [[AN-08b Ortskurve der Extrempunkte]] · [[AN-08b Ortskurve der Extrempunkte.pdf|A4]]
+<!-- verfahren:end -->
+
 ## Blätter
 - Lernblatt: [[AN-08 Scharen und Ortskurven – Lernblatt]]
 - Übungsblatt: [[AN-08 Scharen und Ortskurven – Übung]]

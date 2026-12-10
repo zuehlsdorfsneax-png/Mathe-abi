@@ -28,6 +28,12 @@ quellen:
 ## Verwandte Themen
 - [[AN-13 Flächenberechnung]]
 
+<!-- verfahren:start -->
+## Verfahren (je ein A4-Blatt)
+- [[AN-15a Volumen eines Rotationskörpers]] · [[AN-15a Volumen eines Rotationskörpers.pdf|A4]]
+- [[AN-15b Rotationskörper mit e-Funktion]] · [[AN-15b Rotationskörper mit e-Funktion.pdf|A4]]
+<!-- verfahren:end -->
+
 ## Blätter
 - Lernblatt: [[AN-15 Rotationskörper – Lernblatt]]
 - Übungsblatt: [[AN-15 Rotationskörper – Übung]]
