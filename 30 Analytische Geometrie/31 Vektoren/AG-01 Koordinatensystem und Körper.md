@@ -9,11 +9,16 @@ thema: "31 Vektoren"
 semester: "Q3"
 lk: nein
 lk_hinweis: ""
-status: offen
+status: transkribiert
 lernblatt: false
 uebungsblatt: false
 karteikarten: false
-quellen: []
+quellen:
+  - "[[Merk#Seite 1]]"
+  - "[[Merk#Seite 3]]"
+  - "[[Merk#Seite 5]]"
+  - "[[Merk#Seite 6]]"
+  - "[[Merk#Seite 30]]"
 ---
 
 # AG-01 Koordinatensystem und Körper
@@ -33,7 +38,11 @@ quellen: []
 - Karteikarten: _noch nicht erstellt_
 
 ## Quellen in den Aufzeichnungen
-_Noch keine Seiten zugeordnet._
+- [[Merk#Seite 1]] – Punkte im dreidimensionalen Raum
+- [[Merk#Seite 3]] – Punkte im dreidimensionalen Raum (Reinschrift von Seite 1)
+- [[Merk#Seite 5]] – Koordinatenachsen und Koordinatenebenen im dreidimensionalen Raum
+- [[Merk#Seite 6]] – Eingefügte Grafik: Koordinatensystem ($x/x_1$ orange, $y/x_2$ blau, $z/x_3$ grün) mit grün markierter $x_1x_2$ …
+- [[Merk#Seite 30]] – Ebenen im dreidimensionalen Raum
 
 ## Lücken und offene Fragen
 - 

@@ -9,11 +9,13 @@ thema: "41 Grundlagen und Kombinatorik"
 semester: "EP/Q2"
 lk: nein
 lk_hinweis: ""
-status: offen
+status: transkribiert
 lernblatt: false
 uebungsblatt: false
 karteikarten: false
-quellen: []
+quellen:
+  - "[[Merkteil#Seite 34]]"
+  - "[[Merkteil#Seite 35]]"
 ---
 
 # ST-03 Kombinatorik und Urnenmodelle
@@ -33,7 +35,8 @@ quellen: []
 - Karteikarten: _noch nicht erstellt_
 
 ## Quellen in den Aufzeichnungen
-_Noch keine Seiten zugeordnet._
+- [[Merkteil#Seite 34]] – Urnenmodelle (Tabelle Formel/Erklärung): mit Zurücklegen, mit Reihenfolge $n^k$; mit Zurücklegen, ohne Reihenf …
+- [[Merkteil#Seite 35]] – Fakultät $n!=n\cdot(n-1)\cdots1$, $0!=1$; $5!=120$, $3!=6$. Binomialkoeffizient …
 
 ## Lücken und offene Fragen
 - 

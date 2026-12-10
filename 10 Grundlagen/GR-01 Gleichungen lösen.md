@@ -9,11 +9,20 @@ thema: "10 Grundlagen"
 semester: "EP"
 lk: nein
 lk_hinweis: ""
-status: offen
+status: transkribiert
 lernblatt: false
 uebungsblatt: false
 karteikarten: false
-quellen: []
+quellen:
+  - "[[Merkteil#Seite 50]]"
+  - "[[Merkteil#Seite 51]]"
+  - "[[Merkteil#Seite 52]]"
+  - "[[Merkteil#Seite 53]]"
+  - "[[Merkteil#Seite 54]]"
+  - "[[Merkteil#Seite 58]]"
+  - "[[Merkteil#Seite 59]]"
+  - "[[Aufgaben#Seite 27]]"
+  - "[[Aufgaben#Seite 30]]"
 ---
 
 # GR-01 Gleichungen lösen
@@ -34,7 +43,15 @@ quellen: []
 - Karteikarten: _noch nicht erstellt_
 
 ## Quellen in den Aufzeichnungen
-_Noch keine Seiten zugeordnet._
+- [[Merkteil#Seite 50]] – Umwandlung Normalform → Scheitelpunktform (quadratische Ergänzung, eingeklebt): $y=x^2+8x-4=(x+4)^2-20$ …
+- [[Merkteil#Seite 51]] – Faktorisierung quadratischer Funktionen: Funktion mit 2 Nullstellen ist durch Nullstellen und a bestimmt …
+- [[Merkteil#Seite 52]] – Quadratische Ergänzung mit Faktor: $2x^2-4x-2=2((x-1)^2-2)=2(x-1)^2-4$, Probe mit binomischer Formel …
+- [[Merkteil#Seite 53]] – Berechnung des Streckungsfaktors: Scheitelpunktform $f(x)=a(x-x_s)^2+y_s$, Punkt einsetzen, nach a auflösen. B …
+- [[Merkteil#Seite 54]] – p-q-Formel: $x^2+px+q=0\Rightarrow x_{1,2}=-\tfrac p2\pm\sqrt{(\tfrac p2)^2-q}$; vorher durch a teilen. Beispi …
+- [[Merkteil#Seite 58]] – Öffnung der Parabel $f(x)=ax^2+c$: $a<0$ nach unten, $a>0$ nach oben offen; Beispiel $x^2-1$.
+- [[Merkteil#Seite 59]] – Nullstellen berechnen: $f(x)=0$; $x^2-2{,}25=0\Rightarrow x=\pm1{,}5$, Graph.
+- [[Aufgaben#Seite 27]] – 1) Nullstellen $2x^3+5{,}6x^2+3{,}92x=x(2x^2+5{,}6x+3{,}92)$: $x=0$, $x=-1{,}4$ (doppelt). 2) Grenzwerte …
+- [[Aufgaben#Seite 30]] – Wiederholung Funktionsanalyse $f(x)=x^3-2x^2-x+2$: Grad 3, max. 3 Nullstellen, Verhalten im Unendlichen …
 
 ## Lücken und offene Fragen
-- 
+- ⚠️ Fehler in der Mitschrift (korrigiert im Transkript): [[Merkteil#Seite 52]]

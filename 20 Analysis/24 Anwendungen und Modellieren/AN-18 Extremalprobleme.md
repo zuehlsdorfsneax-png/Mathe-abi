@@ -9,11 +9,12 @@ thema: "24 Anwendungen und Modellieren"
 semester: "Q1"
 lk: nein
 lk_hinweis: ""
-status: offen
+status: transkribiert
 lernblatt: false
 uebungsblatt: false
 karteikarten: false
-quellen: []
+quellen:
+  - "[[Aufgaben#Seite 24]]"
 ---
 
 # AN-18 Extremalprobleme
@@ -33,7 +34,7 @@ quellen: []
 - Karteikarten: _noch nicht erstellt_
 
 ## Quellen in den Aufzeichnungen
-_Noch keine Seiten zugeordnet._
+- [[Aufgaben#Seite 24]] – Extremalproblem Rechteck mit Umfang 28 cm: $A(x)=x\cdot\frac{28-2x}2=14x-x^2$, $A'(x)=14-2x=0\Rightarrow x=7$ …
 
 ## Lücken und offene Fragen
 - 

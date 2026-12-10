@@ -9,7 +9,7 @@ thema: "42 Bedingte Wahrscheinlichkeit"
 semester: "Q2"
 lk: nein
 lk_hinweis: ""
-status: offen
+status: lücke
 lernblatt: false
 uebungsblatt: false
 karteikarten: false
@@ -34,7 +34,7 @@ quellen: []
 - Karteikarten: _noch nicht erstellt_
 
 ## Quellen in den Aufzeichnungen
-_Noch keine Seiten zugeordnet._
+_Keine Aufzeichnungen vorhanden (Stand 2026-12-10). Blatt wird aus anderen Quellen erstellt, Ergänzungen gekennzeichnet._
 
 ## Lücken und offene Fragen
 - 

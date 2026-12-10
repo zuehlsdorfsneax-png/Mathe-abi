@@ -9,11 +9,20 @@ thema: "33 Winkel, Abstände, Spiegelungen"
 semester: "Q3"
 lk: nein
 lk_hinweis: ""
-status: offen
+status: transkribiert
 lernblatt: false
 uebungsblatt: false
 karteikarten: false
-quellen: []
+quellen:
+  - "[[Merk#Seite 25]]"
+  - "[[Merk#Seite 28]]"
+  - "[[Merk#Seite 29]]"
+  - "[[Merk#Seite 40]]"
+  - "[[Merk#Seite 41]]"
+  - "[[Merk#Seite 42]]"
+  - "[[Merk#Seite 46]]"
+  - "[[Unbenannt#Seite 2]]"
+  - "[[Fotos Lernzettel#Foto 3]]"
 ---
 
 # AG-09 Winkel
@@ -33,7 +42,15 @@ quellen: []
 - Karteikarten: _noch nicht erstellt_
 
 ## Quellen in den Aufzeichnungen
-_Noch keine Seiten zugeordnet._
+- [[Merk#Seite 25]] – Schnitte zwischen zwei Geraden – gemeinsamen Schnittpunkt grafisch bestimmen
+- [[Merk#Seite 28]] – Zusammenfassung Schnittwinkel – $\vec u$, $\vec v$ nicht kollinear ($\vec v \neq r\vec u$); $\alpha$ ist der k …
+- [[Merk#Seite 29]] – Aufgabe (eingeklebt): Bestimmen Sie den Schnittpunkt und den Schnittwinkel.
+- [[Merk#Seite 40]] – Winkel zwischen Vektoren ($\vec a, \vec b \neq \vec 0$) …
+- [[Merk#Seite 41]] – Winkel zwischen Gerade und Ebene ($E$ Ebene, $g$ Gerade; Skizze: rote Ebene, Gerade $g$ durchstößt, Normalenve …
+- [[Merk#Seite 42]] – Winkel zwischen Vektoren ($\vec a, \vec b \neq \vec 0$) …
+- [[Merk#Seite 46]] – Aufgabe 5 (eingeklebt): Abstand des Punktes $A$ von der Ebene $E$: a) $E: x_1 + x_2 = 1$, $A(1|1|1)$; b) …
+- [[Unbenannt#Seite 2]] – Skalarprodukt: $\vec a\cdot\vec b=a_1b_1+a_2b_2+a_3b_3=0$ → Vektoren senkrecht; schneiden sich Geraden, dann s …
+- [[Fotos Lernzettel#Foto 3]] – Winkel Gerade–Ebene: $\sin\alpha=\frac{|\vec u\cdot\vec n|}{|\vec u|\,|\vec n|}$ (Richtungsvektor und Normalen …
 
 ## Lücken und offene Fragen
-- 
+- ⚠️ Fehler in der Mitschrift (korrigiert im Transkript): [[Merk#Seite 46]]

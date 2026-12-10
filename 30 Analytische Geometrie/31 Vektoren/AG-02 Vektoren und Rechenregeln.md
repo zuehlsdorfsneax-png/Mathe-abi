@@ -9,11 +9,17 @@ thema: "31 Vektoren"
 semester: "Q3"
 lk: nein
 lk_hinweis: ""
-status: offen
+status: transkribiert
 lernblatt: false
 uebungsblatt: false
 karteikarten: false
-quellen: []
+quellen:
+  - "[[Merk#Seite 7]]"
+  - "[[Merk#Seite 8]]"
+  - "[[Merk#Seite 9]]"
+  - "[[Merk#Seite 10]]"
+  - "[[Merk#Seite 11]]"
+  - "[[Merk#Seite 13]]"
 ---
 
 # AG-02 Vektoren und Rechenregeln
@@ -33,7 +39,12 @@ quellen: []
 - Karteikarten: _noch nicht erstellt_
 
 ## Quellen in den Aufzeichnungen
-_Noch keine Seiten zugeordnet._
+- [[Merk#Seite 7]] – Vektoren im dreidimensionalen Raum
+- [[Merk#Seite 8]] – Länge eines Vektors
+- [[Merk#Seite 9]] – Subtraktion von Vektoren
+- [[Merk#Seite 10]] – Skizze im Koordinatensystem: $P(1,2,3)$ (rot), $Q(4,4,4)$ (blau), $R(-2,-2,-2)$ (gelb) mit Ortsvektoren und …
+- [[Merk#Seite 11]] – Definition: Gegenvektor und Nullvektor
+- [[Merk#Seite 13]] – Linearkombinationen
 
 ## Lücken und offene Fragen
-- 
+- ⚠️ Fehler in der Mitschrift (korrigiert im Transkript): [[Merk#Seite 11]]

@@ -9,11 +9,13 @@ thema: "23 Integralrechnung"
 semester: "Q2/Q4"
 lk: ja
 lk_hinweis: ""
-status: offen
+status: transkribiert
 lernblatt: false
 uebungsblatt: false
 karteikarten: false
-quellen: []
+quellen:
+  - "[[Merkteil#Seite 3]]"
+  - "[[Aufgaben#Seite 3]]"
 ---
 
 # AN-15 Rotationskörper
@@ -33,7 +35,8 @@ quellen: []
 - Karteikarten: _noch nicht erstellt_
 
 ## Quellen in den Aufzeichnungen
-_Noch keine Seiten zugeordnet._
+- [[Merkteil#Seite 3]] – Analyse $f(x)=\ln(x)$: Nullstellen z. B. $\ln(2x+1)=0\Rightarrow x=0$; $\ln(x^2)=0\Rightarrow x^2=1$ …
+- [[Aufgaben#Seite 3]] – Rotationskörper $V=\pi\int_a^b(f(x))^2dx$ („Volumen der von f eingeschlossenen Fläche, rotiert um die x-Achse …
 
 ## Lücken und offene Fragen
 - 

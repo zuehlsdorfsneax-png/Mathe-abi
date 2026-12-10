@@ -9,11 +9,14 @@ thema: "22 Differentialrechnung"
 semester: "Q1/Q2"
 lk: nein
 lk_hinweis: ""
-status: offen
+status: transkribiert
 lernblatt: false
 uebungsblatt: false
 karteikarten: false
-quellen: []
+quellen:
+  - "[[Merkteil#Seite 16]]"
+  - "[[Aufgaben#Seite 6]]"
+  - "[[Aufgaben#Seite 8]]"
 ---
 
 # AN-09 Graph von f, f', F
@@ -34,7 +37,9 @@ quellen: []
 - Karteikarten: _noch nicht erstellt_
 
 ## Quellen in den Aufzeichnungen
-_Noch keine Seiten zugeordnet._
+- [[Merkteil#Seite 16]] – Erinnerung e-Funktion: $f'(x)=\lim_{h\to0}\frac{e^{x+h}-e^x}{h}=e^x$; Kettenregel $g(x)=e^{2x^2}$ …
+- [[Aufgaben#Seite 6]] – Abituraufgabe (eingeklebt): $f(x)=(x+2)e^x$ [lt. Lösung], $f'(x)=(x+3)e^x$; Schnittpunkte mit Achsen, Hochpunk …
+- [[Aufgaben#Seite 8]] – Eingeklebt „hilfsmittelfreier Teil“: Graph von f, welcher von drei Graphen gehört zu $f'$ (Begründung); Monoto …
 
 ## Lücken und offene Fragen
 - 

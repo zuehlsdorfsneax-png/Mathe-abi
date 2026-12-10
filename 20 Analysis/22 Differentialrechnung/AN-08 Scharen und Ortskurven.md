@@ -9,11 +9,17 @@ thema: "22 Differentialrechnung"
 semester: "Q1"
 lk: ja
 lk_hinweis: ""
-status: offen
+status: transkribiert
 lernblatt: false
 uebungsblatt: false
 karteikarten: false
-quellen: []
+quellen:
+  - "[[Merkteil#Seite 17]]"
+  - "[[Merkteil#Seite 18]]"
+  - "[[Merkteil#Seite 20]]"
+  - "[[Merkteil#Seite 21]]"
+  - "[[Aufgaben#Seite 8]]"
+  - "[[Grundkursfunktionstypen#Seite 1]]"
 ---
 
 # AN-08 Scharen und Ortskurven
@@ -34,7 +40,12 @@ quellen: []
 - Karteikarten: _noch nicht erstellt_
 
 ## Quellen in den Aufzeichnungen
-_Noch keine Seiten zugeordnet._
+- [[Merkteil#Seite 17]] – Merkkästen (gelb): Tangente an Punkt: gesuchte Stelle x in $f'$ → m; x in f → y; in $y=mx+n$ einsetzen, n alle …
+- [[Merkteil#Seite 18]] – Tangenten: berührt in genau einem Punkt, $f(x_0)=t(x_0)$, $f'(x_0)=m$, $t(x)=mx+n$. In Extrempunkten $m=0$, in …
+- [[Merkteil#Seite 20]] – Ortskurve der Wendepunkte $f_a(x)=x^3-ax^2$, $a>0$: 1. Ableitungen $f'=3x^2-2ax$, $f''=6x-2a$, $f'''=6$; 2. …
+- [[Merkteil#Seite 21]] – Funktionsscharen: Funktionen mit weiterer Variable a, Schreibweise $f_a$. Ortskurven beschreiben die Veränderu …
+- [[Aufgaben#Seite 8]] – Eingeklebt „hilfsmittelfreier Teil“: Graph von f, welcher von drei Graphen gehört zu $f'$ (Begründung); Monoto …
+- [[Grundkursfunktionstypen#Seite 1]] – Funktionsscharen: $f_a(x)=ax+4$, $a\in\mathbb Z$; Parameter beeinflusst Eigenschaften. $a=1$: Nullstelle …
 
 ## Lücken und offene Fragen
 - 

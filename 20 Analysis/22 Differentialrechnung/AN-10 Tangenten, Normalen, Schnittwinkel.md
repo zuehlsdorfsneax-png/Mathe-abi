@@ -9,11 +9,15 @@ thema: "22 Differentialrechnung"
 semester: "Q1"
 lk: nein
 lk_hinweis: ""
-status: offen
+status: transkribiert
 lernblatt: false
 uebungsblatt: false
 karteikarten: false
-quellen: []
+quellen:
+  - "[[Merkteil#Seite 16]]"
+  - "[[Merkteil#Seite 17]]"
+  - "[[Merkteil#Seite 18]]"
+  - "[[Aufgaben#Seite 17]]"
 ---
 
 # AN-10 Tangenten, Normalen, Schnittwinkel
@@ -33,7 +37,10 @@ quellen: []
 - Karteikarten: _noch nicht erstellt_
 
 ## Quellen in den Aufzeichnungen
-_Noch keine Seiten zugeordnet._
+- [[Merkteil#Seite 16]] – Erinnerung e-Funktion: $f'(x)=\lim_{h\to0}\frac{e^{x+h}-e^x}{h}=e^x$; Kettenregel $g(x)=e^{2x^2}$ …
+- [[Merkteil#Seite 17]] – Merkkästen (gelb): Tangente an Punkt: gesuchte Stelle x in $f'$ → m; x in f → y; in $y=mx+n$ einsetzen, n alle …
+- [[Merkteil#Seite 18]] – Tangenten: berührt in genau einem Punkt, $f(x_0)=t(x_0)$, $f'(x_0)=m$, $t(x)=mx+n$. In Extrempunkten $m=0$, in …
+- [[Aufgaben#Seite 17]] – Aufgabe 1.1 „Deicherneuerung“: $f(x)=4x^2e^{-x}$. a) Nullstelle (0|0) …
 
 ## Lücken und offene Fragen
 - 

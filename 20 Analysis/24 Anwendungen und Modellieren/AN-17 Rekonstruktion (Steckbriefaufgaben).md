@@ -9,11 +9,17 @@ thema: "24 Anwendungen und Modellieren"
 semester: "Q1"
 lk: nein
 lk_hinweis: ""
-status: offen
+status: transkribiert
 lernblatt: false
 uebungsblatt: false
 karteikarten: false
-quellen: []
+quellen:
+  - "[[Merkteil#Seite 19]]"
+  - "[[Merkteil#Seite 49]]"
+  - "[[Merkteil#Seite 53]]"
+  - "[[Aufgaben#Seite 18]]"
+  - "[[Aufgaben#Seite 21]]"
+  - "[[Aufgaben#Seite 22]]"
 ---
 
 # AN-17 Rekonstruktion (Steckbriefaufgaben)
@@ -34,7 +40,12 @@ quellen: []
 - Karteikarten: _noch nicht erstellt_
 
 ## Quellen in den Aufzeichnungen
-_Noch keine Seiten zugeordnet._
+- [[Merkteil#Seite 19]] – Rekonstruktion von Funktionen: 1. Eigenschaften und Bedingungen erfassen und übersetzen; 2. allgemeine Form de …
+- [[Merkteil#Seite 49]] – Bestimmung der Funktionsgleichung aus 3 Punkten: $f(x)=ax^2+bx+c$ ist durch 3 Punkte eindeutig bestimmt. Ablau …
+- [[Merkteil#Seite 53]] – Berechnung des Streckungsfaktors: Scheitelpunktform $f(x)=a(x-x_s)^2+y_s$, Punkt einsetzen, nach a auflösen. B …
+- [[Aufgaben#Seite 18]] – Rekonstruktion $g(x)=ax^3+bx^2+c$ mit $c=1{,}5$, $g(25)=11{,}5$, $g'(25)=0$: $b=-37{,}5a$ → $a=-0{,}00128$ …
+- [[Aufgaben#Seite 21]] – S. 165 Nr. 10: $f(x)=ax^4+cx^2$ (achsensymmetrisch), $f(0)=0$, Tangente $y=-1$ in P(1|−1): $f'(1)=4a+2c=0$ …
+- [[Aufgaben#Seite 22]] – S. 105 Nr. 8: Funktion 3. Grades durch O(0|0), Wendepunkt bei $x=-1$, Wendetangente $y=-5x-1$: Bedingungen …
 
 ## Lücken und offene Fragen
 - 

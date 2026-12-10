@@ -9,11 +9,13 @@ thema: "21 Funktionen"
 semester: "Q1"
 lk: teilweise
 lk_hinweis: "Scharen, beliebige Verkettung"
-status: offen
+status: transkribiert
 lernblatt: false
 uebungsblatt: false
 karteikarten: false
-quellen: []
+quellen:
+  - "[[Merkteil#Seite 21]]"
+  - "[[Grundkursfunktionstypen#Seite 1]]"
 ---
 
 # AN-04 Verknüpfte und verkettete Funktionen, Scharen
@@ -34,7 +36,8 @@ quellen: []
 - Karteikarten: _noch nicht erstellt_
 
 ## Quellen in den Aufzeichnungen
-_Noch keine Seiten zugeordnet._
+- [[Merkteil#Seite 21]] – Funktionsscharen: Funktionen mit weiterer Variable a, Schreibweise $f_a$. Ortskurven beschreiben die Veränderu …
+- [[Grundkursfunktionstypen#Seite 1]] – Funktionsscharen: $f_a(x)=ax+4$, $a\in\mathbb Z$; Parameter beeinflusst Eigenschaften. $a=1$: Nullstelle …
 
 ## Lücken und offene Fragen
 - 

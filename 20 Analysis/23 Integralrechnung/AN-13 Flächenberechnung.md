@@ -9,11 +9,16 @@ thema: "23 Integralrechnung"
 semester: "Q2"
 lk: nein
 lk_hinweis: ""
-status: offen
+status: transkribiert
 lernblatt: false
 uebungsblatt: false
 karteikarten: false
-quellen: []
+quellen:
+  - "[[Merkteil#Seite 12]]"
+  - "[[Aufgaben#Seite 2]]"
+  - "[[Aufgaben#Seite 5]]"
+  - "[[Aufgaben#Seite 8]]"
+  - "[[Aufgaben#Seite 10]]"
 ---
 
 # AN-13 Flächenberechnung
@@ -33,7 +38,11 @@ quellen: []
 - Karteikarten: _noch nicht erstellt_
 
 ## Quellen in den Aufzeichnungen
-_Noch keine Seiten zugeordnet._
+- [[Merkteil#Seite 12]] – Flächen unter Graphen mit Rechtecken (Obersumme $O_n\to\int_a^bf\,dx$). Fläche zwischen Graph und x-Achse.
+- [[Aufgaben#Seite 2]] – Klausurvorbereitung: $f(x)=\tfrac1{50}x^3-\tfrac25x^2+2x$ [Koeffizienten teils unleserlich] …
+- [[Aufgaben#Seite 5]] – „Aufgaben ohne Hilfsmittel“ 1: $f(x)=\tfrac13x^2$, $g(x)=3$: a) eingeschlossene Fläche $=12$; b) Höhe h, Breit …
+- [[Aufgaben#Seite 8]] – Eingeklebt „hilfsmittelfreier Teil“: Graph von f, welcher von drei Graphen gehört zu $f'$ (Begründung); Monoto …
+- [[Aufgaben#Seite 10]] – Basisaufgabe 10: Flächenbilanz der farbigen Fläche in Integralschreibweise; b) wann Integral = Flächeninhalt …
 
 ## Lücken und offene Fragen
 - 

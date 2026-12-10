@@ -9,11 +9,19 @@ thema: "22 Differentialrechnung"
 semester: "Q1"
 lk: nein
 lk_hinweis: ""
-status: offen
+status: transkribiert
 lernblatt: false
 uebungsblatt: false
 karteikarten: false
-quellen: []
+quellen:
+  - "[[Merkteil#Seite 17]]"
+  - "[[Merkteil#Seite 24]]"
+  - "[[Aufgaben#Seite 6]]"
+  - "[[Aufgaben#Seite 16]]"
+  - "[[Aufgaben#Seite 17]]"
+  - "[[Aufgaben#Seite 19]]"
+  - "[[Aufgaben#Seite 20]]"
+  - "[[Aufgaben#Seite 30]]"
 ---
 
 # AN-07 Kurvendiskussion
@@ -34,7 +42,14 @@ quellen: []
 - Karteikarten: _noch nicht erstellt_
 
 ## Quellen in den Aufzeichnungen
-_Noch keine Seiten zugeordnet._
+- [[Merkteil#Seite 17]] – Merkkästen (gelb): Tangente an Punkt: gesuchte Stelle x in $f'$ → m; x in f → y; in $y=mx+n$ einsetzen, n alle …
+- [[Merkteil#Seite 24]] – Tabelle Ableitungsregeln (wie Seite 17).
+- [[Aufgaben#Seite 6]] – Abituraufgabe (eingeklebt): $f(x)=(x+2)e^x$ [lt. Lösung], $f'(x)=(x+3)e^x$; Schnittpunkte mit Achsen, Hochpunk …
+- [[Aufgaben#Seite 16]] – Ableitung mit Produktregel: $f'(x)=(-\tfrac3{400}x+\tfrac{13}{200})e^{0{,}5x}$ …
+- [[Aufgaben#Seite 17]] – Aufgabe 1.1 „Deicherneuerung“: $f(x)=4x^2e^{-x}$. a) Nullstelle (0|0) …
+- [[Aufgaben#Seite 19]] – $f(x)=-0{,}002x^3+0{,}06x^2+1$, $f'(x)=-0{,}006x^2+0{,}12x=0\Rightarrow x=0$, $x=20$; $f(20)=9$, $f(0)=1$. Im …
+- [[Aufgaben#Seite 20]] – $f(x)=(x+1)e^{-0{,}5x}$ mit Produkt- und Kettenregel: $f'(x)=e^{-0{,}5x}(1-0{,}5(x+1))=0{,}5(1-x)e^{-0{,}5x}$ …
+- [[Aufgaben#Seite 30]] – Wiederholung Funktionsanalyse $f(x)=x^3-2x^2-x+2$: Grad 3, max. 3 Nullstellen, Verhalten im Unendlichen …
 
 ## Lücken und offene Fragen
-- 
+- ⚠️ Fehler in der Mitschrift (korrigiert im Transkript): [[Aufgaben#Seite 19]]

@@ -9,11 +9,13 @@ thema: "31 Vektoren"
 semester: "Q3"
 lk: nein
 lk_hinweis: ""
-status: offen
+status: transkribiert
 lernblatt: false
 uebungsblatt: false
 karteikarten: false
-quellen: []
+quellen:
+  - "[[Merk#Seite 12]]"
+  - "[[Merk#Seite 13]]"
 ---
 
 # AG-03 Lineare Abhängigkeit
@@ -34,7 +36,8 @@ quellen: []
 - Karteikarten: _noch nicht erstellt_
 
 ## Quellen in den Aufzeichnungen
-_Noch keine Seiten zugeordnet._
+- [[Merk#Seite 12]] – Kollinearität von Vektoren
+- [[Merk#Seite 13]] – Linearkombinationen
 
 ## Lücken und offene Fragen
 - 

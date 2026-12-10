@@ -9,11 +9,13 @@ thema: "10 Grundlagen"
 semester: "EP"
 lk: nein
 lk_hinweis: ""
-status: offen
+status: transkribiert
 lernblatt: false
 uebungsblatt: false
 karteikarten: false
-quellen: []
+quellen:
+  - "[[Merkteil#Seite 4]]"
+  - "[[Merkteil#Seite 5]]"
 ---
 
 # GR-02 Exponential- und Logarithmusgleichungen
@@ -33,7 +35,8 @@ quellen: []
 - Karteikarten: _noch nicht erstellt_
 
 ## Quellen in den Aufzeichnungen
-_Noch keine Seiten zugeordnet._
+- [[Merkteil#Seite 4]] – Natürlicher Logarithmus = Logarithmus zur Basis e, $\ln(a)=\log_e(a)$ für $a>0$.
+- [[Merkteil#Seite 5]] – Logarithmus: $b^y=x\Leftrightarrow y=\log_b(x)$, nur für positive x definiert; Logarithmusfunktion …
 
 ## Lücken und offene Fragen
 - 

@@ -9,11 +9,12 @@ thema: "10 Grundlagen"
 semester: "EP"
 lk: nein
 lk_hinweis: ""
-status: offen
+status: transkribiert
 lernblatt: false
 uebungsblatt: false
 karteikarten: false
-quellen: []
+quellen:
+  - "[[Merkteil#Seite 22]]"
 ---
 
 # GR-05 Umkehrfunktionen
@@ -33,7 +34,7 @@ quellen: []
 - Karteikarten: _noch nicht erstellt_
 
 ## Quellen in den Aufzeichnungen
-_Noch keine Seiten zugeordnet._
+- [[Merkteil#Seite 22]] – Exponentialfunktion: Argument im Exponenten, Beispiel $10^x$; Umkehrfunktion = Logarithmus: $f(x)=6^x$ …
 
 ## Lücken und offene Fragen
 - 

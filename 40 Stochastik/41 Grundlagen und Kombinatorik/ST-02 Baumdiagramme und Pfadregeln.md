@@ -9,11 +9,13 @@ thema: "41 Grundlagen und Kombinatorik"
 semester: "EP/Q2"
 lk: nein
 lk_hinweis: ""
-status: offen
+status: transkribiert
 lernblatt: false
 uebungsblatt: false
 karteikarten: false
-quellen: []
+quellen:
+  - "[[Merkteil#Seite 36]]"
+  - "[[Merkteil#Seite 37]]"
 ---
 
 # ST-02 Baumdiagramme und Pfadregeln
@@ -33,7 +35,8 @@ quellen: []
 - Karteikarten: _noch nicht erstellt_
 
 ## Quellen in den Aufzeichnungen
-_Noch keine Seiten zugeordnet._
+- [[Merkteil#Seite 36]] – Baumdiagramm (zweimal Würfeln): Wurzel, Teilast, Knoten, Pfad, Blatt. 1. Pfadregel: Wahrscheinlichkeit eines P …
+- [[Merkteil#Seite 37]] – Gegenwahrscheinlichkeit: $\bar E$ tritt genau dann ein, wenn E nicht eintritt; $P(\bar E)=1-P(E)$. Beispiel E …
 
 ## Lücken und offene Fragen
 - 

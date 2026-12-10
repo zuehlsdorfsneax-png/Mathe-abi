@@ -9,11 +9,17 @@ thema: "41 Grundlagen und Kombinatorik"
 semester: "EP/Q2"
 lk: nein
 lk_hinweis: ""
-status: offen
+status: transkribiert
 lernblatt: false
 uebungsblatt: false
 karteikarten: false
-quellen: []
+quellen:
+  - "[[Merkteil#Seite 1]]"
+  - "[[Merkteil#Seite 2]]"
+  - "[[Merkteil#Seite 38]]"
+  - "[[Merkteil#Seite 39]]"
+  - "[[Merkteil#Seite 40]]"
+  - "[[Aufgaben#Seite 1]]"
 ---
 
 # ST-04 Lage- und Streumaße
@@ -33,7 +39,12 @@ quellen: []
 - Karteikarten: _noch nicht erstellt_
 
 ## Quellen in den Aufzeichnungen
-_Noch keine Seiten zugeordnet._
+- [[Merkteil#Seite 1]] – „1.1 Etwas Statistik“ (eingefügter Skript-Ausschnitt): Notenverteilung Klasse 9a, $n=28$, absolute/relative Hä …
+- [[Merkteil#Seite 2]] – Standardabweichung $\sigma=\sqrt{\sigma^2}$ „beschreibt ein Intervall um das arithmetische Mittel, in dem die …
+- [[Merkteil#Seite 38]] – Boxplot: Box zwischen unterem und oberem Quartil (Mediane der unteren/oberen Hälfte), Strich = Median, Antenne …
+- [[Merkteil#Seite 39]] – Statistik-Tabellen: Urliste, Strichliste, geordnete Liste; Mächtigkeit n. Kenngrößen: Minimum, Maximum, Spannw …
+- [[Merkteil#Seite 40]] – Varianz: mittlere quadratische Abweichung …
+- [[Aufgaben#Seite 1]] – Eingeklebte Aufgaben 9–11: arithmetisches Mittel von Datenreihen, Häufigkeitstabelle und Säulendiagramm, Tore …
 
 ## Lücken und offene Fragen
 - 

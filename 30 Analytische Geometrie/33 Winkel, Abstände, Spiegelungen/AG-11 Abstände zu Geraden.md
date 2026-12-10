@@ -9,11 +9,12 @@ thema: "33 Winkel, Abstände, Spiegelungen"
 semester: "Q3"
 lk: ja
 lk_hinweis: ""
-status: offen
+status: transkribiert
 lernblatt: false
 uebungsblatt: false
 karteikarten: false
-quellen: []
+quellen:
+  - "[[Merk#Seite 47]]"
 ---
 
 # AG-11 Abstände zu Geraden
@@ -35,7 +36,7 @@ quellen: []
 - Karteikarten: _noch nicht erstellt_
 
 ## Quellen in den Aufzeichnungen
-_Noch keine Seiten zugeordnet._
+- [[Merk#Seite 47]] – Der Abstand zwischen Gerade und Punkt – $g: \vec x = \vec p + r\vec u$, $A(x_1|x_2|x_3)$. Der Abstand ist der …
 
 ## Lücken und offene Fragen
 - 

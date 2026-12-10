@@ -9,11 +9,13 @@ thema: "32 Geraden und Ebenen"
 semester: "Q3"
 lk: ja
 lk_hinweis: ""
-status: offen
+status: transkribiert
 lernblatt: false
 uebungsblatt: false
 karteikarten: false
-quellen: []
+quellen:
+  - "[[Merk#Seite 31]]"
+  - "[[Unbenannt#Seite 2]]"
 ---
 
 # AG-07 Geraden- und Ebenenscharen
@@ -35,7 +37,8 @@ quellen: []
 - Karteikarten: _noch nicht erstellt_
 
 ## Quellen in den Aufzeichnungen
-_Noch keine Seiten zugeordnet._
+- [[Merk#Seite 31]] – Aufgabe Geradenschar und Ebene …
+- [[Unbenannt#Seite 2]] – Skalarprodukt: $\vec a\cdot\vec b=a_1b_1+a_2b_2+a_3b_3=0$ → Vektoren senkrecht; schneiden sich Geraden, dann s …
 
 ## Lücken und offene Fragen
 - 

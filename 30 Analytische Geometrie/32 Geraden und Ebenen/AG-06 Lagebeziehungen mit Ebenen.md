@@ -9,11 +9,18 @@ thema: "32 Geraden und Ebenen"
 semester: "Q3"
 lk: nein
 lk_hinweis: ""
-status: offen
+status: transkribiert
 lernblatt: false
 uebungsblatt: false
 karteikarten: false
-quellen: []
+quellen:
+  - "[[Merk#Seite 31]]"
+  - "[[Merk#Seite 36]]"
+  - "[[Merk#Seite 37]]"
+  - "[[Merk#Seite 38]]"
+  - "[[Merk#Seite 39]]"
+  - "[[Übung#Seite 9]]"
+  - "[[Fotos Lernzettel#Foto 1]]"
 ---
 
 # AG-06 Lagebeziehungen mit Ebenen
@@ -35,7 +42,13 @@ quellen: []
 - Karteikarten: _noch nicht erstellt_
 
 ## Quellen in den Aufzeichnungen
-_Noch keine Seiten zugeordnet._
+- [[Merk#Seite 31]] – Aufgabe Geradenschar und Ebene …
+- [[Merk#Seite 36]] – Lagebeziehungen zwischen Ebenen und Geraden – $E: \vec x = \vec a + r\vec u + s\vec v$ …
+- [[Merk#Seite 37]] – Lagebeziehungen zwischen Ebenen ($E_1$, $E_2$ beliebig; $\vec n_1$, $\vec n_2$ Normalenvektoren)
+- [[Merk#Seite 38]] – $-2x_1 + x_2 - 5x_3 = 15$ und $-6x_1 + 3x_2 - 15x_3 = 45$ …
+- [[Merk#Seite 39]] – Ebenen in Parameterform …
+- [[Übung#Seite 9]] – Aufg. 5: A(2|4|−1), B(4|3|2), $R_k(-4|k|-3-k)$. a) $R_k$ auf g durch A, B: $r=-3$, $k=7$. b) besondere Lage …
+- [[Fotos Lernzettel#Foto 1]] – Gedrucktes Blatt „Verfahren – Schritt für Schritt“ mit Louis' Anmerkungen.
 
 ## Lücken und offene Fragen
 - 

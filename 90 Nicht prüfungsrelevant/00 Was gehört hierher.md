@@ -17,4 +17,17 @@ Inhalte aus den Aufzeichnungen, die nicht zum Abitur 2027 (LK) gehören, landen 
 | Organisatorisches, Tests, Hausaufgabenlisten, Wiederholungen aus Klasse 7–9 | Nicht inhaltlich; Sek-I-Stoff nur behalten, wenn er in [[01 Themenlandkarte#10 Grundlagen|10 Grundlagen]] passt |
 
 ## Archiv
-_Aussortierte Abschnitte werden hier als eigene Notizen abgelegt, mit Verweis auf die Transkript-Seite._
+Aussortiert beim Transkribieren (Stand 2026-12-10). Der Inhalt steht im Transkript, hier nur der Verweis:
+
+| Seite | Inhalt | Grund |
+| --- | --- | --- |
+| [[Merk#Seite 4]] | Geschichte des Koordinatensystems (Descartes) | Geschichte, Skizze bleibt bei [[AG-01]] |
+| [[Merkteil#Seite 41]] | Volumen zusammengesetzter Körper (Kegel + Zylinder) | Sek I |
+| [[Merkteil#Seite 42]] | Kosinussatz | Sek I |
+| [[Merkteil#Seite 43]] | Sinussatz, Dreiecksfläche | Sek I |
+| [[Merkteil#Seite 44]] | Tangens am Einheitskreis | Sek I |
+| [[Merkteil#Seite 46]] – [[Merkteil#Seite 48]] | Trigonometrie im rechtwinkligen Dreieck | Sek I |
+| [[Mathending da#Seite 1]] | Französische Arbeitsblätter (Brüche, Prozente), Kartenskizze | kein Mathe-Abi-Stoff |
+| [[MA-Kriterien-Sek-II#Seite 1]] | Bewertungskriterien Mitarbeit | organisatorisch |
+
+Teilweise relevant (nur Ergebnis behalten, Herleitung K1 nicht geprüft): [[Merk#Seite 27]], [[Übung#Seite 2]], [[Merkteil#Seite 14]], [[Merkteil#Seite 23]], [[Merkteil#Seite 25]], Ober-/Untersummen-Rechnungen mit Summenformeln in [[Aufgaben#Seite 9]] bis [[Aufgaben#Seite 15]].

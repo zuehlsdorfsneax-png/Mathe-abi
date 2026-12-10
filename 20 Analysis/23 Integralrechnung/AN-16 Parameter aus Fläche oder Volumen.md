@@ -9,11 +9,12 @@ thema: "23 Integralrechnung"
 semester: "Q2/Q4"
 lk: teilweise
 lk_hinweis: "Volumen nur LK"
-status: offen
+status: transkribiert
 lernblatt: false
 uebungsblatt: false
 karteikarten: false
-quellen: []
+quellen:
+  - "[[Aufgaben#Seite 5]]"
 ---
 
 # AN-16 Parameter aus Fläche oder Volumen
@@ -35,7 +36,7 @@ quellen: []
 - Karteikarten: _noch nicht erstellt_
 
 ## Quellen in den Aufzeichnungen
-_Noch keine Seiten zugeordnet._
+- [[Aufgaben#Seite 5]] – „Aufgaben ohne Hilfsmittel“ 1: $f(x)=\tfrac13x^2$, $g(x)=3$: a) eingeschlossene Fläche $=12$; b) Höhe h, Breit …
 
 ## Lücken und offene Fragen
 - 
