@@ -14,7 +14,7 @@
     "enableNoteReviewPaneOnStartup": false,
     "noteFoldersToIgnore": [
       "**/*.excalidraw.md",
-      "98 Vorlagen/**"
+      "9 Sonstiges/Vorlagen/**"
     ],
     "showContextInCards": true
   }
