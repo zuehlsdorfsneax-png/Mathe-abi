@@ -12,14 +12,27 @@ stand: {{date}}
 Zu: [[XX-00 Thema – Übung]]
 
 > [!warning] Erst selbst rechnen
-> Jede Lösung ist mit Rechenweg angegeben und wurde nachgerechnet.
+> Jede Lösung ist eingeklappt und wurde nachgerechnet. Zum Prüfen aufklappen.
 
 ## Aufgabe 1
-**Rechenweg:**
 
-**Ergebnis:** 
+> [!success]- Lösung Aufgabe 1
+> **Rechenweg:**
+> 1. 
+> 2. 
+>
+> **Ergebnis:** 
 
 ## Aufgabe 2
-**Rechenweg:**
 
-**Ergebnis:** 
+> [!success]- Lösung Aufgabe 2
+> **Rechenweg:**
+>
+> ```desmos-graph
+> left=-3; right=3; top=4; bottom=-2;
+> ---
+> y=x^3-x
+> (1,0)|red
+> ```
+>
+> **Ergebnis:** 

@@ -6,6 +6,7 @@
     "geprueft": "checkbox",
     "quellen": "multitext",
     "stand": "date",
-    "seiten": "number"
+    "seiten": "number",
+    "karteikarten": "checkbox"
   }
 }

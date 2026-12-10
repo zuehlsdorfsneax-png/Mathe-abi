@@ -3,7 +3,7 @@ typ: übersicht
 ---
 # Mathe-Abi: Start
 
-Lern-Vault für das Mathe-Abitur (Leistungskurs, Brandenburg). Pro Thema gibt es eine Themen-Notiz, dazu später ein **Lernblatt**, ein **Übungsblatt** und die **Lösungen**.
+Lern-Vault für das Mathe-Abitur (Leistungskurs, Brandenburg). Pro Thema gibt es eine Themen-Notiz, dazu später ein **Lernblatt** mit Graphen und Skizzen, ein **Übungsblatt**, die **Lösungen** und **Karteikarten**.
 
 ## Schnellzugriff
 - [[01 Themenlandkarte]]: alle 48 Themen nach Sachgebiet
@@ -11,6 +11,7 @@ Lern-Vault für das Mathe-Abitur (Leistungskurs, Brandenburg). Pro Thema gibt es
 - [[03 Operatoren und Anforderungsbereiche]]
 - [[04 Anleitung Obsidian]]: Vault einrichten und synchronisieren
 - [[Eingang – so geht's|91 Eingang]]: hier kommen die GoodNotes-PDFs hin
+- Karteikarten lernen: Befehlspalette → *Spaced Repetition: Review flashcards*
 
 ## Status-Legende
 ⬜ offen · 🟨 transkribiert / in Arbeit · ✅ fertig · ⚠️ Lücke (keine Aufzeichnungen, Lernblatt aus anderen Quellen)

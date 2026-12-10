@@ -9,6 +9,9 @@ Aus Louis' GoodNotes-Aufzeichnungen (PDF-Exporte, 1,5 Jahre, mit Bildern, evtl. 
 1. **Lernblatt** (1–2 Seiten)
 2. **Übungsblatt** (8–12 Aufgaben, AFB I–III)
 3. **Lösungen** (separate Datei, mit Rechenweg, nachgerechnet)
+4. **Karteikarten** (separate Datei, für das Plugin Spaced Repetition)
+
+Louis will die Blätter **so visuell wie möglich** (siehe Abschnitt *Visuelle Gestaltung*).
 
 ## Ordner
 | Ordner | Inhalt |
@@ -19,7 +22,7 @@ Aus Louis' GoodNotes-Aufzeichnungen (PDF-Exporte, 1,5 Jahre, mit Bildern, evtl. 
 | `91 Eingang/` | Original-PDFs von Louis, **nie verändern oder umbenennen** |
 | `92 Transkripte/` | Ein Transkript pro PDF, gleicher Dateiname wie die PDF |
 | `98 Vorlagen/` | Vorlagen: Themen-Notiz, Lernblatt, Übungsblatt, Lösungen, Transkript |
-| `99 Anhänge/` | Bilder; Name `<PDF-Name>-s<Seite>-<n>.png` |
+| `99 Anhänge/` | Bilder; Name `<PDF-Name>-s<Seite>-<n>.png`. Unterordner `Skizzen/` (Excalidraw) und `Desmos-Cache/` (vom Plugin, nicht anfassen) |
 
 ## Dateinamen (verbindlich)
 Alle Blätter liegen im selben Ordner wie die Themen-Notiz:
@@ -27,20 +30,21 @@ Alle Blätter liegen im selben Ordner wie die Themen-Notiz:
 - `AN-06 Ableitungsregeln – Lernblatt.md`
 - `AN-06 Ableitungsregeln – Übung.md`
 - `AN-06 Ableitungsregeln – Lösungen.md`
+- `AN-06 Ableitungsregeln – Karteikarten.md`
 
 Trennzeichen ist ` – ` (Halbgeviertstrich mit Leerzeichen). Links als Wikilinks ohne Pfad: `[[AN-06 Ableitungsregeln]]`. Die ID allein geht als Alias: `[[AN-06]]`.
 
 ## Frontmatter der Themen-Notiz
-`typ: thema`, `id`, `titel`, `aliases`, `sachgebiet`, `thema` (Unterordner), `semester`, `lk` (ja | teilweise | nein), `lk_hinweis`, `status`, `lernblatt` (bool), `uebungsblatt` (bool), `quellen` (Liste von Links, z. B. `"[[2025-09 Q1 Analysis#Seite 12]]"`).
+`typ: thema`, `id`, `titel`, `aliases`, `sachgebiet`, `thema` (Unterordner), `semester`, `lk` (ja | teilweise | nein), `lk_hinweis`, `status`, `lernblatt` (bool), `uebungsblatt` (bool), `karteikarten` (bool), `quellen` (Liste von Links, z. B. `"[[2025-09 Q1 Analysis#Seite 12]]"`).
 
 `status`-Werte, genau so geschrieben:
 - `offen`: noch nichts zugeordnet
 - `transkribiert`: Quellen zugeordnet, Blätter fehlen
 - `in Arbeit`: Blätter teilweise da
-- `fertig`: Lernblatt, Übung und Lösungen vorhanden
+- `fertig`: Lernblatt, Übung, Lösungen und Karteikarten vorhanden
 - `lücke`: keine Aufzeichnungen vorhanden; Blatt aus anderen Quellen, Ergänzungen kennzeichnen
 
-Nach dem Erstellen eines Blatts: in der Themen-Notiz `lernblatt`/`uebungsblatt` auf `true`, `status` anpassen und im Abschnitt *Blätter* den Platzhalter durch den Link ersetzen.
+Nach dem Erstellen eines Blatts: in der Themen-Notiz `lernblatt`/`uebungsblatt`/`karteikarten` auf `true`, `status` anpassen und im Abschnitt *Blätter* den Platzhalter durch den Link ersetzen.
 
 ## Ablauf (Effizienzplan)
 **Schritt 1: Transkribieren, einmal pro PDF.** Jede PDF in `91 Eingang/` genau einmal lesen und nach `92 Transkripte/<PDF-Name>.md` übertragen (Vorlage `Vorlage Transkript`):
@@ -61,6 +65,29 @@ Nach dem Erstellen eines Blatts: in der Themen-Notiz `lernblatt`/`uebungsblatt` 
 **Übungsblatt:** 8–12 Aufgaben, gestuft leicht/mittel/schwer (AFB I–III), Stil an die Aufzeichnungen anlehnen, hilfsmittelfreie Aufgaben mit **(ohne TR)** markieren (Teil A des Abiturs).
 
 **Lösungen:** eigene Datei, Rechenweg + Ergebnis. **Jede Lösung vor dem Schreiben mit Python nachrechnen** (z. B. sympy), dann `geprueft: true`.
+
+**Karteikarten:** eigene Datei nach `Vorlage Karteikarten`, Tag in der ersten Zeile nach dem Frontmatter: `#karteikarten/grundlagen`, `#karteikarten/analysis`, `#karteikarten/geometrie` oder `#karteikarten/stochastik` (ein Stapel je Sachgebiet). 8–15 Karten aus den Merksätzen und Formeln des Lernblatts. Einzeilig `Frage::Antwort`, mehrzeilig Frage, Zeile mit `?`, Antwort. LaTeX in Karten ist erlaubt. Keine `==Markierungen==` als Lückentext (abgeschaltet). Das Plugin schreibt Wiederholungsdaten als `<!--SR:...-->` in die Datei: diese Kommentare nie löschen oder ändern.
+
+## Visuelle Gestaltung (verbindlich)
+Jedes Lernblatt nutzt die Darstellungsmittel, die zum Thema passen. Faustregel: **mindestens ein Bild pro Lernblatt**, bei Analysis und Geometrie meist mehrere.
+
+| Mittel | Wofür | Syntax |
+| --- | --- | --- |
+| Callouts | Kernidee `abstract`, Regel/Formel `important`, Merke `tip`, Beispiel `example`, Fehler `warning`, Selbsttest `question` (eingeklappt mit `-`), Aufgabe `todo`, Tipp `hint`, Lösung `success` (eingeklappt) | `> [!important] Titel` |
+| Desmos (Plugin) | 2D-Funktionsgraphen: Kurvendiskussion, Tangenten, Flächen, Scharen, Dichtefunktionen | Codeblock `desmos-graph` |
+| TikZ (Plugin TikZJax) | Vektoren, Geraden/Ebenen in 3D (`tikz-3dplot`), Baumdiagramme, Vierfeldertafel-Skizzen, Histogramme (`pgfplots`), Flächen mit Schraffur | Codeblock `tikz` mit `\begin{document}…\end{document}` |
+| Mermaid (eingebaut) | Lösungsschemata, Entscheidungswege (z. B. Lagebeziehungen prüfen), Themenzusammenhänge | Codeblock `mermaid` |
+| Tabellen | Vorzeichentabellen, Wertetabellen, Verteilungen, Vierfeldertafeln | Markdown-Tabelle |
+| Excalidraw | Louis' eigene Handskizzen (iPad); Claude erzeugt keine Excalidraw-Dateien, bettet aber vorhandene aus `99 Anhänge/Skizzen/` ein | `![[Name.excalidraw]]` |
+| Bilder aus den Aufzeichnungen | Wenn eine Original-Skizze besser ist als eine neue | `![[Bild.png]]` |
+
+Regeln dazu:
+- Desmos: Einstellungen vor `---` (`left`, `right`, `top`, `bottom`, `width`, `height`), danach eine Gleichung pro Zeile, Farbe/Stil/Einschränkung mit `|` (z. B. `y=x^2|blue|dashed`, `y=2x|0<x<3|red`). LaTeX-Schreibweise (`\frac`, `\sin`, `e^{x}`).
+- TikZ: Pakete per `\usepackage{pgfplots}` bzw. `\usepackage{tikz-3dplot}` vor `\begin{document}`; verfügbar sind nur chemfig, tikz-cd, circuitikz, pgfplots, array, amsmath, amssymb, tikz-3dplot. Einfach halten, kein externes Laden. Jede Grafik vorher auf Plausibilität prüfen (Koordinaten nachrechnen).
+- Mermaid: `flowchart` (LR oder TD) bevorzugen; Umlaute und Formeln in Knoten in Anführungszeichen setzen.
+- In Callouts eingebettete Codeblöcke jede Zeile mit `> ` beginnen.
+- Farben einheitlich: Funktion blau, Ableitung rot, Stammfunktion/Fläche grün, Hilfslinien gestrichelt schwarz.
+- Lösungen: Graph zur Kontrolle, wo es hilft (z. B. Schnittpunkt, Extrempunkt markiert).
 
 ## Qualitätsregeln
 - Nur Inhalte auf dem Niveau der Aufzeichnungen. Alles, was nicht aus den Aufzeichnungen stammt, als *(Ergänzung)* kennzeichnen.

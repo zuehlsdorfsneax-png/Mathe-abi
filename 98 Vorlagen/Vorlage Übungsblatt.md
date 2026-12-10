@@ -11,30 +11,48 @@ stand: {{date}}
 Zum Thema: [[XX-00 Thema]] · Lernblatt: [[XX-00 Thema – Lernblatt]] · Lösungen: [[XX-00 Thema – Lösungen]]
 
 > [!note] Hinweise
-> 8–12 Aufgaben, gestuft nach Anforderungsbereich. **(ohne TR)** = hilfsmittelfrei wie Teil A.
+> 8–12 Aufgaben, gestuft nach Anforderungsbereich. **(ohne TR)** = hilfsmittelfrei wie Teil A. Tipps sind eingeklappt: erst selbst probieren.
 
-## Leicht (AFB I)
+## 🟢 Leicht (AFB I)
 
-**Aufgabe 1**
+> [!todo] Aufgabe 1 (ohne TR)
+> Aufgabentext
 
-**Aufgabe 2**
+> [!hint]- Tipp
+> Denkanstoß, nicht die Lösung.
 
-**Aufgabe 3**
+> [!todo] Aufgabe 2
+> Aufgabentext. Graph zur Aufgabe, falls nötig:
+> ```desmos-graph
+> left=-3; right=3; top=4; bottom=-2;
+> ---
+> y=x^3-x
+> ```
 
-## Mittel (AFB II)
+> [!todo] Aufgabe 3
+> Aufgabentext
 
-**Aufgabe 4**
+## 🟡 Mittel (AFB II)
 
-**Aufgabe 5**
+> [!todo] Aufgabe 4
+> Aufgabentext
 
-**Aufgabe 6**
+> [!todo] Aufgabe 5
+> Aufgabentext
 
-**Aufgabe 7**
+> [!todo] Aufgabe 6
+> Aufgabentext
 
-## Schwer (AFB III)
+> [!todo] Aufgabe 7
+> Aufgabentext
 
-**Aufgabe 8**
+## 🔴 Schwer (AFB III)
 
-**Aufgabe 9**
+> [!todo] Aufgabe 8
+> Aufgabentext
 
-**Aufgabe 10**
+> [!todo] Aufgabe 9
+> Aufgabentext
+
+> [!todo] Aufgabe 10
+> Aufgabentext

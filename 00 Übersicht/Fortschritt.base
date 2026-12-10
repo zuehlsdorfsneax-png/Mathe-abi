@@ -22,6 +22,8 @@ properties:
     displayName: Lernblatt
   note.uebungsblatt:
     displayName: Übungsblatt
+  note.karteikarten:
+    displayName: Karteikarten
   note.sachgebiet:
     displayName: Sachgebiet
   formula.symbol:
@@ -47,9 +49,11 @@ views:
       - formula.quellen_anzahl
       - lernblatt
       - uebungsblatt
+      - karteikarten
     summaries:
       lernblatt: Checked
       uebungsblatt: Checked
+      karteikarten: Checked
 
   - type: table
     name: Noch offen bis Q3

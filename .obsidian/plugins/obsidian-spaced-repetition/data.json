@@ -1,0 +1,21 @@
+{
+  "settings": {
+    "flashcardTags": [
+      "#karteikarten"
+    ],
+    "convertFoldersToDecks": false,
+    "convertHighlightsToClozes": false,
+    "convertBoldTextToClozes": false,
+    "convertCurlyBracketsToClozes": false,
+    "singleLineCardSeparator": "::",
+    "singleLineReversedCardSeparator": ":::",
+    "multilineCardSeparator": "?",
+    "multilineReversedCardSeparator": "??",
+    "enableNoteReviewPaneOnStartup": false,
+    "noteFoldersToIgnore": [
+      "**/*.excalidraw.md",
+      "98 Vorlagen/**"
+    ],
+    "showContextInCards": true
+  }
+}
