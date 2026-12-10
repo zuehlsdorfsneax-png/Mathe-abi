@@ -9,10 +9,10 @@ thema: "23 Integralrechnung"
 semester: "Q2/Q4"
 lk: ja
 lk_hinweis: ""
-status: transkribiert
-lernblatt: false
-uebungsblatt: false
-karteikarten: false
+status: fertig
+lernblatt: true
+uebungsblatt: true
+karteikarten: true
 quellen:
   - "[[Merkteil#Seite 3]]"
   - "[[Aufgaben#Seite 3]]"
@@ -29,10 +29,10 @@ quellen:
 - [[AN-13 Flächenberechnung]]
 
 ## Blätter
-- Lernblatt: _noch nicht erstellt_
-- Übungsblatt: _noch nicht erstellt_
-- Lösungen: _noch nicht erstellt_
-- Karteikarten: _noch nicht erstellt_
+- Lernblatt: [[AN-15 Rotationskörper – Lernblatt]]
+- Übungsblatt: [[AN-15 Rotationskörper – Übung]]
+- Lösungen: [[AN-15 Rotationskörper – Lösungen]]
+- Karteikarten: [[AN-15 Rotationskörper – Karteikarten]]
 
 ## Quellen in den Aufzeichnungen
 - [[Merkteil#Seite 3]] – Analyse $f(x)=\ln(x)$: Nullstellen z. B. $\ln(2x+1)=0\Rightarrow x=0$; $\ln(x^2)=0\Rightarrow x^2=1$ …

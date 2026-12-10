@@ -9,10 +9,10 @@ thema: "23 Integralrechnung"
 semester: "Q2"
 lk: nein
 lk_hinweis: ""
-status: transkribiert
-lernblatt: false
-uebungsblatt: false
-karteikarten: false
+status: fertig
+lernblatt: true
+uebungsblatt: true
+karteikarten: true
 quellen:
   - "[[Merkteil#Seite 12]]"
   - "[[Aufgaben#Seite 2]]"
@@ -32,10 +32,10 @@ quellen:
 - [[AN-12 Stammfunktionen und Hauptsatz]]
 
 ## Blätter
-- Lernblatt: _noch nicht erstellt_
-- Übungsblatt: _noch nicht erstellt_
-- Lösungen: _noch nicht erstellt_
-- Karteikarten: _noch nicht erstellt_
+- Lernblatt: [[AN-13 Flächenberechnung – Lernblatt]]
+- Übungsblatt: [[AN-13 Flächenberechnung – Übung]]
+- Lösungen: [[AN-13 Flächenberechnung – Lösungen]]
+- Karteikarten: [[AN-13 Flächenberechnung – Karteikarten]]
 
 ## Quellen in den Aufzeichnungen
 - [[Merkteil#Seite 12]] – Flächen unter Graphen mit Rechtecken (Obersumme $O_n\to\int_a^bf\,dx$). Fläche zwischen Graph und x-Achse.

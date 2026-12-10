@@ -9,10 +9,10 @@ thema: "23 Integralrechnung"
 semester: "Q2/Q4"
 lk: teilweise
 lk_hinweis: "Volumen nur LK"
-status: transkribiert
-lernblatt: false
-uebungsblatt: false
-karteikarten: false
+status: fertig
+lernblatt: true
+uebungsblatt: true
+karteikarten: true
 quellen:
   - "[[Aufgaben#Seite 5]]"
 ---
@@ -30,10 +30,10 @@ quellen:
 - [[AN-15 Rotationskörper]]
 
 ## Blätter
-- Lernblatt: _noch nicht erstellt_
-- Übungsblatt: _noch nicht erstellt_
-- Lösungen: _noch nicht erstellt_
-- Karteikarten: _noch nicht erstellt_
+- Lernblatt: [[AN-16 Parameter aus Fläche oder Volumen – Lernblatt]]
+- Übungsblatt: [[AN-16 Parameter aus Fläche oder Volumen – Übung]]
+- Lösungen: [[AN-16 Parameter aus Fläche oder Volumen – Lösungen]]
+- Karteikarten: [[AN-16 Parameter aus Fläche oder Volumen – Karteikarten]]
 
 ## Quellen in den Aufzeichnungen
 - [[Aufgaben#Seite 5]] – „Aufgaben ohne Hilfsmittel“ 1: $f(x)=\tfrac13x^2$, $g(x)=3$: a) eingeschlossene Fläche $=12$; b) Höhe h, Breit …
