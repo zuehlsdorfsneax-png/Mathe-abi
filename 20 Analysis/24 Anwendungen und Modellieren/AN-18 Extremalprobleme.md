@@ -9,10 +9,10 @@ thema: "24 Anwendungen und Modellieren"
 semester: "Q1"
 lk: nein
 lk_hinweis: ""
-status: transkribiert
-lernblatt: false
-uebungsblatt: false
-karteikarten: false
+status: fertig
+lernblatt: true
+uebungsblatt: true
+karteikarten: true
 quellen:
   - "[[Aufgaben#Seite 24]]"
 ---
@@ -28,10 +28,10 @@ quellen:
 - [[AN-07 Kurvendiskussion]]
 
 ## Blätter
-- Lernblatt: _noch nicht erstellt_
-- Übungsblatt: _noch nicht erstellt_
-- Lösungen: _noch nicht erstellt_
-- Karteikarten: _noch nicht erstellt_
+- Lernblatt: [[AN-18 Extremalprobleme – Lernblatt]]
+- Übungsblatt: [[AN-18 Extremalprobleme – Übung]]
+- Lösungen: [[AN-18 Extremalprobleme – Lösungen]]
+- Karteikarten: [[AN-18 Extremalprobleme – Karteikarten]]
 
 ## Quellen in den Aufzeichnungen
 - [[Aufgaben#Seite 24]] – Extremalproblem Rechteck mit Umfang 28 cm: $A(x)=x\cdot\frac{28-2x}2=14x-x^2$, $A'(x)=14-2x=0\Rightarrow x=7$ …

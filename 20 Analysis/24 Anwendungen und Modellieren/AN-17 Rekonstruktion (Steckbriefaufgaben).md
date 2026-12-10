@@ -9,10 +9,10 @@ thema: "24 Anwendungen und Modellieren"
 semester: "Q1"
 lk: nein
 lk_hinweis: ""
-status: transkribiert
-lernblatt: false
-uebungsblatt: false
-karteikarten: false
+status: fertig
+lernblatt: true
+uebungsblatt: true
+karteikarten: true
 quellen:
   - "[[Merkteil#Seite 19]]"
   - "[[Merkteil#Seite 49]]"
@@ -34,10 +34,10 @@ quellen:
 - [[AN-07 Kurvendiskussion]]
 
 ## Blätter
-- Lernblatt: _noch nicht erstellt_
-- Übungsblatt: _noch nicht erstellt_
-- Lösungen: _noch nicht erstellt_
-- Karteikarten: _noch nicht erstellt_
+- Lernblatt: [[AN-17 Rekonstruktion (Steckbriefaufgaben) – Lernblatt]]
+- Übungsblatt: [[AN-17 Rekonstruktion (Steckbriefaufgaben) – Übung]]
+- Lösungen: [[AN-17 Rekonstruktion (Steckbriefaufgaben) – Lösungen]]
+- Karteikarten: [[AN-17 Rekonstruktion (Steckbriefaufgaben) – Karteikarten]]
 
 ## Quellen in den Aufzeichnungen
 - [[Merkteil#Seite 19]] – Rekonstruktion von Funktionen: 1. Eigenschaften und Bedingungen erfassen und übersetzen; 2. allgemeine Form de …

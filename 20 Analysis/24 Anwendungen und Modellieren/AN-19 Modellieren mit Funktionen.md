@@ -9,10 +9,10 @@ thema: "24 Anwendungen und Modellieren"
 semester: "Q1–Q4"
 lk: nein
 lk_hinweis: ""
-status: transkribiert
-lernblatt: false
-uebungsblatt: false
-karteikarten: false
+status: fertig
+lernblatt: true
+uebungsblatt: true
+karteikarten: true
 quellen:
   - "[[Merkteil#Seite 9]]"
   - "[[Aufgaben#Seite 16]]"
@@ -32,10 +32,10 @@ quellen:
 - [[AN-11 Bestand und bestimmtes Integral]]
 
 ## Blätter
-- Lernblatt: _noch nicht erstellt_
-- Übungsblatt: _noch nicht erstellt_
-- Lösungen: _noch nicht erstellt_
-- Karteikarten: _noch nicht erstellt_
+- Lernblatt: [[AN-19 Modellieren mit Funktionen – Lernblatt]]
+- Übungsblatt: [[AN-19 Modellieren mit Funktionen – Übung]]
+- Lösungen: [[AN-19 Modellieren mit Funktionen – Lösungen]]
+- Karteikarten: [[AN-19 Modellieren mit Funktionen – Karteikarten]]
 
 ## Quellen in den Aufzeichnungen
 - [[Merkteil#Seite 9]] – Produktintegration (partielle Integration) $\int u'v\,dx=uv-\int uv'\,dx$; Beispiel …
