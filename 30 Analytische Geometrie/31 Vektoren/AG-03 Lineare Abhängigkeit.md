@@ -9,10 +9,10 @@ thema: "31 Vektoren"
 semester: "Q3"
 lk: nein
 lk_hinweis: ""
-status: transkribiert
-lernblatt: false
-uebungsblatt: false
-karteikarten: false
+status: fertig
+lernblatt: true
+uebungsblatt: true
+karteikarten: true
 quellen:
   - "[[Merk#Seite 12]]"
   - "[[Merk#Seite 13]]"
@@ -30,10 +30,10 @@ quellen:
 - [[AG-04 Geraden]]
 
 ## Blätter
-- Lernblatt: _noch nicht erstellt_
-- Übungsblatt: _noch nicht erstellt_
-- Lösungen: _noch nicht erstellt_
-- Karteikarten: _noch nicht erstellt_
+- Lernblatt: [[AG-03 Lineare Abhängigkeit – Lernblatt]]
+- Übungsblatt: [[AG-03 Lineare Abhängigkeit – Übung]]
+- Lösungen: [[AG-03 Lineare Abhängigkeit – Lösungen]]
+- Karteikarten: [[AG-03 Lineare Abhängigkeit – Karteikarten]]
 
 ## Quellen in den Aufzeichnungen
 - [[Merk#Seite 12]] – Kollinearität von Vektoren

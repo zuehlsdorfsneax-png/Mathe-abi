@@ -9,10 +9,10 @@ thema: "31 Vektoren"
 semester: "Q3"
 lk: nein
 lk_hinweis: ""
-status: transkribiert
-lernblatt: false
-uebungsblatt: false
-karteikarten: false
+status: fertig
+lernblatt: true
+uebungsblatt: true
+karteikarten: true
 quellen:
   - "[[Merk#Seite 7]]"
   - "[[Merk#Seite 8]]"
@@ -33,10 +33,10 @@ quellen:
 - [[AG-03 Lineare Abhängigkeit]]
 
 ## Blätter
-- Lernblatt: _noch nicht erstellt_
-- Übungsblatt: _noch nicht erstellt_
-- Lösungen: _noch nicht erstellt_
-- Karteikarten: _noch nicht erstellt_
+- Lernblatt: [[AG-02 Vektoren und Rechenregeln – Lernblatt]]
+- Übungsblatt: [[AG-02 Vektoren und Rechenregeln – Übung]]
+- Lösungen: [[AG-02 Vektoren und Rechenregeln – Lösungen]]
+- Karteikarten: [[AG-02 Vektoren und Rechenregeln – Karteikarten]]
 
 ## Quellen in den Aufzeichnungen
 - [[Merk#Seite 7]] – Vektoren im dreidimensionalen Raum
