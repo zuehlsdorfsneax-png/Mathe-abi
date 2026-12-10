@@ -9,10 +9,10 @@ thema: "10 Grundlagen"
 semester: "EP"
 lk: nein
 lk_hinweis: ""
-status: transkribiert
-lernblatt: false
-uebungsblatt: false
-karteikarten: false
+status: fertig
+lernblatt: true
+uebungsblatt: true
+karteikarten: true
 quellen:
   - "[[Merkteil#Seite 22]]"
 ---
@@ -28,10 +28,10 @@ quellen:
 - [[AN-02 e- und ln-Funktion]]
 
 ## Blätter
-- Lernblatt: _noch nicht erstellt_
-- Übungsblatt: _noch nicht erstellt_
-- Lösungen: _noch nicht erstellt_
-- Karteikarten: _noch nicht erstellt_
+- Lernblatt: [[GR-05 Umkehrfunktionen – Lernblatt]]
+- Übungsblatt: [[GR-05 Umkehrfunktionen – Übung]]
+- Lösungen: [[GR-05 Umkehrfunktionen – Lösungen]]
+- Karteikarten: [[GR-05 Umkehrfunktionen – Karteikarten]]
 
 ## Quellen in den Aufzeichnungen
 - [[Merkteil#Seite 22]] – Exponentialfunktion: Argument im Exponenten, Beispiel $10^x$; Umkehrfunktion = Logarithmus: $f(x)=6^x$ …

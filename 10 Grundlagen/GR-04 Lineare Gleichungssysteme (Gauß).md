@@ -9,10 +9,10 @@ thema: "10 Grundlagen"
 semester: "EP/Q3"
 lk: nein
 lk_hinweis: ""
-status: transkribiert
-lernblatt: false
-uebungsblatt: false
-karteikarten: false
+status: fertig
+lernblatt: true
+uebungsblatt: true
+karteikarten: true
 quellen:
   - "[[Merk#Seite 14]]"
   - "[[Merk#Seite 15]]"
@@ -41,10 +41,10 @@ quellen:
 - [[AG-06 Lagebeziehungen mit Ebenen]]
 
 ## Blätter
-- Lernblatt: _noch nicht erstellt_
-- Übungsblatt: _noch nicht erstellt_
-- Lösungen: _noch nicht erstellt_
-- Karteikarten: _noch nicht erstellt_
+- Lernblatt: [[GR-04 Lineare Gleichungssysteme (Gauß) – Lernblatt]]
+- Übungsblatt: [[GR-04 Lineare Gleichungssysteme (Gauß) – Übung]]
+- Lösungen: [[GR-04 Lineare Gleichungssysteme (Gauß) – Lösungen]]
+- Karteikarten: [[GR-04 Lineare Gleichungssysteme (Gauß) – Karteikarten]]
 
 ## Quellen in den Aufzeichnungen
 - [[Merk#Seite 14]] – Lineare Gleichungssysteme mit 2 Variablen (Gleichsetzungsverfahren)

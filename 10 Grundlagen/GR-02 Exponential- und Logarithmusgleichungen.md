@@ -9,10 +9,10 @@ thema: "10 Grundlagen"
 semester: "EP"
 lk: nein
 lk_hinweis: ""
-status: transkribiert
-lernblatt: false
-uebungsblatt: false
-karteikarten: false
+status: fertig
+lernblatt: true
+uebungsblatt: true
+karteikarten: true
 quellen:
   - "[[Merkteil#Seite 4]]"
   - "[[Merkteil#Seite 5]]"
@@ -29,10 +29,10 @@ quellen:
 - [[AN-02 e- und ln-Funktion]]
 
 ## Blätter
-- Lernblatt: _noch nicht erstellt_
-- Übungsblatt: _noch nicht erstellt_
-- Lösungen: _noch nicht erstellt_
-- Karteikarten: _noch nicht erstellt_
+- Lernblatt: [[GR-02 Exponential- und Logarithmusgleichungen – Lernblatt]]
+- Übungsblatt: [[GR-02 Exponential- und Logarithmusgleichungen – Übung]]
+- Lösungen: [[GR-02 Exponential- und Logarithmusgleichungen – Lösungen]]
+- Karteikarten: [[GR-02 Exponential- und Logarithmusgleichungen – Karteikarten]]
 
 ## Quellen in den Aufzeichnungen
 - [[Merkteil#Seite 4]] – Natürlicher Logarithmus = Logarithmus zur Basis e, $\ln(a)=\log_e(a)$ für $a>0$.

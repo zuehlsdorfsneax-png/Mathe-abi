@@ -9,10 +9,10 @@ thema: "10 Grundlagen"
 semester: "EP"
 lk: nein
 lk_hinweis: ""
-status: transkribiert
-lernblatt: false
-uebungsblatt: false
-karteikarten: false
+status: fertig
+lernblatt: true
+uebungsblatt: true
+karteikarten: true
 quellen:
   - "[[Merkteil#Seite 50]]"
   - "[[Merkteil#Seite 51]]"
@@ -37,10 +37,10 @@ quellen:
 - [[AN-17 Rekonstruktion (Steckbriefaufgaben)]]
 
 ## Blätter
-- Lernblatt: _noch nicht erstellt_
-- Übungsblatt: _noch nicht erstellt_
-- Lösungen: _noch nicht erstellt_
-- Karteikarten: _noch nicht erstellt_
+- Lernblatt: [[GR-01 Gleichungen lösen – Lernblatt]]
+- Übungsblatt: [[GR-01 Gleichungen lösen – Übung]]
+- Lösungen: [[GR-01 Gleichungen lösen – Lösungen]]
+- Karteikarten: [[GR-01 Gleichungen lösen – Karteikarten]]
 
 ## Quellen in den Aufzeichnungen
 - [[Merkteil#Seite 50]] – Umwandlung Normalform → Scheitelpunktform (quadratische Ergänzung, eingeklebt): $y=x^2+8x-4=(x+4)^2-20$ …
