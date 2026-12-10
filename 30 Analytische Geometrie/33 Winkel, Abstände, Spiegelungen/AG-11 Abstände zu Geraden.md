@@ -9,10 +9,10 @@ thema: "33 Winkel, Abstände, Spiegelungen"
 semester: "Q3"
 lk: ja
 lk_hinweis: ""
-status: transkribiert
-lernblatt: false
-uebungsblatt: false
-karteikarten: false
+status: fertig
+lernblatt: true
+uebungsblatt: true
+karteikarten: true
 quellen:
   - "[[Merk#Seite 47]]"
 ---
@@ -30,10 +30,10 @@ quellen:
 - [[AG-10 Abstände zu Ebenen]]
 
 ## Blätter
-- Lernblatt: _noch nicht erstellt_
-- Übungsblatt: _noch nicht erstellt_
-- Lösungen: _noch nicht erstellt_
-- Karteikarten: _noch nicht erstellt_
+- Lernblatt: [[AG-11 Abstände zu Geraden – Lernblatt]]
+- Übungsblatt: [[AG-11 Abstände zu Geraden – Übung]]
+- Lösungen: [[AG-11 Abstände zu Geraden – Lösungen]]
+- Karteikarten: [[AG-11 Abstände zu Geraden – Karteikarten]]
 
 ## Quellen in den Aufzeichnungen
 - [[Merk#Seite 47]] – Der Abstand zwischen Gerade und Punkt – $g: \vec x = \vec p + r\vec u$, $A(x_1|x_2|x_3)$. Der Abstand ist der …

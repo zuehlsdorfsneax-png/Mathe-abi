@@ -9,10 +9,10 @@ thema: "33 Winkel, Abstände, Spiegelungen"
 semester: "Q3"
 lk: nein
 lk_hinweis: ""
-status: transkribiert
-lernblatt: false
-uebungsblatt: false
-karteikarten: false
+status: fertig
+lernblatt: true
+uebungsblatt: true
+karteikarten: true
 quellen:
   - "[[Merk#Seite 42]]"
   - "[[Merk#Seite 43]]"
@@ -33,10 +33,10 @@ quellen:
 - [[AG-05 Ebenen und Ebenenformen]]
 
 ## Blätter
-- Lernblatt: _noch nicht erstellt_
-- Übungsblatt: _noch nicht erstellt_
-- Lösungen: _noch nicht erstellt_
-- Karteikarten: _noch nicht erstellt_
+- Lernblatt: [[AG-10 Abstände zu Ebenen – Lernblatt]]
+- Übungsblatt: [[AG-10 Abstände zu Ebenen – Übung]]
+- Lösungen: [[AG-10 Abstände zu Ebenen – Lösungen]]
+- Karteikarten: [[AG-10 Abstände zu Ebenen – Karteikarten]]
 
 ## Quellen in den Aufzeichnungen
 - [[Merk#Seite 42]] – Winkel zwischen Vektoren ($\vec a, \vec b \neq \vec 0$) …

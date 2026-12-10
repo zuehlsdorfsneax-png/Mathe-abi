@@ -9,10 +9,10 @@ thema: "32 Geraden und Ebenen"
 semester: "Q3"
 lk: ja
 lk_hinweis: ""
-status: transkribiert
-lernblatt: false
-uebungsblatt: false
-karteikarten: false
+status: fertig
+lernblatt: true
+uebungsblatt: true
+karteikarten: true
 quellen:
   - "[[Merk#Seite 31]]"
   - "[[Unbenannt#Seite 2]]"
@@ -31,10 +31,10 @@ quellen:
 - [[AN-08 Scharen und Ortskurven]]
 
 ## Blätter
-- Lernblatt: _noch nicht erstellt_
-- Übungsblatt: _noch nicht erstellt_
-- Lösungen: _noch nicht erstellt_
-- Karteikarten: _noch nicht erstellt_
+- Lernblatt: [[AG-07 Geraden- und Ebenenscharen – Lernblatt]]
+- Übungsblatt: [[AG-07 Geraden- und Ebenenscharen – Übung]]
+- Lösungen: [[AG-07 Geraden- und Ebenenscharen – Lösungen]]
+- Karteikarten: [[AG-07 Geraden- und Ebenenscharen – Karteikarten]]
 
 ## Quellen in den Aufzeichnungen
 - [[Merk#Seite 31]] – Aufgabe Geradenschar und Ebene …

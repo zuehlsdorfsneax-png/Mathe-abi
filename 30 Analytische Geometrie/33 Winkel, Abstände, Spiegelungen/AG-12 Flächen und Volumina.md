@@ -9,10 +9,10 @@ thema: "33 Winkel, Abstände, Spiegelungen"
 semester: "Q3"
 lk: nein
 lk_hinweis: ""
-status: transkribiert
-lernblatt: false
-uebungsblatt: false
-karteikarten: false
+status: fertig
+lernblatt: true
+uebungsblatt: true
+karteikarten: true
 quellen:
   - "[[Merk#Seite 32]]"
   - "[[Merk#Seite 46]]"
@@ -32,10 +32,10 @@ quellen:
 - [[AG-10 Abstände zu Ebenen]]
 
 ## Blätter
-- Lernblatt: _noch nicht erstellt_
-- Übungsblatt: _noch nicht erstellt_
-- Lösungen: _noch nicht erstellt_
-- Karteikarten: _noch nicht erstellt_
+- Lernblatt: [[AG-12 Flächen und Volumina – Lernblatt]]
+- Übungsblatt: [[AG-12 Flächen und Volumina – Übung]]
+- Lösungen: [[AG-12 Flächen und Volumina – Lösungen]]
+- Karteikarten: [[AG-12 Flächen und Volumina – Karteikarten]]
 
 ## Quellen in den Aufzeichnungen
 - [[Merk#Seite 32]] – Das Kreuzprodukt (Vektorprodukt) $\vec a \times \vec b \in \mathbb{R}^3$
