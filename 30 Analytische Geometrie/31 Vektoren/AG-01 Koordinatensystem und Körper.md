@@ -9,10 +9,10 @@ thema: "31 Vektoren"
 semester: "Q3"
 lk: nein
 lk_hinweis: ""
-status: transkribiert
-lernblatt: false
-uebungsblatt: false
-karteikarten: false
+status: fertig
+lernblatt: true
+uebungsblatt: true
+karteikarten: true
 quellen:
   - "[[Merk#Seite 1]]"
   - "[[Merk#Seite 3]]"
@@ -32,10 +32,10 @@ quellen:
 - [[AG-12 Flächen und Volumina]]
 
 ## Blätter
-- Lernblatt: _noch nicht erstellt_
-- Übungsblatt: _noch nicht erstellt_
-- Lösungen: _noch nicht erstellt_
-- Karteikarten: _noch nicht erstellt_
+- Lernblatt: [[AG-01 Koordinatensystem und Körper – Lernblatt]]
+- Übungsblatt: [[AG-01 Koordinatensystem und Körper – Übung]]
+- Lösungen: [[AG-01 Koordinatensystem und Körper – Lösungen]]
+- Karteikarten: [[AG-01 Koordinatensystem und Körper – Karteikarten]]
 
 ## Quellen in den Aufzeichnungen
 - [[Merk#Seite 1]] – Punkte im dreidimensionalen Raum
