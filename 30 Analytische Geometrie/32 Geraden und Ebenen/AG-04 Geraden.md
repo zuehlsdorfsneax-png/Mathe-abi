@@ -9,10 +9,10 @@ thema: "32 Geraden und Ebenen"
 semester: "Q3"
 lk: nein
 lk_hinweis: ""
-status: transkribiert
-lernblatt: false
-uebungsblatt: false
-karteikarten: false
+status: fertig
+lernblatt: true
+uebungsblatt: true
+karteikarten: true
 quellen:
   - "[[Merk#Seite 17]]"
   - "[[Merk#Seite 18]]"
@@ -44,10 +44,10 @@ quellen:
 - [[AG-03 Lineare Abhängigkeit]]
 
 ## Blätter
-- Lernblatt: _noch nicht erstellt_
-- Übungsblatt: _noch nicht erstellt_
-- Lösungen: _noch nicht erstellt_
-- Karteikarten: _noch nicht erstellt_
+- Lernblatt: [[AG-04 Geraden – Lernblatt]]
+- Übungsblatt: [[AG-04 Geraden – Übung]]
+- Lösungen: [[AG-04 Geraden – Lösungen]]
+- Karteikarten: [[AG-04 Geraden – Karteikarten]]
 
 ## Quellen in den Aufzeichnungen
 - [[Merk#Seite 17]] – Folie „Einstieg“: Eine Gerade im Raum entsteht durch einen festen Startpunkt und eine Bewegungsrichtung, besch …
