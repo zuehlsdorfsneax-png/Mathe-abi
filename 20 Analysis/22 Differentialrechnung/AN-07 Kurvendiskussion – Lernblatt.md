@@ -135,7 +135,7 @@ x=1.549|black|dashed
 - [[AN-06 Ableitungsregeln]]: $f'$, $f''$.
 - [[AN-09 Graph von f, f', F]]: Zusammenhang der Graphen.
 - [[AN-10 Tangenten, Normalen, Schnittwinkel]]: Steigung in einem Punkt.
-- [[GR-01 Gleichungen und Polynomdivision]]: Nullstellen.
+- [[GR-01 Gleichungen lösen]]: Nullstellen.
 
 ## Quelle
 - Aufzeichnungen: [[Merkteil#Seite 17]], [[Merkteil#Seite 24]], [[Aufgaben#Seite 6]], [[Aufgaben#Seite 17]], [[Aufgaben#Seite 19]], [[Aufgaben#Seite 20]], [[Aufgaben#Seite 30]]

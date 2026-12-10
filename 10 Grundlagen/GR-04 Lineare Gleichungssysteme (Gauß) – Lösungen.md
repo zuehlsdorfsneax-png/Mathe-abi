@@ -56,3 +56,9 @@ Zu: [[GR-04 Lineare Gleichungssysteme (Gauß) – Übung]]
 > a) II $-2$I: $0=1$ → keine Lösung
 > b) I + II $=$ III → eine Zeile wird $0=0$; $z=t$: aus I+II: $2x+3t=3$ → $x=1{,}5-1{,}5t$; $y=2-x-t=0{,}5+0{,}5t$
 > $\mathbb L=\{(1{,}5-1{,}5t\vert0{,}5+0{,}5t\vert t)\}$
+
+## Aufgabe 8
+
+> [!success]- Lösung Aufgabe 8
+> $c=1$; $a+b=-1$; $4a+2b=2$ → $2a=4$ → $a=2$, $b=-3$
+> $f(x)=2x^2-3x+1$; Probe $f(2)=8-6+1=3$ ✓

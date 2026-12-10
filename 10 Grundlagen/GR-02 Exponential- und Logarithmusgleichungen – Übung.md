@@ -11,7 +11,7 @@ stand: 2026-12-10
 Zum Thema: [[GR-02 Exponential- und Logarithmusgleichungen]] · Lernblatt: [[GR-02 Exponential- und Logarithmusgleichungen – Lernblatt]] · Lösungen: [[GR-02 Exponential- und Logarithmusgleichungen – Lösungen]]
 
 > [!note] Hinweise
-> 7 Aufgaben, gestuft nach Anforderungsbereich. **(ohne TR)** = hilfsmittelfrei wie Teil A. Tipps sind eingeklappt: erst selbst probieren.
+> 8 Aufgaben, gestuft nach Anforderungsbereich. **(ohne TR)** = hilfsmittelfrei wie Teil A. Tipps sind eingeklappt: erst selbst probieren.
 
 ## 🟢 Leicht (AFB I)
 
@@ -35,7 +35,10 @@ Zum Thema: [[GR-02 Exponential- und Logarithmusgleichungen]] · Lernblatt: [[GR-
 > [!todo] Aufgabe 6 (ohne TR)
 > Löse $\log_2(x)+\log_2(x-2)=3$.
 
+> [!todo] Aufgabe 7 (ohne TR)
+> Löse $\log_3(x-1)=2$.
+
 ## 🔴 Schwer (AFB III)
 
-> [!todo] Aufgabe 7 (ohne TR)
+> [!todo] Aufgabe 8 (ohne TR)
 > Löse $e^{2x}-3e^x+2=0$.

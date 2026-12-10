@@ -52,6 +52,11 @@ Zu: [[AN-19 Modellieren mit Funktionen – Übung]]
 ## Aufgabe 7
 
 > [!success]- Lösung Aufgabe 7
+> $F(3)-F(0)=1{,}2e^3-4{,}8\approx19{,}30$ → etwa $19\,300$ Kranke mehr als zu Beginn
+
+## Aufgabe 8
+
+> [!success]- Lösung Aufgabe 8
 > a) $70e^{-0{,}1t}=20$ → $t=-10\ln\frac27\approx12{,}5$ min
 > b) $T'(t)=-7e^{-0{,}1t}$, $T'(0)=-7$ °C pro min
 > c) $t\to\infty$: $T\to20$ °C (Raumtemperatur)

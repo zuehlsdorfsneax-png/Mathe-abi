@@ -11,7 +11,7 @@ stand: 2026-12-10
 Zum Thema: [[AN-16 Parameter aus Fläche oder Volumen]] · Lernblatt: [[AN-16 Parameter aus Fläche oder Volumen – Lernblatt]] · Lösungen: [[AN-16 Parameter aus Fläche oder Volumen – Lösungen]]
 
 > [!note] Hinweise
-> 7 Aufgaben, gestuft nach Anforderungsbereich. **(ohne TR)** = hilfsmittelfrei wie Teil A. Tipps sind eingeklappt: erst selbst probieren.
+> 8 Aufgaben, gestuft nach Anforderungsbereich. **(ohne TR)** = hilfsmittelfrei wie Teil A. Tipps sind eingeklappt: erst selbst probieren.
 
 ## 🟢 Leicht (AFB I)
 
@@ -32,10 +32,13 @@ Zum Thema: [[AN-16 Parameter aus Fläche oder Volumen]] · Lernblatt: [[AN-16 Pa
 > [!todo] Aufgabe 5 (ohne TR)
 > Bestimme alle $b>0$ mit $\int_0^b(4-x)\,dx=6$. Für welches $b$ ist $6$ auch der Flächeninhalt?
 
+> [!todo] Aufgabe 6 (ohne TR)
+> Für welches $b>0$ gilt $\int_0^be^x\,dx=1$?
+
 ## 🔴 Schwer (AFB III)
 
-> [!todo] Aufgabe 6 (ohne TR)
+> [!todo] Aufgabe 7 (ohne TR)
 > *(Ergänzung)* Der Graph von $f(x)=\sqrt x$ rotiert auf $[0;b]$ um die $x$-Achse. Für welches $b$ ist das Volumen $8\pi$?
 
-> [!todo] Aufgabe 7 (ohne TR)
+> [!todo] Aufgabe 8 (ohne TR)
 > *(Ergänzung)* $f_a(x)=ax$ rotiert auf $[0;3]$ um die $x$-Achse. Für welches $a>0$ ist $V=36\pi$?

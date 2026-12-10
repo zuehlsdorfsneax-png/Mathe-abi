@@ -11,7 +11,7 @@ stand: 2026-12-10
 Zum Thema: [[AN-08 Scharen und Ortskurven]] · Lernblatt: [[AN-08 Scharen und Ortskurven – Lernblatt]] · Lösungen: [[AN-08 Scharen und Ortskurven – Lösungen]]
 
 > [!note] Hinweise
-> 7 Aufgaben, gestuft nach Anforderungsbereich. **(ohne TR)** = hilfsmittelfrei wie Teil A. Tipps sind eingeklappt: erst selbst probieren.
+> 8 Aufgaben, gestuft nach Anforderungsbereich. **(ohne TR)** = hilfsmittelfrei wie Teil A. Tipps sind eingeklappt: erst selbst probieren.
 
 ## 🟢 Leicht (AFB I)
 
@@ -32,10 +32,13 @@ Zum Thema: [[AN-08 Scharen und Ortskurven]] · Lernblatt: [[AN-08 Scharen und Or
 > [!todo] Aufgabe 5 (ohne TR)
 > $f_t(x)=x^3-3t^2x$, $t>0$. Bestimme die Extrempunkte und die Ortskurve der Tiefpunkte.
 
+> [!todo] Aufgabe 6 (ohne TR)
+> $f_a(x)=x^2-2ax+1$. Bestimme den Scheitelpunkt und die Ortskurve der Scheitelpunkte.
+
 ## 🔴 Schwer (AFB III)
 
-> [!todo] Aufgabe 6 (ohne TR)
+> [!todo] Aufgabe 7 (ohne TR)
 > ([[Merkteil#Seite 18]]) $h_a(x)=ax^3-4x$, $a\neq0$. Bestimme die Tangente $t_a$ an der Stelle $x=1$. Für welches $a$ hat die Tangente die Steigung $2$?
 
-> [!todo] Aufgabe 7
+> [!todo] Aufgabe 8
 > $f_a(x)=x^3-ax^2$. Zeige: Wendepunkt und Tiefpunkt liegen für jedes $a>0$ auf Kurven, die sich nur um einen Faktor unterscheiden. Welcher Faktor?

@@ -50,4 +50,9 @@ Zu: [[GR-02 Exponential- und Logarithmusgleichungen – Übung]]
 ## Aufgabe 7
 
 > [!success]- Lösung Aufgabe 7
+> $x-1=3^2=9$ → $x=10$ ($10-1>0$ ✓)
+
+## Aufgabe 8
+
+> [!success]- Lösung Aufgabe 8
 > $z=e^x$: $z^2-3z+2=0$ → $z=1$ oder $z=2$ → $x=0$ oder $x=\ln2$

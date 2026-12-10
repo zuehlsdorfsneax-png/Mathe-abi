@@ -48,12 +48,18 @@ Zu: [[AN-18 Extremalprobleme – Übung]]
 ## Aufgabe 6
 
 > [!success]- Lösung Aufgabe 6
-> $d^2=x^4-3x^2+4$; $(d^2)'=4x^3-6x=0$ → $x^2=1{,}5$ → $x=\sqrt{1{,}5}\approx1{,}22$
-> Punkt $(1{,}22\vert1{,}5)$, $d=\sqrt{1{,}75}\approx1{,}32$
+> $2x+y=40$ → $y=40-2x$; $A(x)=x(40-2x)=40x-2x^2$, $0<x<20$
+> $A'=40-4x=0$ → $x=10$, $y=20$; $A''=-4<0$; $A=200\ \text m^2$
 
 ## Aufgabe 7
 
 > [!success]- Lösung Aufgabe 7
+> $d^2=x^4-3x^2+4$; $(d^2)'=4x^3-6x=0$ → $x^2=1{,}5$ → $x=\sqrt{1{,}5}\approx1{,}22$
+> Punkt $(1{,}22\vert1{,}5)$, $d=\sqrt{1{,}75}\approx1{,}32$
+
+## Aufgabe 8
+
+> [!success]- Lösung Aufgabe 8
 > $V=\pi r^2h=1000$ → $h=\frac{1000}{\pi r^2}$; $O(r)=2\pi r^2+2\pi rh=2\pi r^2+\frac{2000}{r}$
 > $O'=4\pi r-\frac{2000}{r^2}=0$ → $r^3=\frac{500}{\pi}$ → $r\approx5{,}42$ cm, $h\approx10{,}84$ cm ($h=2r$)
 > $O\approx553{,}6\ \text{cm}^2$

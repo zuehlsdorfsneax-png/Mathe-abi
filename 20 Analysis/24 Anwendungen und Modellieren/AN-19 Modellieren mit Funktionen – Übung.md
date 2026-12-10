@@ -11,7 +11,7 @@ stand: 2026-12-10
 Zum Thema: [[AN-19 Modellieren mit Funktionen]] · Lernblatt: [[AN-19 Modellieren mit Funktionen – Lernblatt]] · Lösungen: [[AN-19 Modellieren mit Funktionen – Lösungen]]
 
 > [!note] Hinweise
-> 7 Aufgaben, gestuft nach Anforderungsbereich. **(ohne TR)** = hilfsmittelfrei wie Teil A. Tipps sind eingeklappt: erst selbst probieren.
+> 8 Aufgaben, gestuft nach Anforderungsbereich. **(ohne TR)** = hilfsmittelfrei wie Teil A. Tipps sind eingeklappt: erst selbst probieren.
 
 ## 🟢 Leicht (AFB I)
 
@@ -39,9 +39,12 @@ Zum Thema: [[AN-19 Modellieren mit Funktionen]] · Lernblatt: [[AN-19 Modelliere
 > [!todo] Aufgabe 6
 > *(Ergänzung)* Eine Bakterienkultur wächst nach $N(t)=200\cdot1{,}08^t$ ($t$ in h). Wann hat sie sich verdoppelt?
 
+> [!todo] Aufgabe 7
+> ([[Merkteil#Seite 9]]) Um wie viele Kranke nimmt der Krankenstand mit $f(t)=(3{,}6-1{,}2t)e^t$ (Tausend pro Woche) bis zu seinem Maximum nach 3 Wochen zu? Nutze $F(t)=e^t(4{,}8-1{,}2t)$.
+
 ## 🔴 Schwer (AFB III)
 
-> [!todo] Aufgabe 7
+> [!todo] Aufgabe 8
 > *(Ergänzung)* Kaffee kühlt nach $T(t)=20+70e^{-0{,}1t}$ ab ($t$ in min, $T$ in °C).
 > a) Wann ist er auf $40$ °C abgekühlt?
 > b) Wie schnell kühlt er zu Beginn ab?

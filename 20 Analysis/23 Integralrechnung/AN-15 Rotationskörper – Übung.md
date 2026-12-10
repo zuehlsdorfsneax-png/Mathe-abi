@@ -11,7 +11,7 @@ stand: 2026-12-10
 Zum Thema: [[AN-15 Rotationskörper]] · Lernblatt: [[AN-15 Rotationskörper – Lernblatt]] · Lösungen: [[AN-15 Rotationskörper – Lösungen]]
 
 > [!note] Hinweise
-> 7 Aufgaben, gestuft nach Anforderungsbereich. **(ohne TR)** = hilfsmittelfrei wie Teil A. Tipps sind eingeklappt: erst selbst probieren.
+> 8 Aufgaben, gestuft nach Anforderungsbereich. **(ohne TR)** = hilfsmittelfrei wie Teil A. Tipps sind eingeklappt: erst selbst probieren.
 
 ## 🟢 Leicht (AFB I)
 
@@ -32,10 +32,13 @@ Zum Thema: [[AN-15 Rotationskörper]] · Lernblatt: [[AN-15 Rotationskörper –
 > [!todo] Aufgabe 5
 > Eine Vase entsteht durch Rotation von $f(x)=\sqrt x+1$ auf $[0;4]$ (Einheit dm). Wie viel Liter fasst sie (ohne Wandstärke)?
 
+> [!todo] Aufgabe 6 (ohne TR)
+> Berechne das Rotationsvolumen für $f(x)=\frac1x$ auf $[1;3]$.
+
 ## 🔴 Schwer (AFB III)
 
-> [!todo] Aufgabe 6 (ohne TR)
+> [!todo] Aufgabe 7 (ohne TR)
 > *(Ergänzung)* Zeige mit $f(x)=\sqrt{9-x^2}$ auf $[-3;3]$, dass die Kugel mit Radius 3 das Volumen $36\pi$ hat.
 
-> [!todo] Aufgabe 7 (ohne TR)
+> [!todo] Aufgabe 8 (ohne TR)
 > *(Ergänzung)* Zeige: Rotiert $f(x)=\frac rhx$ auf $[0;h]$, entsteht ein Kegel mit $V=\frac13\pi r^2h$.

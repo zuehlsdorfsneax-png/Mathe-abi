@@ -11,7 +11,7 @@ stand: 2026-12-10
 Zum Thema: [[GR-04 Lineare Gleichungssysteme (Gauß)]] · Lernblatt: [[GR-04 Lineare Gleichungssysteme (Gauß) – Lernblatt]] · Lösungen: [[GR-04 Lineare Gleichungssysteme (Gauß) – Lösungen]]
 
 > [!note] Hinweise
-> 7 Aufgaben, gestuft nach Anforderungsbereich. **(ohne TR)** = hilfsmittelfrei wie Teil A. Tipps sind eingeklappt: erst selbst probieren.
+> 8 Aufgaben, gestuft nach Anforderungsbereich. **(ohne TR)** = hilfsmittelfrei wie Teil A. Tipps sind eingeklappt: erst selbst probieren.
 
 ## 🟢 Leicht (AFB I)
 
@@ -42,3 +42,6 @@ Zum Thema: [[GR-04 Lineare Gleichungssysteme (Gauß)]] · Lernblatt: [[GR-04 Lin
 > Untersuche die Lösbarkeit:
 > a) $x+y+z=1$; $2x+2y+2z=3$; $x-y=0$
 > b) $x+y+z=2$; $x-y+2z=1$; $2x+3z=3$
+
+> [!todo] Aufgabe 8 (ohne TR)
+> Bestimme die Parabel $f(x)=ax^2+bx+c$ durch $(0\vert1)$, $(1\vert0)$, $(2\vert3)$ (vgl. [[AN-17 Rekonstruktion (Steckbriefaufgaben)]]).

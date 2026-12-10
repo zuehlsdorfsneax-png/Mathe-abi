@@ -11,7 +11,7 @@ stand: 2026-12-10
 Zum Thema: [[AN-18 Extremalprobleme]] · Lernblatt: [[AN-18 Extremalprobleme – Lernblatt]] · Lösungen: [[AN-18 Extremalprobleme – Lösungen]]
 
 > [!note] Hinweise
-> 7 Aufgaben, gestuft nach Anforderungsbereich. **(ohne TR)** = hilfsmittelfrei wie Teil A. Tipps sind eingeklappt: erst selbst probieren.
+> 8 Aufgaben, gestuft nach Anforderungsbereich. **(ohne TR)** = hilfsmittelfrei wie Teil A. Tipps sind eingeklappt: erst selbst probieren.
 
 ## 🟢 Leicht (AFB I)
 
@@ -32,13 +32,16 @@ Zum Thema: [[AN-18 Extremalprobleme]] · Lernblatt: [[AN-18 Extremalprobleme –
 > [!todo] Aufgabe 5 (ohne TR)
 > Aus einem quadratischen Blech ($12\times12$ cm) wird an jeder Ecke ein Quadrat mit Seite $x$ ausgeschnitten und eine offene Schachtel gefaltet. Für welches $x$ ist das Volumen maximal?
 
+> [!todo] Aufgabe 6 (ohne TR)
+> An einer Hauswand soll mit $40$ m Zaun ein rechteckiges Beet abgegrenzt werden (Wand = vierte Seite). Welche Maße ergeben die größte Fläche?
+
 ## 🔴 Schwer (AFB III)
 
-> [!todo] Aufgabe 6
+> [!todo] Aufgabe 7
 > Welcher Punkt auf der Parabel $y=x^2$ ($x>0$) hat den kleinsten Abstand zu $P(0\vert2)$?
 
 > [!hint]- Tipp
 > Tipp: Minimiere $d^2(x)=x^2+(x^2-2)^2$.
 
-> [!todo] Aufgabe 7
+> [!todo] Aufgabe 8
 > Eine zylindrische Dose soll $1$ l ($1000\ \text{cm}^3$) fassen. Für welchen Radius ist die Oberfläche minimal?

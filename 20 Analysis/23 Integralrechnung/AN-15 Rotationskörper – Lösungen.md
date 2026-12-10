@@ -44,9 +44,14 @@ Zu: [[AN-15 Rotationskörper – Übung]]
 ## Aufgabe 6
 
 > [!success]- Lösung Aufgabe 6
-> $V=\pi\int_{-3}^3(9-x^2)\,dx=\pi\left[9x-\frac{x^3}3\right]_{-3}^3=\pi(18-(-18))=36\pi=\frac43\pi\cdot27$ ✓
+> $V=\pi\int_1^3\frac{1}{x^2}\,dx=\pi\left[-\frac1x\right]_1^3=\pi\left(-\frac13+1\right)=\frac23\pi\approx2{,}09$
 
 ## Aufgabe 7
 
 > [!success]- Lösung Aufgabe 7
+> $V=\pi\int_{-3}^3(9-x^2)\,dx=\pi\left[9x-\frac{x^3}3\right]_{-3}^3=\pi(18-(-18))=36\pi=\frac43\pi\cdot27$ ✓
+
+## Aufgabe 8
+
+> [!success]- Lösung Aufgabe 8
 > $V=\pi\int_0^h\frac{r^2}{h^2}x^2\,dx=\pi\frac{r^2}{h^2}\cdot\frac{h^3}{3}=\frac13\pi r^2h$ ✓

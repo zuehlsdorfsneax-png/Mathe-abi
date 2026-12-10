@@ -45,9 +45,14 @@ Zu: [[AN-16 Parameter aus Fläche oder Volumen – Übung]]
 ## Aufgabe 6
 
 > [!success]- Lösung Aufgabe 6
-> $V=\pi\int_0^bx\,dx=\frac{\pi b^2}{2}=8\pi$ → $b=4$
+> $e^b-1=1$ → $b=\ln2\approx0{,}69$
 
 ## Aufgabe 7
 
 > [!success]- Lösung Aufgabe 7
+> $V=\pi\int_0^bx\,dx=\frac{\pi b^2}{2}=8\pi$ → $b=4$
+
+## Aufgabe 8
+
+> [!success]- Lösung Aufgabe 8
 > $V=\pi\int_0^3a^2x^2\,dx=9\pi a^2=36\pi$ → $a=2$

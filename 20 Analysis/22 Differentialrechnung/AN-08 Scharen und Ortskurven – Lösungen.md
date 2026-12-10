@@ -48,12 +48,18 @@ Zu: [[AN-08 Scharen und Ortskurven – Übung]]
 ## Aufgabe 6
 
 > [!success]- Lösung Aufgabe 6
-> $h_a'(x)=3ax^2-4$, $m=3a-4$; $h_a(1)=a-4$
-> $a-4=(3a-4)\cdot1+n$ → $n=-2a$ → $t_a(x)=(3a-4)x-2a$
-> $3a-4=2$ → $a=2$: $t_2(x)=2x-4$
+> $f_a'(x)=2x-2a=0$ → $x=a$, $f_a(a)=1-a^2$ → $S(a\vert1-a^2)$
+> $a=x$ → Ortskurve $y=1-x^2$
 
 ## Aufgabe 7
 
 > [!success]- Lösung Aufgabe 7
+> $h_a'(x)=3ax^2-4$, $m=3a-4$; $h_a(1)=a-4$
+> $a-4=(3a-4)\cdot1+n$ → $n=-2a$ → $t_a(x)=(3a-4)x-2a$
+> $3a-4=2$ → $a=2$: $t_2(x)=2x-4$
+
+## Aufgabe 8
+
+> [!success]- Lösung Aufgabe 8
 > Wendepunkte: $y=-2x^3$; Tiefpunkte: $y=-\frac12x^3$
 > $-2x^3=4\cdot\left(-\frac12x^3\right)$ → Faktor $4$
