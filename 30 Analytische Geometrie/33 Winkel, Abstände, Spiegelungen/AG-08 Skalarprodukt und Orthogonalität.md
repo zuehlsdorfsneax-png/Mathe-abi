@@ -9,10 +9,10 @@ thema: "33 Winkel, Abstände, Spiegelungen"
 semester: "Q3"
 lk: nein
 lk_hinweis: ""
-status: transkribiert
-lernblatt: false
-uebungsblatt: false
-karteikarten: false
+status: fertig
+lernblatt: true
+uebungsblatt: true
+karteikarten: true
 quellen:
   - "[[Merk#Seite 26]]"
   - "[[Übung#Seite 1]]"
@@ -32,10 +32,10 @@ quellen:
 - [[AG-09 Winkel]]
 
 ## Blätter
-- Lernblatt: _noch nicht erstellt_
-- Übungsblatt: _noch nicht erstellt_
-- Lösungen: _noch nicht erstellt_
-- Karteikarten: _noch nicht erstellt_
+- Lernblatt: [[AG-08 Skalarprodukt und Orthogonalität – Lernblatt]]
+- Übungsblatt: [[AG-08 Skalarprodukt und Orthogonalität – Übung]]
+- Lösungen: [[AG-08 Skalarprodukt und Orthogonalität – Lösungen]]
+- Karteikarten: [[AG-08 Skalarprodukt und Orthogonalität – Karteikarten]]
 
 ## Quellen in den Aufzeichnungen
 - [[Merk#Seite 26]] – Zueinander orthogonale Vektoren – Skalarprodukt (Buchauszug eingeklebt)
