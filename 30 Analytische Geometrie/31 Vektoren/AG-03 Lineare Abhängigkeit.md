@@ -1,0 +1,38 @@
+---
+typ: thema
+id: AG-03
+titel: "Lineare Abhängigkeit"
+aliases:
+  - AG-03
+sachgebiet: Analytische Geometrie
+thema: "31 Vektoren"
+semester: "Q3"
+lk: nein
+lk_hinweis: ""
+status: offen
+lernblatt: false
+uebungsblatt: false
+quellen: []
+---
+
+# AG-03 Lineare Abhängigkeit
+
+> [!info] Inhalte laut Abi-Themenliste
+> Linearkombination, Kollinearität, Komplanarität, lineare (Un-)Abhängigkeit.
+
+**Semester:** Q3 · **Niveau:** auch Grundkurs
+
+## Verwandte Themen
+- [[GR-04 Lineare Gleichungssysteme (Gauß)]]
+- [[AG-04 Geraden]]
+
+## Blätter
+- Lernblatt: _noch nicht erstellt_
+- Übungsblatt: _noch nicht erstellt_
+- Lösungen: _noch nicht erstellt_
+
+## Quellen in den Aufzeichnungen
+_Noch keine Seiten zugeordnet._
+
+## Lücken und offene Fragen
+- 

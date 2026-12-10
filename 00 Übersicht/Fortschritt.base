@@ -1,0 +1,78 @@
+filters:
+  and:
+    - 'typ == "thema"'
+    - '!file.inFolder("98 Vorlagen")'
+
+formulas:
+  symbol: 'if(status == "fertig", "✅", if(status == "lücke", "⚠️", if(status == "offen", "⬜", "🟨")))'
+  quellen_anzahl: 'if(quellen, quellen.length, 0)'
+
+properties:
+  note.id:
+    displayName: ID
+  note.titel:
+    displayName: Thema
+  note.semester:
+    displayName: Semester
+  note.lk:
+    displayName: LK
+  note.status:
+    displayName: Status
+  note.lernblatt:
+    displayName: Lernblatt
+  note.uebungsblatt:
+    displayName: Übungsblatt
+  note.sachgebiet:
+    displayName: Sachgebiet
+  formula.symbol:
+    displayName: "✓"
+  formula.quellen_anzahl:
+    displayName: Quellen
+
+views:
+  - type: table
+    name: Alle Themen
+    groupBy:
+      property: note.sachgebiet
+      direction: ASC
+    sort:
+      - property: note.id
+        direction: ASC
+    order:
+      - formula.symbol
+      - file.name
+      - semester
+      - lk
+      - status
+      - formula.quellen_anzahl
+      - lernblatt
+      - uebungsblatt
+    summaries:
+      lernblatt: Checked
+      uebungsblatt: Checked
+
+  - type: table
+    name: Noch offen bis Q3
+    filters:
+      and:
+        - 'status != "fertig"'
+        - 'semester != "Q4"'
+    sort:
+      - property: note.id
+        direction: ASC
+    order:
+      - formula.symbol
+      - file.name
+      - semester
+      - lk
+      - status
+
+  - type: table
+    name: Lücken
+    filters:
+      and:
+        - 'status == "lücke"'
+    order:
+      - file.name
+      - semester
+      - lk

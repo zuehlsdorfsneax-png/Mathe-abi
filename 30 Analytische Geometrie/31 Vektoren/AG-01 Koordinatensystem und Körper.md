@@ -1,0 +1,37 @@
+---
+typ: thema
+id: AG-01
+titel: "Koordinatensystem und Körper"
+aliases:
+  - AG-01
+sachgebiet: Analytische Geometrie
+thema: "31 Vektoren"
+semester: "Q3"
+lk: nein
+lk_hinweis: ""
+status: offen
+lernblatt: false
+uebungsblatt: false
+quellen: []
+---
+
+# AG-01 Koordinatensystem und Körper
+
+> [!info] Inhalte laut Abi-Themenliste
+> Punkte, Strecken, Körper in 2D/3D darstellen; Streckenlänge, Mittelpunkt, Teilverhältnis; Prisma, Pyramide, Zylinder, Kegel.
+
+**Semester:** Q3 · **Niveau:** auch Grundkurs
+
+## Verwandte Themen
+- [[AG-12 Flächen und Volumina]]
+
+## Blätter
+- Lernblatt: _noch nicht erstellt_
+- Übungsblatt: _noch nicht erstellt_
+- Lösungen: _noch nicht erstellt_
+
+## Quellen in den Aufzeichnungen
+_Noch keine Seiten zugeordnet._
+
+## Lücken und offene Fragen
+- 

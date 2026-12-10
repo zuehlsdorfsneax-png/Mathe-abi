@@ -1,0 +1,14 @@
+{
+  "search": "-path:\"98 Vorlagen\" -path:\"91 Eingang\"",
+  "showTags": false,
+  "showAttachments": false,
+  "hideUnresolved": true,
+  "showOrphans": true,
+  "colorGroups": [
+    {"query": "path:\"10 Grundlagen\"", "color": {"a": 1, "rgb": 9408399}},
+    {"query": "path:\"20 Analysis\"", "color": {"a": 1, "rgb": 3836604}},
+    {"query": "path:\"30 Analytische Geometrie\"", "color": {"a": 1, "rgb": 2672479}},
+    {"query": "path:\"40 Stochastik\"", "color": {"a": 1, "rgb": 14251782}}
+  ],
+  "showArrow": false
+}

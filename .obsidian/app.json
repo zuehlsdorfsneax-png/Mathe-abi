@@ -1,0 +1,14 @@
+{
+  "attachmentFolderPath": "99 Anhänge",
+  "newFileLocation": "current",
+  "alwaysUpdateLinks": true,
+  "useMarkdownLinks": false,
+  "newLinkFormat": "shortest",
+  "showInlineTitle": false,
+  "propertiesInDocument": "visible",
+  "readableLineLength": true,
+  "spellcheck": true,
+  "spellcheckLanguages": ["de"],
+  "showUnsupportedFiles": false,
+  "userIgnoreFilters": ["98 Vorlagen/"]
+}

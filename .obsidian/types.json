@@ -1,0 +1,11 @@
+{
+  "types": {
+    "aliases": "aliases",
+    "lernblatt": "checkbox",
+    "uebungsblatt": "checkbox",
+    "geprueft": "checkbox",
+    "quellen": "multitext",
+    "stand": "date",
+    "seiten": "number"
+  }
+}
