@@ -12,4 +12,4 @@ Hier kommen die **unveränderten** PDF-Exporte aus GoodNotes hinein.
 > [!warning] Dateigröße
 > GitHub nimmt keine Dateien über **100 MB** an (ab 50 MB gibt es eine Warnung). Große Notizbücher in GoodNotes vorher aufteilen oder die PDF direkt im Chat hochladen.
 
-Was danach passiert: Claude transkribiert jede PDF einmal nach `2 Quellen/Transkripte/` und ordnet jede Seite einem Thema zu. Die PDFs bleiben hier als Original liegen.
+Was danach passiert: Claude transkribiert jede PDF einmal nach `2 Quellen und Sonstiges/Transkripte/` und ordnet jede Seite einem Thema zu. Die PDFs bleiben hier als Original liegen.

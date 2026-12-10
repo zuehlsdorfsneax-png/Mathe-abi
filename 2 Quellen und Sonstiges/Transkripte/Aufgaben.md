@@ -1,6 +1,6 @@
 ---
 typ: transkript
-pdf: "[[2 Quellen/Originale/Aufgaben.pdf]]"
+pdf: "[[2 Quellen und Sonstiges/Originale/Aufgaben.pdf]]"
 seiten: 35
 zeitraum: "Q1/Q2 Analysis, Stochastik (Aufgaben und Lösungen)"
 status: fertig
@@ -9,7 +9,7 @@ stand: 2026-12-10
 
 # Aufgaben
 
-Original: [[2 Quellen/Originale/Aufgaben.pdf]]
+Original: [[2 Quellen und Sonstiges/Originale/Aufgaben.pdf]]
 
 > [!info] Legende
 > ⚠️ = Fehler in der Mitschrift, Korrektur steht daneben. `[…]` = unsicher oder unleserlich. Seiten ohne ID sind Sek-I-Stoff oder organisatorisch (siehe [[00 Was gehört hierher]]).

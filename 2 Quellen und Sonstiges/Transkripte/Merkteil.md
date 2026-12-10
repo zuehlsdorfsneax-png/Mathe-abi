@@ -1,6 +1,6 @@
 ---
 typ: transkript
-pdf: "[[2 Quellen/Originale/Merkteil.pdf]]"
+pdf: "[[2 Quellen und Sonstiges/Originale/Merkteil.pdf]]"
 seiten: 67
 zeitraum: "Q1/Q2 Analysis, Stochastik, ältere Sek-I-Mitschriften"
 status: fertig
@@ -9,7 +9,7 @@ stand: 2026-12-10
 
 # Merkteil
 
-Original: [[2 Quellen/Originale/Merkteil.pdf]]
+Original: [[2 Quellen und Sonstiges/Originale/Merkteil.pdf]]
 
 > [!info] Legende
 > ⚠️ = Fehler in der Mitschrift, Korrektur steht daneben. `[…]` = unsicher oder unleserlich. Seiten ohne ID sind Sek-I-Stoff oder organisatorisch (siehe [[00 Was gehört hierher]]).

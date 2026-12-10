@@ -1,6 +1,6 @@
 ---
 typ: transkript
-pdf: "[[2 Quellen/Originale/Übung.pdf]]"
+pdf: "[[2 Quellen und Sonstiges/Originale/Übung.pdf]]"
 seiten: 9
 zeitraum: "Q3 Analytische Geometrie (Übungen)"
 status: fertig
@@ -9,7 +9,7 @@ stand: 2026-12-10
 
 # Übung
 
-Original: [[2 Quellen/Originale/Übung.pdf]]
+Original: [[2 Quellen und Sonstiges/Originale/Übung.pdf]]
 
 > [!info] Legende
 > ⚠️ = Fehler in der Mitschrift, Korrektur steht daneben. `[…]` = unsicher oder unleserlich. Seiten ohne ID sind Sek-I-Stoff oder organisatorisch (siehe [[00 Was gehört hierher]]).

@@ -9,7 +9,7 @@ stand: 2026-12-10
 
 # Fotos Lernzettel
 
-Drei Fotos von Louis' Lernzetteln (Dezember 2026). Sie sind das **Stil-Vorbild** für alle Lernblätter, siehe [[Vorlage Lernblatt]]. Bilder in `2 Quellen/Originale/Fotos/`.
+Drei Fotos von Louis' Lernzetteln (Dezember 2026). Sie sind das **Stil-Vorbild** für alle Lernblätter, siehe [[Vorlage Lernblatt]]. Bilder in `2 Quellen und Sonstiges/Originale/Fotos/`.
 
 ## Foto 1
 **Original:** [[Foto-Verfahren-Schnittgerade.jpg|Foto ansehen]] · **Verwendet in:** [[AG-06c Schnittgerade zweier Ebenen]] · **Thema:** [[GR-04 Lineare Gleichungssysteme (Gauß)]], [[AG-06 Lagebeziehungen mit Ebenen]], [[AG-05 Ebenen und Ebenenformen]]

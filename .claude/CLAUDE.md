@@ -2,7 +2,7 @@
 
 Dieses Repository ist ein **Obsidian-Vault** für Louis (Mathe-Leistungskurs, Brandenburg, Abitur vermutlich 2027, Stoff bis Ende Q3 plus Vorschau Q4). Louis synchronisiert mit dem Plugin Obsidian Git. Alles auf **Deutsch**.
 
-Referenz für alle Themen: [Abi-Themenliste](https://claude.ai/artifact/SobYW7AsiHruvHasfgn3wt) (Claude Doc) und `1 Lernen/00 Übersicht/01 Themenlandkarte.md`. Offen und unbestätigt: Abiturjahrgang 2027, Prüfung mit/ohne CAS.
+Referenz für alle Themen: [Abi-Themenliste](https://claude.ai/artifact/SobYW7AsiHruvHasfgn3wt) (Claude Doc) und `2 Quellen und Sonstiges/Infos/01 Themenlandkarte.md`. Offen und unbestätigt: Abiturjahrgang 2027, Prüfung mit/ohne CAS.
 
 ## Ziel
 Aus Louis' GoodNotes-Aufzeichnungen (PDF-Exporte, 1,5 Jahre, mit Bildern, evtl. unvollständig) pro Thema erstellen:
@@ -14,19 +14,21 @@ Aus Louis' GoodNotes-Aufzeichnungen (PDF-Exporte, 1,5 Jahre, mit Bildern, evtl. 
 Louis will die Blätter **so visuell wie möglich** (siehe Abschnitt *Visuelle Gestaltung*).
 
 ## Ordner
-Zwei Hauptbäume (Louis' Wunsch 2026-12-10): **`1 Lernen/`** nur Lernmaterial, **`2 Quellen/`** nur Originale und Transkripte, gegenseitig verlinkt. Dazu `9 Sonstiges/`.
+Oben strikt zwei Hauptbäume (Louis' Wunsch 2026-12-10), sonst nichts: **`1 Lernen/`** nur von Claude erstelltes Lernmaterial (Übersichten, Verfahren, Übungen, Lösungen, Karteikarten), **`2 Quellen und Sonstiges/`** alles andere, gegenseitig verlinkt. Diese Datei liegt deshalb in `.claude/`, die README in `.github/` (in Obsidian unsichtbar). Neue Dateien nie auf die oberste Ebene legen.
 
 | Ordner | Inhalt |
 | --- | --- |
-| `1 Lernen/00 Übersicht/` | Start (mit `Fortschritt.base`), Themenlandkarte, Prüfungsformat, Operatoren, Anleitung, Alle Verfahren |
+| `1 Lernen/00 Übersicht/` | Start, Alle Verfahren, `Verfahren.base` |
 | `1 Lernen/10 Grundlagen/` … `1 Lernen/40 Stochastik/` | Je Sachgebiet `<Sachgebiet> – Übersicht.md` + A4-PDF; je Thema ein Ordner `<ID> <Titel>/` mit Themen-Notiz, A4-Übersicht, Übung, Lösungen, Karteikarten und Unterordner `Verfahren/` |
-| `2 Quellen/Quellen – Übersicht.md` | Einstieg in die Quellen |
-| `2 Quellen/Originale/` | PDFs von Louis, **nie verändern oder umbenennen**. Große GoodNotes-Exporte liegen hier als verkleinerte Kopie (Seiten als JPEG, ca. 190 dpi); die Originale sind die ZIPs in den Projektdateien (`Mathe.zip`, `Mathe 2.zip`). Unterordner `Fotos/` (Fotos seiner Lernzettel) und `Ausschnitte/` (Bildausschnitte aus den PDFs, Name `<PDF-Name>-s<Seite>-<n>.png`) |
-| `2 Quellen/Transkripte/` | Ein Transkript pro PDF, gleicher Dateiname wie die PDF. Je Seite eine Zeile `**Original:** … · **Verwendet in:** …` (automatisch, siehe unten) |
-| `2 Quellen/Nicht prüfungsrelevant/` | Aussortiertes, nicht gelöscht |
-| `9 Sonstiges/Vorlagen/` | Vorlagen: Themen-Notiz, Lernblatt, Übungsblatt, Lösungen, Transkript |
-| `9 Sonstiges/Anhänge/` | Erzeugte Grafiken (graph-*.svg, skizze-*.svg). Unterordner `Skizzen/` (Excalidraw) und `Desmos-Cache/` (vom Plugin, nicht anfassen) |
-| `9 Sonstiges/Archiv/` | Überholtes, z. B. `Alte Lernblätter/` (durch Verfahrens-Notizen ersetzt) |
+| `2 Quellen und Sonstiges/Quellen – Übersicht.md` | Einstieg in die Quellen |
+| `2 Quellen und Sonstiges/Originale/` | PDFs von Louis, **nie verändern oder umbenennen**. Große GoodNotes-Exporte liegen hier als verkleinerte Kopie (Seiten als JPEG, ca. 190 dpi); die Originale sind die ZIPs in den Projektdateien (`Mathe.zip`, `Mathe 2.zip`). Unterordner `Fotos/` (Fotos seiner Lernzettel) und `Ausschnitte/` (Bildausschnitte aus den PDFs, Name `<PDF-Name>-s<Seite>-<n>.png`) |
+| `2 Quellen und Sonstiges/Transkripte/` | Ein Transkript pro PDF, gleicher Dateiname wie die PDF. Je Seite eine Zeile `**Original:** … · **Verwendet in:** …` (automatisch, siehe unten) |
+| `2 Quellen und Sonstiges/Lücken (keine Aufzeichnungen)/` | Themen-Ordner mit `status: lücke` (noch kein Material); bekommt ein Thema Material, Ordner zurück nach `1 Lernen/<Sachgebiet>/<Unterordner>/` |
+| `2 Quellen und Sonstiges/Infos/` | Themenlandkarte, Prüfungsformat, Operatoren, Anleitung Obsidian, `Fortschritt.base` |
+| `2 Quellen und Sonstiges/Nicht prüfungsrelevant/` | Aussortiertes, nicht gelöscht |
+| `2 Quellen und Sonstiges/Vorlagen/` | Vorlagen: Themen-Notiz, Lernblatt, Übungsblatt, Lösungen, Transkript |
+| `2 Quellen und Sonstiges/Anhänge/` | Erzeugte Grafiken (graph-*.svg, skizze-*.svg). Unterordner `Skizzen/` (Excalidraw) und `Desmos-Cache/` (vom Plugin, nicht anfassen) |
+| `2 Quellen und Sonstiges/Archiv/` | Überholtes, z. B. `Alte Lernblätter/` (durch Verfahrens-Notizen ersetzt) |
 
 **Verlinkung Lernen ↔ Quellen:** Jede Verfahrens-Notiz endet mit `## Quellen` (Transkript-Seite + Originalseite `[[Merk.pdf#page=45]]`), zwischen `<!-- quellen:start -->` und `<!-- quellen:end -->`. Jede Transkript-Seite hat die Zeile mit `**Verwendet in:**`. Beides erzeugt das Skript `links.py` im Generator (`lernblaetter-pdf/_generator/`), nach jedem Neuerzeugen der Verfahren erneut ausführen.
 
@@ -53,13 +55,13 @@ Trennzeichen ist ` – ` (Halbgeviertstrich mit Leerzeichen). Links als Wikilink
 Nach dem Erstellen eines Blatts: in der Themen-Notiz `lernblatt`/`uebungsblatt`/`karteikarten` auf `true`, `status` anpassen und im Abschnitt *Blätter* den Platzhalter durch den Link ersetzen.
 
 ## Ablauf (Effizienzplan)
-**Schritt 1: Transkribieren, einmal pro PDF.** Jede PDF in `2 Quellen/Originale/` genau einmal lesen und nach `2 Quellen/Transkripte/<PDF-Name>.md` übertragen (Vorlage `Vorlage Transkript`):
+**Schritt 1: Transkribieren, einmal pro PDF.** Jede PDF in `2 Quellen und Sonstiges/Originale/` genau einmal lesen und nach `2 Quellen und Sonstiges/Transkripte/<PDF-Name>.md` übertragen (Vorlage `Vorlage Transkript`):
 - Pro Seite ein Abschnitt `## Seite N` mit Datum (falls sichtbar), Themen-ID, Relevanz und Inhalt in Markdown/LaTeX.
 - Unleserliches als `[unleserlich]` markieren, nicht raten.
-- Relevante Bilder (Graphen, Skizzen, eingeklebte Blätter) ausschneiden nach `2 Quellen/Originale/Ausschnitte/` und einbetten; einfache Graphen alternativ neu zeichnen (z. B. matplotlib, als PNG).
+- Relevante Bilder (Graphen, Skizzen, eingeklebte Blätter) ausschneiden nach `2 Quellen und Sonstiges/Originale/Ausschnitte/` und einbetten; einfache Graphen alternativ neu zeichnen (z. B. matplotlib, als PNG).
 - Seitenübersicht-Tabelle oben ausfüllen.
 
-**Schritt 2: Zuordnen und filtern.** Jede Seite gegen die Themenliste prüfen. Passt sie zu keiner ID: nach `2 Quellen/Nicht prüfungsrelevant/` (Filterhilfe in `00 Was gehört hierher.md`). In jeder betroffenen Themen-Notiz `quellen` und den Abschnitt *Quellen in den Aufzeichnungen* füllen, `status: transkribiert` setzen.
+**Schritt 2: Zuordnen und filtern.** Jede Seite gegen die Themenliste prüfen. Passt sie zu keiner ID: nach `2 Quellen und Sonstiges/Nicht prüfungsrelevant/` (Filterhilfe in `00 Was gehört hierher.md`). In jeder betroffenen Themen-Notiz `quellen` und den Abschnitt *Quellen in den Aufzeichnungen* füllen, `status: transkribiert` setzen.
 
 **Schritt 3: Lücken markieren.** Themen ohne Quellen nach Abschluss aller PDFs auf `status: lücke` setzen und Louis die Liste zeigen.
 
@@ -95,7 +97,7 @@ Jedes Lernblatt nutzt die Darstellungsmittel, die zum Thema passen. Faustregel: 
 | TikZ (Plugin TikZJax) | Vektoren, Geraden/Ebenen in 3D (`tikz-3dplot`), Baumdiagramme, Vierfeldertafel-Skizzen, Histogramme (`pgfplots`), Flächen mit Schraffur | Codeblock `tikz` mit `\begin{document}…\end{document}` |
 | Mermaid (eingebaut) | Lösungsschemata, Entscheidungswege (z. B. Lagebeziehungen prüfen), Themenzusammenhänge | Codeblock `mermaid` |
 | Tabellen | Vorzeichentabellen, Wertetabellen, Verteilungen, Vierfeldertafeln | Markdown-Tabelle |
-| Excalidraw | Louis' eigene Handskizzen (iPad); Claude erzeugt keine Excalidraw-Dateien, bettet aber vorhandene aus `9 Sonstiges/Anhänge/Skizzen/` ein | `![[Name.excalidraw]]` |
+| Excalidraw | Louis' eigene Handskizzen (iPad); Claude erzeugt keine Excalidraw-Dateien, bettet aber vorhandene aus `2 Quellen und Sonstiges/Anhänge/Skizzen/` ein | `![[Name.excalidraw]]` |
 | Bilder aus den Aufzeichnungen | Wenn eine Original-Skizze besser ist als eine neue | `![[Bild.png]]` |
 
 Regeln dazu:
@@ -109,7 +111,7 @@ Regeln dazu:
 ## Qualitätsregeln
 - Nur Inhalte auf dem Niveau der Aufzeichnungen. Alles, was nicht aus den Aufzeichnungen stammt, als *(Ergänzung)* kennzeichnen.
 - Keine Inhalte erfinden; Unsicheres als offene Frage in der Themen-Notiz notieren.
-- Einheitliches Layout: immer die Vorlagen aus `9 Sonstiges/Vorlagen/` verwenden.
+- Einheitliches Layout: immer die Vorlagen aus `2 Quellen und Sonstiges/Vorlagen/` verwenden.
 - LaTeX: inline `$...$`, abgesetzt `$$...$$` (Obsidian/MathJax). Kein `\(`…`\)`.
 - Nicht geprüft 2027: Beweise (K1), Simulationen (L5) → nur Ergebnisse behalten.
 

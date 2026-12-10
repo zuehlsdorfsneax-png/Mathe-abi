@@ -1,6 +1,6 @@
 ---
 typ: transkript
-pdf: "[[2 Quellen/Originale/Mathending da.pdf]]"
+pdf: "[[2 Quellen und Sonstiges/Originale/Mathending da.pdf]]"
 seiten: 1
 zeitraum: "nicht Mathe-Abi"
 status: fertig
@@ -9,7 +9,7 @@ stand: 2026-12-10
 
 # Mathending da
 
-Original: [[2 Quellen/Originale/Mathending da.pdf]]
+Original: [[2 Quellen und Sonstiges/Originale/Mathending da.pdf]]
 
 > [!info] Legende
 > ⚠️ = Fehler in der Mitschrift, Korrektur steht daneben. `[…]` = unsicher oder unleserlich. Seiten ohne ID sind Sek-I-Stoff oder organisatorisch (siehe [[00 Was gehört hierher]]).

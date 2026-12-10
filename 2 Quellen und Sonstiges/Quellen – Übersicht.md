@@ -1,9 +1,9 @@
 ---
 typ: übersicht
 ---
-# Quellen – Übersicht
+# Quellen und Sonstiges – Übersicht
 
-↑ [[00 Start|Start]] · Hier liegt nur, was von dir kommt: deine **Originale** und die **Transkripte** dazu. Das Lernmaterial liegt im Baum **1 Lernen**.
+↑ [[00 Start|Start]] · Hier liegt alles, was kein fertiges Lernmaterial ist: deine **Originale**, die **Transkripte**, Themen ohne Aufzeichnungen, Infos, Vorlagen, Grafiken und das Archiv. Das Lernmaterial liegt im Baum **1 Lernen**.
 
 **So hängt es zusammen:** Jede Seite im Transkript hat oben eine Zeile *Original · Verwendet in · Thema*. Damit springst du von der Seite zur Originalseite und zu den Verfahren, die daraus gemacht sind. Umgekehrt steht in jedem Verfahren unten der Abschnitt *Quellen*.
 
@@ -41,6 +41,10 @@ Zeichnungen aus dem Merkheft, die auf den Verfahrens-Blättern benutzt werden:
 - [[Merk-s47-1.png]] → [[Merk#Seite 47|Merk S. 47]]
 
 ## Sonst
+- **Lücken (keine Aufzeichnungen)**: [[GR-03]], [[AN-14]], [[AG-13]], [[ST-05]] … [[ST-11]]. Kommt Material dazu, wandert das Thema nach *1 Lernen*.
+- **Infos**: [[01 Themenlandkarte]] · [[02 Prüfungsformat und Hilfsmittel]] · [[03 Operatoren und Anforderungsbereiche]] · [[04 Anleitung Obsidian]] · Fortschritt aller Themen: ![[Fortschritt.base#Alle Themen]]
+- **Archiv**: alte Lernblätter (mit Ergänzungen), ersetzt durch die Verfahren
+- **Vorlagen**, **Anhänge** (Grafiken der Blätter)
 - [[Eingang – so geht's]]: neue PDFs ablegen
 - [[Transkripte – so geht's]]
 - [[00 Was gehört hierher|Nicht prüfungsrelevant]]: aussortierte Seiten

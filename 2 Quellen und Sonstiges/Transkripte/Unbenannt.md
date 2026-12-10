@@ -1,6 +1,6 @@
 ---
 typ: transkript
-pdf: "[[2 Quellen/Originale/Unbenannt.pdf]]"
+pdf: "[[2 Quellen und Sonstiges/Originale/Unbenannt.pdf]]"
 seiten: 3
 zeitraum: "Q3 Analytische Geometrie"
 status: fertig
@@ -9,7 +9,7 @@ stand: 2026-12-10
 
 # Unbenannt
 
-Original: [[2 Quellen/Originale/Unbenannt.pdf]]
+Original: [[2 Quellen und Sonstiges/Originale/Unbenannt.pdf]]
 
 > [!info] Legende
 > ⚠️ = Fehler in der Mitschrift, Korrektur steht daneben. `[…]` = unsicher oder unleserlich. Seiten ohne ID sind Sek-I-Stoff oder organisatorisch (siehe [[00 Was gehört hierher]]).

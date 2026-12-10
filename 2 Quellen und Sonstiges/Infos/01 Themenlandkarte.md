@@ -101,6 +101,6 @@ Alle prüfungsrelevanten Themen für das Abitur Mathematik LK (Brandenburg), Sto
 - [[ST-10 Sigma-Regeln und Moivre-Laplace]] · Q4 · **LK**
 - [[ST-11 Hypothesentests]] · Q4 · **LK**
 
-## 2 Quellen/Nicht prüfungsrelevant
+## 2 Quellen und Sonstiges/Nicht prüfungsrelevant
 
 - [[00 Was gehört hierher]]

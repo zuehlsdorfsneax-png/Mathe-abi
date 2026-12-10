@@ -16,15 +16,15 @@ Alle Plugins sind schon im Vault und eingestellt. Du musst sie nur einmal freige
 | **Excalidraw** | Community | Eigene Skizzen zeichnen, auf dem iPad auch mit dem Stift |
 | **Spaced Repetition** | Community | Karteikarten aus den Merksätzen, mit Wiederholung nach Plan |
 | Bases | Kern | Fortschrittstabelle auf der Startseite |
-| Vorlagen | Kern | Vorlagen aus `9 Sonstiges/Vorlagen` |
+| Vorlagen | Kern | Vorlagen aus `2 Quellen und Sonstiges/Vorlagen` |
 | Mermaid, Callouts, LaTeX | eingebaut | Ablaufdiagramme, farbige Merk-Kästen, Formeln |
 
 Voraussetzung: eine aktuelle Obsidian-Version (mind. 1.13).
 
 > [!info] Gut zu wissen
-> - **Desmos** braucht beim ersten Anzeigen eines Graphen Internet. Danach liegt der Graph als Bild in `9 Sonstiges/Anhänge/Desmos-Cache` und geht auch offline und im PDF-Export.
+> - **Desmos** braucht beim ersten Anzeigen eines Graphen Internet. Danach liegt der Graph als Bild in `2 Quellen und Sonstiges/Anhänge/Desmos-Cache` und geht auch offline und im PDF-Export.
 > - **TikZ**-Grafiken brauchen beim Öffnen ein, zwei Sekunden zum Rendern. Im dunklen Design werden sie automatisch hell gezeichnet.
-> - **Excalidraw**: neue Zeichnung über die Befehlspalette *Excalidraw: Create new drawing*. Zeichnungen landen in `9 Sonstiges/Anhänge/Skizzen`. In ein Lernblatt einbinden mit `![[Name.excalidraw]]`.
+> - **Excalidraw**: neue Zeichnung über die Befehlspalette *Excalidraw: Create new drawing*. Zeichnungen landen in `2 Quellen und Sonstiges/Anhänge/Skizzen`. In ein Lernblatt einbinden mit `![[Name.excalidraw]]`.
 
 ## Am Mac oder PC
 1. [Obsidian](https://obsidian.md) installieren.
@@ -54,10 +54,10 @@ Voraussetzung: eine aktuelle Obsidian-Version (mind. 1.13).
 ## So ist der Vault aufgebaut
 - `00 Übersicht`: Start, Themenlandkarte, Prüfungsformat, Operatoren, diese Anleitung
 - `10`–`40`: die Themen, je Thema eine Notiz (`AN-06 Ableitungsregeln`) und später daneben `… – Lernblatt`, `… – Übung`, `… – Lösungen`
-- `2 Quellen/Nicht prüfungsrelevant`: aussortierte Inhalte
-- `2 Quellen/Originale`: deine GoodNotes-PDFs (siehe [[Eingang – so geht's]])
-- `2 Quellen/Transkripte`: abgetippte Aufzeichnungen, eine Datei pro PDF
-- `9 Sonstiges/Vorlagen`, `9 Sonstiges/Anhänge`: Vorlagen und Bilder
+- `2 Quellen und Sonstiges/Nicht prüfungsrelevant`: aussortierte Inhalte
+- `2 Quellen und Sonstiges/Originale`: deine GoodNotes-PDFs (siehe [[Eingang – so geht's]])
+- `2 Quellen und Sonstiges/Transkripte`: abgetippte Aufzeichnungen, eine Datei pro PDF
+- `2 Quellen und Sonstiges/Vorlagen`, `2 Quellen und Sonstiges/Anhänge`: Vorlagen und Bilder
 
 ## Karteikarten lernen
 - Zu jedem Thema gibt es (sobald erstellt) eine Datei `… – Karteikarten`. Die Stapel heißen nach Sachgebiet: Grundlagen, Analysis, Geometrie, Stochastik.

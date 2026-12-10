@@ -1,6 +1,6 @@
 ---
 typ: transkript
-pdf: "[[2 Quellen/Originale/Dateiname.pdf]]"
+pdf: "[[2 Quellen und Sonstiges/Originale/Dateiname.pdf]]"
 seiten: 0
 zeitraum: ""
 status: in Arbeit
@@ -8,7 +8,7 @@ status: in Arbeit
 
 # {{title}}
 
-Original: [[2 Quellen/Originale/Dateiname.pdf]]
+Original: [[2 Quellen und Sonstiges/Originale/Dateiname.pdf]]
 
 ## Seitenübersicht
 | Seite | Datum | Thema | Bemerkung |

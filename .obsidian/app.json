@@ -1,5 +1,5 @@
 {
-  "attachmentFolderPath": "9 Sonstiges/Anhänge",
+  "attachmentFolderPath": "2 Quellen und Sonstiges/Anhänge",
   "newFileLocation": "current",
   "alwaysUpdateLinks": true,
   "useMarkdownLinks": false,
@@ -10,5 +10,5 @@
   "spellcheck": true,
   "spellcheckLanguages": ["de"],
   "showUnsupportedFiles": false,
-  "userIgnoreFilters": ["9 Sonstiges/Vorlagen/"]
+  "userIgnoreFilters": ["2 Quellen und Sonstiges/Vorlagen/"]
 }

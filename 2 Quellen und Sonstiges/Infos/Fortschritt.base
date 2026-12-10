@@ -1,7 +1,7 @@
 filters:
   and:
     - 'typ == "thema"'
-    - '!file.inFolder("9 Sonstiges/Vorlagen")'
+    - '!file.inFolder("2 Quellen und Sonstiges/Vorlagen")'
 
 formulas:
   symbol: 'if(status == "fertig", "✅", if(status == "lücke", "⚠️", if(status == "offen", "⬜", "🟨")))'
