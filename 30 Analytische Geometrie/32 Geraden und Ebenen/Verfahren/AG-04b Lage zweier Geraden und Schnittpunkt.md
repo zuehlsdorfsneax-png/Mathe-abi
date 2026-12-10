@@ -15,6 +15,9 @@ tags: [verfahren/geometrie]
 
 **braucht:** [[AG-04a Geradengleichung und Punktprobe]] · [[AG-03a Kollinearität und drei Punkte auf einer Geraden]] · [[GR-04 Lineare Gleichungssysteme (Gauß)]]
 
+![[Merk-s20-1.png|300]]
+*Merkheft S. 20*
+
 > [!abstract] Brauchst du überall
 > | Was | So sieht's aus | → | Ergebnis |
 > | --- | --- | --- | --- |

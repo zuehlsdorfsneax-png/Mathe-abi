@@ -15,6 +15,8 @@ tags: [verfahren/geometrie]
 
 **braucht:** [[AG-05c Parameterform in Koordinatenform]] · [[GR-04 Lineare Gleichungssysteme (Gauß)]]
 
+![[skizze-schnittgerade.svg|300]]
+
 > [!abstract] Brauchst du überall
 > | Was | So sieht's aus | → | Ergebnis |
 > | --- | --- | --- | --- |

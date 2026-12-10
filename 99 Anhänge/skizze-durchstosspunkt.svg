@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 200" font-family="Kalam, cursive" font-size="15"><path d="M20,150 210,150 280,105 90,105Z" fill="#e5383b" fill-opacity="0.18" stroke="#e5383b" stroke-width="2"/>
+<line x1="90" y1="20" x2="160" y2="128" stroke="#000" stroke-width="2"/><line x1="160" y1="128" x2="185" y2="166" stroke="#000" stroke-width="2" stroke-dasharray="5 4"/>
+<circle cx="160" cy="128" r="5" fill="#e5383b"/><line x1="90" y1="20" x2="112" y2="54" stroke="#2b6cb0" stroke-width="2.5"/><path d="M112,54 L103.7,48.4 L110.3,44.2Z" fill="#2b6cb0"/>
+<text x="70" y="30">g</text><text x="120" y="48" fill="#2b6cb0">u⃗</text><text x="168" y="124">D</text><text x="250" y="140" fill="#e5383b">E</text>
+<text x="10" y="190" font-size="13">g in E einsetzen → r → Durchstoßpunkt D</text></svg>

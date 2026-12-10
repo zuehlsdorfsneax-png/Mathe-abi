@@ -15,6 +15,9 @@ tags: [verfahren/geometrie]
 
 **braucht:** [[AG-09a Winkel zwischen Geraden]] · [[AG-05c Parameterform in Koordinatenform]]
 
+![[Merk-s41-2.png|300]]
+*Merkheft S. 41*
+
 > [!abstract] Brauchst du überall
 > | Was | So sieht's aus | → | Ergebnis |
 > | --- | --- | --- | --- |

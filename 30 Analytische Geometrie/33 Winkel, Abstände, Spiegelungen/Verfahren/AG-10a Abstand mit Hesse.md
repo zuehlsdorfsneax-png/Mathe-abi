@@ -15,6 +15,12 @@ tags: [verfahren/geometrie]
 
 **braucht:** [[AG-05c Parameterform in Koordinatenform]] · [[AG-02b Betrag eines Vektors]]
 
+![[Merk-s45-1.png|300]]
+*Merkheft S. 45*
+
+> [!note] Bemerkung
+> Rechte Seite der Koordinatengleichung $=$ Skalarprodukt Stützvektor $\cdot\,\vec n$ (dein Lernzettel)
+
 > [!abstract] Brauchst du überall
 > | Was | So sieht's aus | → | Ergebnis |
 > | --- | --- | --- | --- |

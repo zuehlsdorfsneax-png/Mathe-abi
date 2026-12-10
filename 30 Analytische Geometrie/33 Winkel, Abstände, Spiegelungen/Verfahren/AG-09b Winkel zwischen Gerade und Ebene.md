@@ -15,6 +15,12 @@ tags: [verfahren/geometrie]
 
 **braucht:** [[AG-09a Winkel zwischen Geraden]] · [[AG-05c Parameterform in Koordinatenform]]
 
+![[Merk-s41-1.png|300]]
+*Merkheft S. 41*
+
+> [!note] Bemerkung
+> $\alpha'=90^\circ-\alpha$, also $\sin\alpha=\cos(90^\circ-\alpha)$ → deshalb **sin** statt cos (Merkheft S. 41)
+
 > [!abstract] Brauchst du überall
 > | Was | So sieht's aus | → | Ergebnis |
 > | --- | --- | --- | --- |

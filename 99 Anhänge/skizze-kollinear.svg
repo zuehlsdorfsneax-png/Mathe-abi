@@ -1,0 +1,3 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 160" font-family="Kalam, cursive" font-size="15"><line x1="30" y1="120" x2="140" y2="70" stroke="#2b6cb0" stroke-width="2.5"/><path d="M140,70 L133.2,77.4 L130.0,70.3Z" fill="#2b6cb0"/><line x1="30" y1="140" x2="250" y2="40" stroke="#e5383b" stroke-width="2.5"/><path d="M250,40 L243.2,47.4 L240.0,40.3Z" fill="#e5383b"/>
+<text x="70" y="80" fill="#2b6cb0">a⃗</text><text x="200" y="50" fill="#e5383b">b⃗ = k · a⃗</text>
+<text x="20" y="155" font-size="13">gleiche Richtung → kollinear</text></svg>

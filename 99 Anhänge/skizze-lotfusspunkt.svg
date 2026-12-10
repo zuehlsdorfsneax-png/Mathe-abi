@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 200" font-family="Kalam, cursive" font-size="15"><path d="M20,150 210,150 280,110 90,110Z" fill="#e5383b" fill-opacity="0.18" stroke="#e5383b" stroke-width="2"/>
+<line x1="150" y1="20" x2="150" y2="130" stroke="#000" stroke-width="2" stroke-dasharray="6 4"/>
+<circle cx="150" cy="20" r="4"/><circle cx="150" cy="130" r="4"/>
+<path d="M150,118 h12 v12" fill="none" stroke="#000"/><line x1="220" y1="128" x2="220" y2="70" stroke="#2b6cb0" stroke-width="2"/><path d="M220,70 L223.9,79.2 L216.1,79.2Z" fill="#2b6cb0"/>
+<text x="158" y="22">P</text><text x="132" y="146">F</text><text x="156" y="80">d</text><text x="228" y="80" fill="#2b6cb0">n⃗</text><text x="250" y="145" fill="#e5383b">E</text>
+<text x="10" y="190" font-size="13">Lotgerade: P + t·n⃗, schneidet E im Fußpunkt F</text></svg>

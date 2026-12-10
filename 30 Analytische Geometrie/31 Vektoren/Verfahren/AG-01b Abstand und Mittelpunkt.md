@@ -15,6 +15,8 @@ tags: [verfahren/geometrie]
 
 **braucht:** [[AG-01a Punkte im Koordinatensystem]]
 
+![[skizze-mittelpunkt.svg|300]]
+
 > [!abstract] Brauchst du überall
 > | Was | So sieht's aus | → | Ergebnis |
 > | --- | --- | --- | --- |

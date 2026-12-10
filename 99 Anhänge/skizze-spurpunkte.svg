@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 210" font-family="Kalam, cursive" font-size="15"><line x1="110" y1="130" x2="280" y2="130" stroke="#000" stroke-width="2"/><path d="M280,130 L270.8,133.9 L270.8,126.1Z" fill="#000"/><line x1="110" y1="130" x2="110" y2="15" stroke="#000" stroke-width="2"/><path d="M110,15 L113.9,24.2 L106.1,24.2Z" fill="#000"/><line x1="110" y1="130" x2="30" y2="195" stroke="#000" stroke-width="2"/><path d="M30,195 L34.7,186.2 L39.6,192.2Z" fill="#000"/>
+<path d="M70,163 L220,130 L110,55 Z" fill="#e5383b" fill-opacity=".2" stroke="#e5383b" stroke-width="2"/>
+<circle cx="70" cy="163" r="4" fill="#e5383b"/><circle cx="220" cy="130" r="4" fill="#e5383b"/><circle cx="110" cy="55" r="4" fill="#e5383b"/>
+<text x="40" y="160">S₁</text><text x="222" y="150">S₂</text><text x="116" y="52">S₃</text>
+<text x="268" y="150">x₂</text><text x="118" y="22">x₃</text><text x="34" y="205">x₁</text></svg>

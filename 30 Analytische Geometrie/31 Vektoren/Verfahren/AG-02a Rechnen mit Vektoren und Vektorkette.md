@@ -15,6 +15,9 @@ tags: [verfahren/geometrie]
 
 **braucht:** [[AG-01a Punkte im Koordinatensystem]]
 
+![[Merk-s10-1.png|300]]
+*Merkheft S. 10*
+
 > [!abstract] Brauchst du überall
 > | Was | So sieht's aus | → | Ergebnis |
 > | --- | --- | --- | --- |

@@ -15,6 +15,8 @@ tags: [verfahren/geometrie]
 
 **braucht:** [[AG-06c Schnittgerade zweier Ebenen]] · [[AG-06b Durchstoßpunkt Gerade–Ebene]]
 
+![[skizze-schnittgerade.svg|300]]
+
 > [!abstract] Brauchst du überall
 > | Was | So sieht's aus | → | Ergebnis |
 > | --- | --- | --- | --- |

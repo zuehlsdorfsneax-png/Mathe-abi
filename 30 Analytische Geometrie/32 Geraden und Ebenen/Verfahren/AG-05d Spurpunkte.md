@@ -15,6 +15,8 @@ tags: [verfahren/geometrie]
 
 **braucht:** [[AG-05c Parameterform in Koordinatenform]]
 
+![[skizze-spurpunkte.svg|300]]
+
 > [!abstract] Brauchst du überall
 > | Was | So sieht's aus | → | Ergebnis |
 > | --- | --- | --- | --- |

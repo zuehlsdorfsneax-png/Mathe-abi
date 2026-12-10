@@ -15,6 +15,9 @@ tags: [verfahren/geometrie]
 
 **braucht:** [[AG-05a Ebene aus drei Punkten]] · [[AG-05b Kreuzprodukt]]
 
+![[Merk-s33-1.png|300]]
+*Tafelbild, Merkheft S. 33*
+
 > [!abstract] Brauchst du überall
 > | Was | So sieht's aus | → | Ergebnis |
 > | --- | --- | --- | --- |

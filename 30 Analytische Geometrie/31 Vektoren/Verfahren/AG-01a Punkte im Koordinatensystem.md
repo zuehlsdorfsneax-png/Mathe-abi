@@ -13,6 +13,9 @@ tags: [verfahren/geometrie]
 
 *Ohne Herleitung: was du anwendest, was du dafür brauchst, was du machst.* · Thema: [[AG-01 Koordinatensystem und Körper]] · A4-Blatt: [[AG-01a Punkte im Koordinatensystem.pdf|PDF]]
 
+![[Merk-s4-1.png|300]]
+*Merkheft S. 4*
+
 > [!abstract] Brauchst du überall
 > | Was | So sieht's aus | → | Ergebnis |
 > | --- | --- | --- | --- |

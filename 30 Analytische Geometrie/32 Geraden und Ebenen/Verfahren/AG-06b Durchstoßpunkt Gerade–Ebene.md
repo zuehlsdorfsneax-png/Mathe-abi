@@ -15,6 +15,8 @@ tags: [verfahren/geometrie]
 
 **braucht:** [[AG-04a Geradengleichung und Punktprobe]] · [[AG-05c Parameterform in Koordinatenform]]
 
+![[skizze-durchstosspunkt.svg|300]]
+
 > [!abstract] Brauchst du überall
 > | Was | So sieht's aus | → | Ergebnis |
 > | --- | --- | --- | --- |

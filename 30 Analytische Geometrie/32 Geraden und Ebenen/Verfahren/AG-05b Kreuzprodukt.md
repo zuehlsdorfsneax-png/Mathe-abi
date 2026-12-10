@@ -15,6 +15,8 @@ tags: [verfahren/geometrie]
 
 **braucht:** [[AG-02a Rechnen mit Vektoren und Vektorkette]] · [[AG-08a Orthogonalität prüfen]]
 
+![[skizze-kreuzprodukt.svg|300]]
+
 > [!abstract] Brauchst du überall
 > | Was | So sieht's aus | → | Ergebnis |
 > | --- | --- | --- | --- |

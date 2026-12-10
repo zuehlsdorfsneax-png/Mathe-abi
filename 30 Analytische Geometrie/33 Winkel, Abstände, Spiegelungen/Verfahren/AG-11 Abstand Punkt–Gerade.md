@@ -15,6 +15,9 @@ tags: [verfahren/geometrie]
 
 **braucht:** [[AG-04a Geradengleichung und Punktprobe]] · [[AG-08a Orthogonalität prüfen]] · [[AG-01b Abstand und Mittelpunkt]]
 
+![[Merk-s47-1.png|300]]
+*Merkheft S. 47*
+
 > [!abstract] Brauchst du überall
 > | Was | So sieht's aus | → | Ergebnis |
 > | --- | --- | --- | --- |

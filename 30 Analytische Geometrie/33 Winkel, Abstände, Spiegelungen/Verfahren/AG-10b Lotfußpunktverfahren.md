@@ -15,6 +15,11 @@ tags: [verfahren/geometrie]
 
 **braucht:** [[AG-05c Parameterform in Koordinatenform]] · [[AG-06b Durchstoßpunkt Gerade–Ebene]] · [[AG-01b Abstand und Mittelpunkt]]
 
+![[skizze-lotfusspunkt.svg|300]]
+
+> [!note] Bemerkung
+> $E$ in Parameterform? Erst $\vec n$ bilden, dann Koordinatengleichung (Merkheft S. 43)
+
 > [!abstract] Brauchst du überall
 > | Was | So sieht's aus | → | Ergebnis |
 > | --- | --- | --- | --- |

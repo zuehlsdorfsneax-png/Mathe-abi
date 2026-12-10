@@ -15,6 +15,9 @@ tags: [verfahren/geometrie]
 
 **braucht:** [[AG-02a Rechnen mit Vektoren und Vektorkette]]
 
+![[Merk-s17-1.png|300]]
+*Merkheft S. 17*
+
 > [!abstract] Brauchst du überall
 > | Was | So sieht's aus | → | Ergebnis |
 > | --- | --- | --- | --- |
