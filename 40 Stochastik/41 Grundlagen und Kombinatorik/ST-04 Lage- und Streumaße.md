@@ -9,10 +9,10 @@ thema: "41 Grundlagen und Kombinatorik"
 semester: "EP/Q2"
 lk: nein
 lk_hinweis: ""
-status: transkribiert
-lernblatt: false
-uebungsblatt: false
-karteikarten: false
+status: fertig
+lernblatt: true
+uebungsblatt: true
+karteikarten: true
 quellen:
   - "[[Merkteil#Seite 1]]"
   - "[[Merkteil#Seite 2]]"
@@ -33,10 +33,10 @@ quellen:
 - [[ST-07 Zufallsgrößen]]
 
 ## Blätter
-- Lernblatt: _noch nicht erstellt_
-- Übungsblatt: _noch nicht erstellt_
-- Lösungen: _noch nicht erstellt_
-- Karteikarten: _noch nicht erstellt_
+- Lernblatt: [[ST-04 Lage- und Streumaße – Lernblatt]]
+- Übungsblatt: [[ST-04 Lage- und Streumaße – Übung]]
+- Lösungen: [[ST-04 Lage- und Streumaße – Lösungen]]
+- Karteikarten: [[ST-04 Lage- und Streumaße – Karteikarten]]
 
 ## Quellen in den Aufzeichnungen
 - [[Merkteil#Seite 1]] – „1.1 Etwas Statistik“ (eingefügter Skript-Ausschnitt): Notenverteilung Klasse 9a, $n=28$, absolute/relative Hä …
