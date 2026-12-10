@@ -9,10 +9,10 @@ thema: "23 Integralrechnung"
 semester: "Q2"
 lk: nein
 lk_hinweis: ""
-status: transkribiert
-lernblatt: false
-uebungsblatt: false
-karteikarten: false
+status: fertig
+lernblatt: true
+uebungsblatt: true
+karteikarten: true
 quellen:
   - "[[Merkteil#Seite 6]]"
   - "[[Merkteil#Seite 7]]"
@@ -36,10 +36,10 @@ quellen:
 - _(keine direkten Verweise in der Themenliste; siehe Rückverweise)_
 
 ## Blätter
-- Lernblatt: _noch nicht erstellt_
-- Übungsblatt: _noch nicht erstellt_
-- Lösungen: _noch nicht erstellt_
-- Karteikarten: _noch nicht erstellt_
+- Lernblatt: [[AN-12 Stammfunktionen und Hauptsatz – Lernblatt]]
+- Übungsblatt: [[AN-12 Stammfunktionen und Hauptsatz – Übung]]
+- Lösungen: [[AN-12 Stammfunktionen und Hauptsatz – Lösungen]]
+- Karteikarten: [[AN-12 Stammfunktionen und Hauptsatz – Karteikarten]]
 
 ## Quellen in den Aufzeichnungen
 - [[Merkteil#Seite 6]] – Wurzelfunktion $f:\mathbb R^+\to\mathbb R$, $x\mapsto\sqrt x=x^{1/2}$ (Umkehrung von $x^2$), Wertetabelle 0…9 …

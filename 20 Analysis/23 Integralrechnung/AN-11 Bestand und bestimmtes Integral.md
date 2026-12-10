@@ -9,10 +9,10 @@ thema: "23 Integralrechnung"
 semester: "Q2"
 lk: teilweise
 lk_hinweis: "Grenzwert zur Integralbestimmung"
-status: transkribiert
-lernblatt: false
-uebungsblatt: false
-karteikarten: false
+status: fertig
+lernblatt: true
+uebungsblatt: true
+karteikarten: true
 quellen:
   - "[[Merkteil#Seite 11]]"
   - "[[Merkteil#Seite 12]]"
@@ -39,10 +39,10 @@ quellen:
 - [[AN-05 Änderungsraten und Ableitungsbegriff]]
 
 ## Blätter
-- Lernblatt: _noch nicht erstellt_
-- Übungsblatt: _noch nicht erstellt_
-- Lösungen: _noch nicht erstellt_
-- Karteikarten: _noch nicht erstellt_
+- Lernblatt: [[AN-11 Bestand und bestimmtes Integral – Lernblatt]]
+- Übungsblatt: [[AN-11 Bestand und bestimmtes Integral – Übung]]
+- Lösungen: [[AN-11 Bestand und bestimmtes Integral – Lösungen]]
+- Karteikarten: [[AN-11 Bestand und bestimmtes Integral – Karteikarten]]
 
 ## Quellen in den Aufzeichnungen
 - [[Merkteil#Seite 11]] – Bild „Wissen: Elementare Stammfunktionen“ (Tabelle $1, x, \frac1{x^2}, \frac1{\sqrt x}, e^x, \sin, \cos$).
