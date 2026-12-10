@@ -8,32 +8,53 @@ stand: {{date}}
 
 # {{title}}
 
-Zum Thema: [[XX-00 Thema]] · Übung: [[XX-00 Thema – Übung]] · Karteikarten: [[XX-00 Thema – Karteikarten]]
+*Ohne Herleitung: was du anwendest, was du dafür brauchst, was du machst.* · Thema: [[XX-00 Thema]] · Übung: [[XX-00 Thema – Übung]] · Karten: [[XX-00 Thema – Karteikarten]]
 
-> [!abstract] Kernidee
-> 2–3 Sätze: Worum geht es, wofür braucht man es?
+> [!abstract] Brauchst du überall
+> Das Handwerkszeug, das in allen Verfahren unten vorkommt, je mit Mini-Beispiel.
+>
+> | Was | So sieht's aus | → | Ergebnis |
+> | --- | --- | --- | --- |
+> | z. B. Normalenvektor aus Koordinatenform | $x_1+2x_2+x_3=3$ | Zahlen vor $x_1,x_2,x_3$ | $\vec n=\begin{pmatrix}1\\2\\1\end{pmatrix}$ |
 
-## Auf einen Blick
-Ablauf oder Zusammenhang als Diagramm (Mermaid), z. B. Lösungsschritte oder Entscheidungsweg:
+## 1 · Name des Verfahrens
+
+**anwenden →** Welches Verfahren / welche Formel, in einem Satz.
+**brauchen →** Was vorher da sein muss (z. B. beide Ebenen in Koordinatenform, sonst erst umwandeln: Kasten oben).
+**machen ↓**
+
+| # | Schritt | Beispiel (Aufgabe …) |
+| --- | --- | --- |
+| 1 | Kurz, was du machst | $\dots$ |
+| 2 |  | $\dots$ |
+| 3 |  | $\dots$ |
+| 4 | **Probe:** womit du prüfst | $\dots = 0$ ✓ |
 
 ```mermaid
-flowchart LR
-  A[Gegeben] --> B{Was ist gesucht?}
-  B -->|Fall 1| C[Schritt]
-  B -->|Fall 2| D[Schritt]
+flowchart TD
+  S1["1 · Schritt"] --> S2["2 · Schritt"] --> S3["3 · Schritt"] --> P["Probe ✓"]
 ```
 
-## Definitionen, Regeln, Formeln
-
-> [!important] Regel / Formel
+> [!important] Formel
 > $$ \text{Formel} $$
-> In Worten: wann sie gilt und was die Variablen bedeuten.
 
-> [!tip] Merke
-> Eselsbrücke oder Kurzform.
+> [!warning] Sonderfälle
+> - Wenn … → bedeutet …
+> - Wenn … → bedeutet …
+
+## 2 · Nächstes Verfahren
+
+**anwenden →** 
+**brauchen →** 
+**machen ↓**
+
+| # | Schritt | Beispiel |
+| --- | --- | --- |
+| 1 |  |  |
+| 2 |  |  |
 
 ## Bild dazu
-Funktionsgraph mit Desmos (2D, Analysis):
+Graph (Desmos) oder Skizze (TikZ), die das Verfahren zeigt:
 
 ```desmos-graph
 left=-5; right=5; top=5; bottom=-5;
@@ -43,44 +64,15 @@ y=2x-1|red|dashed
 (1,1)|black
 ```
 
-Geometrische Skizze mit TikZ (Vektoren, 3D, Baumdiagramme):
-
-```tikz
-\begin{document}
-\begin{tikzpicture}[scale=1.2]
-  \draw[->] (0,0) -- (3,0) node[right] {$x$};
-  \draw[->] (0,0) -- (0,2.5) node[above] {$y$};
-  \draw[->, thick, blue] (0,0) -- (2,1.5) node[above right] {$\vec{a}$};
-\end{tikzpicture}
-\end{document}
-```
-
-## Beispiele
-
-> [!example] Beispiel 1
-> **Aufgabe:** 
->
-> **Lösung:**
-> 1. 
-> 2. 
->
-> **Ergebnis:** 
-
-> [!example] Beispiel 2
-> **Aufgabe:** 
->
-> **Lösung:**
-> 1. 
-
 ## Typische Fehler
 
-> [!warning] Fehler 1
+> [!warning] Fehler
 > ❌ falsch: 
 > ✅ richtig: 
 
 ## Selbsttest
 
-> [!question]- Kurzfrage 1 (zum Aufklappen)
+> [!question]- Kurzfrage 1
 > Antwort
 
 ## Bezug zu anderen Themen

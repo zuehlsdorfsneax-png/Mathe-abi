@@ -19,7 +19,7 @@ Louis will die Blätter **so visuell wie möglich** (siehe Abschnitt *Visuelle G
 | `00 Übersicht/` | Start (mit `Fortschritt.base`), Themenlandkarte, Prüfungsformat, Operatoren, Anleitung |
 | `10 Grundlagen/` … `40 Stochastik/` | Themen-Notizen (`GR-`, `AN-`, `AG-`, `ST-`) und ihre Blätter |
 | `90 Nicht prüfungsrelevant/` | Aussortiertes, nicht gelöscht |
-| `91 Eingang/` | Original-PDFs von Louis, **nie verändern oder umbenennen** |
+| `91 Eingang/` | PDFs von Louis, **nie verändern oder umbenennen**. Große GoodNotes-Exporte liegen hier als verkleinerte Kopie (Seiten als JPEG, ca. 190 dpi); die Originale sind die ZIPs in den Projektdateien (`Mathe.zip`, `Mathe 2.zip`) |
 | `92 Transkripte/` | Ein Transkript pro PDF, gleicher Dateiname wie die PDF |
 | `98 Vorlagen/` | Vorlagen: Themen-Notiz, Lernblatt, Übungsblatt, Lösungen, Transkript |
 | `99 Anhänge/` | Bilder; Name `<PDF-Name>-s<Seite>-<n>.png`. Unterordner `Skizzen/` (Excalidraw) und `Desmos-Cache/` (vom Plugin, nicht anfassen) |
@@ -60,7 +60,13 @@ Nach dem Erstellen eines Blatts: in der Themen-Notiz `lernblatt`/`uebungsblatt`/
 **Schritt 4: Blätter erzeugen, Thema für Thema.** Nur noch aus den Transkript-Abschnitten arbeiten, die PDFs nicht erneut lesen. Themen sind unabhängig voneinander und können parallel bearbeitet werden. Reihenfolge: zuerst Q3 (Analytische Geometrie, läuft gerade), dann nach Louis' Wunsch.
 
 ## Inhalt der Blätter (aus dem Skill „mathe-lernblaetter“)
-**Lernblatt:** Kernidee in 2–3 Sätzen · Definitionen, Regeln, Formeln eingerahmt (Callout `> [!important]`) · 1–2 vollständig durchgerechnete Beispiele · typische Fehler · Bezug zu anderen Themen (Wikilinks) · Quelle (Links auf Transkript-Seiten).
+**Lernblatt im Format „Verfahren – Schritt für Schritt“** (Louis' Wunschformat, Vorbild: sein Blatt zur Schnittgeraden zweier Ebenen):
+- Untertitel: *Ohne Herleitung: was du anwendest, was du dafür brauchst, was du machst.* Keine Beweise, keine langen Erklärtexte.
+- Oben ein Kasten **„Brauchst du überall“** (`> [!abstract]`): das Handwerkszeug, das alle Verfahren des Blatts brauchen, je als Zeile *Was → Mini-Beispiel → Ergebnis* (z. B. Normalenvektor aus Koordinaten-, Normalen-, Parameterform).
+- Danach je Verfahren ein Abschnitt `## 1 · Name` mit drei Zeilen **anwenden →** (Verfahren/Formel), **brauchen →** (Voraussetzungen), **machen ↓**, gefolgt von einer **Schritt-Tabelle** `| # | Schritt | Beispiel |`: links nummerierte, kurze Arbeitsanweisungen, rechts daneben dasselbe Beispiel Schritt für Schritt durchgerechnet. Letzter Schritt immer **Probe**.
+- Zur Tabelle ein kurzer Mermaid-Ablauf der Schritte und ein Kasten **Sonderfälle** (`> [!warning]`), z. B. „Zeile wird 0 = 0 → Ebenen identisch“.
+- Sprache wie in Louis' eigenen Notizen: kurz, umgangssprachlich-präzise („Zahlen vor $x_1,x_2,x_3$ → $\vec n$“, „Punkt einsetzen, Ergebnis ist Abstand“), Formel plus Beispiel statt Fließtext. Beispiele möglichst aus seinen Aufzeichnungen (Aufgabennummer nennen).
+- Danach: Bild dazu (Graph/Skizze), typische Fehler, Selbsttest, Bezug zu anderen Themen, Quelle.
 
 **Übungsblatt:** 8–12 Aufgaben, gestuft leicht/mittel/schwer (AFB I–III), Stil an die Aufzeichnungen anlehnen, hilfsmittelfreie Aufgaben mit **(ohne TR)** markieren (Teil A des Abiturs).
 
