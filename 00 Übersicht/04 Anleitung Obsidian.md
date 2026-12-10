@@ -3,7 +3,7 @@ typ: übersicht
 ---
 # Anleitung: Vault in Obsidian öffnen
 
-Dieser Vault liegt im privaten GitHub-Repository **zuehlsdorfsneax-png/mathe-abi**. Synchronisiert wird über das Plugin **Git** (Obsidian Git). Es ist, wie alle anderen Plugins, bereits im Vault enthalten und vorkonfiguriert.
+Dieser Vault liegt im privaten GitHub-Repository **zuehlsdorfsneax-png/Mathe-abi**. Synchronisiert wird über das Plugin **Git** (Obsidian Git). Es ist, wie alle anderen Plugins, bereits im Vault enthalten und vorkonfiguriert.
 
 ## Plugins
 Alle Plugins sind schon im Vault und eingestellt. Du musst sie nur einmal freigeben (siehe unten).
@@ -39,7 +39,7 @@ Voraussetzung: eine aktuelle Obsidian-Version (mind. 1.13).
 2. *Einstellungen → Community-Plugins* → eingeschränkten Modus ausschalten → *Durchsuchen* → **Git** installieren und aktivieren.
 3. Auf GitHub einen Zugangsschlüssel anlegen: *Settings → Developer settings → Personal access tokens → Fine-grained tokens*, nur für das Repository `mathe-abi`, Berechtigung *Contents: Read and write*.
 4. In den Plugin-Einstellungen von Git unter *Authentication* deinen GitHub-Benutzernamen und den Schlüssel als Passwort eintragen.
-5. Befehlspalette (nach unten wischen) → **Git: Clone an existing remote repo** → URL `https://github.com/zuehlsdorfsneax-png/mathe-abi.git` → als Ordner das Vault-Hauptverzeichnis wählen → Obsidian danach neu starten.
+5. Befehlspalette (nach unten wischen) → **Git: Clone an existing remote repo** → URL `https://github.com/zuehlsdorfsneax-png/Mathe-abi.git` → als Ordner das Vault-Hauptverzeichnis wählen → Obsidian danach neu starten.
 6. Nach dem Neustart unter *Einstellungen → Community-Plugins* Desmos, TikZJax, Excalidraw und Spaced Repetition aktivieren (sie kommen mit dem Klonen mit).
 
 > [!warning] Mobil ist Git langsamer
