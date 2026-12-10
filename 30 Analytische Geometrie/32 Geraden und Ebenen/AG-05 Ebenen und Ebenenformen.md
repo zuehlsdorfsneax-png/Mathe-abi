@@ -9,10 +9,10 @@ thema: "32 Geraden und Ebenen"
 semester: "Q3"
 lk: nein
 lk_hinweis: ""
-status: transkribiert
-lernblatt: false
-uebungsblatt: false
-karteikarten: false
+status: fertig
+lernblatt: true
+uebungsblatt: true
+karteikarten: true
 quellen:
   - "[[Merk#Seite 30]]"
   - "[[Merk#Seite 32]]"
@@ -39,10 +39,10 @@ quellen:
 - [[AG-08 Skalarprodukt und Orthogonalität]]
 
 ## Blätter
-- Lernblatt: _noch nicht erstellt_
-- Übungsblatt: _noch nicht erstellt_
-- Lösungen: _noch nicht erstellt_
-- Karteikarten: _noch nicht erstellt_
+- Lernblatt: [[AG-05 Ebenen und Ebenenformen – Lernblatt]]
+- Übungsblatt: [[AG-05 Ebenen und Ebenenformen – Übung]]
+- Lösungen: [[AG-05 Ebenen und Ebenenformen – Lösungen]]
+- Karteikarten: [[AG-05 Ebenen und Ebenenformen – Karteikarten]]
 
 ## Quellen in den Aufzeichnungen
 - [[Merk#Seite 30]] – Ebenen im dreidimensionalen Raum
