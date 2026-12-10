@@ -37,6 +37,8 @@ quellen:
 - [[AG-07a Geradenschar und Ebene – Lage je nach Parameter]] · [[AG-07a Geradenschar und Ebene – Lage je nach Parameter.pdf|A4]]
 - [[AG-07b Schar – Parameter für eine Eigenschaft]] · [[AG-07b Schar – Parameter für eine Eigenschaft.pdf|A4]]
 <!-- verfahren:end -->
+**A4-Übersicht zum Ausdrucken:** [[AG-07 Geraden- und Ebenenscharen – A4-Übersicht.pdf|alle Verfahren auf einer Seite]]
+
 
 ## Blätter
 - Altes Lernblatt (Archiv, mit Ergänzungen): [[AG-07 Geraden- und Ebenenscharen – Lernblatt]] · ersetzt durch die Verfahren oben

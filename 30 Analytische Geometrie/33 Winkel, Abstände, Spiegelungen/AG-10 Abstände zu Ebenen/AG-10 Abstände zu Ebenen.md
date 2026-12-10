@@ -39,6 +39,8 @@ quellen:
 - [[AG-10a Abstand mit Hesse]] · [[AG-10a Abstand mit Hesse.pdf|A4]]
 - [[AG-10b Lotfußpunktverfahren]] · [[AG-10b Lotfußpunktverfahren.pdf|A4]]
 <!-- verfahren:end -->
+**A4-Übersicht zum Ausdrucken:** [[AG-10 Abstände zu Ebenen – A4-Übersicht.pdf|alle Verfahren auf einer Seite]]
+
 
 ## Blätter
 - Altes Lernblatt (Archiv, mit Ergänzungen): [[AG-10 Abstände zu Ebenen – Lernblatt]] · ersetzt durch die Verfahren oben

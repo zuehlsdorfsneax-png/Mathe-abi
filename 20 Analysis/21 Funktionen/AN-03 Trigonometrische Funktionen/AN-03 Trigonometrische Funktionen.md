@@ -45,6 +45,8 @@ quellen:
 - [[AN-03b Sinus – Funktionsterm aus dem Graphen]] · [[AN-03b Sinus – Funktionsterm aus dem Graphen.pdf|A4]]
 - [[AN-03c Sinus – Nullstellen und Extrema]] · [[AN-03c Sinus – Nullstellen und Extrema.pdf|A4]]
 <!-- verfahren:end -->
+**A4-Übersicht zum Ausdrucken:** [[AN-03 Trigonometrische Funktionen – A4-Übersicht.pdf|alle Verfahren auf einer Seite]]
+
 
 ## Blätter
 - Altes Lernblatt (Archiv, mit Ergänzungen): [[AN-03 Trigonometrische Funktionen – Lernblatt]] · ersetzt durch die Verfahren oben

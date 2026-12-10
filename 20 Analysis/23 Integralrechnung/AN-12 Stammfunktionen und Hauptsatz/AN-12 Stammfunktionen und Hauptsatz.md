@@ -43,6 +43,8 @@ quellen:
 - [[AN-12b Lineare Verkettung aufleiten]] · [[AN-12b Lineare Verkettung aufleiten.pdf|A4]]
 - [[AN-12c Partielle Integration]] · [[AN-12c Partielle Integration.pdf|A4]]
 <!-- verfahren:end -->
+**A4-Übersicht zum Ausdrucken:** [[AN-12 Stammfunktionen und Hauptsatz – A4-Übersicht.pdf|alle Verfahren auf einer Seite]]
+
 
 ## Blätter
 - Altes Lernblatt (Archiv, mit Ergänzungen): [[AN-12 Stammfunktionen und Hauptsatz – Lernblatt]] · ersetzt durch die Verfahren oben

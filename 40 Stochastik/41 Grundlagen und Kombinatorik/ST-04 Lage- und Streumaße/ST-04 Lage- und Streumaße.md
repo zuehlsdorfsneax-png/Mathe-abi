@@ -39,6 +39,8 @@ quellen:
 - [[ST-04a Lage- und Streumaße einer Liste]] · [[ST-04a Lage- und Streumaße einer Liste.pdf|A4]]
 - [[ST-04b Boxplot]] · [[ST-04b Boxplot.pdf|A4]]
 <!-- verfahren:end -->
+**A4-Übersicht zum Ausdrucken:** [[ST-04 Lage- und Streumaße – A4-Übersicht.pdf|alle Verfahren auf einer Seite]]
+
 
 ## Blätter
 - Altes Lernblatt (Archiv, mit Ergänzungen): [[ST-04 Lage- und Streumaße – Lernblatt]] · ersetzt durch die Verfahren oben

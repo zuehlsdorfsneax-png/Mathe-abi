@@ -37,6 +37,8 @@ quellen:
 - [[AN-10a Tangente an einer Stelle]] · [[AN-10a Tangente an einer Stelle.pdf|A4]]
 - [[AN-10b Steigungs- und Schnittwinkel]] · [[AN-10b Steigungs- und Schnittwinkel.pdf|A4]]
 <!-- verfahren:end -->
+**A4-Übersicht zum Ausdrucken:** [[AN-10 Tangenten, Normalen, Schnittwinkel – A4-Übersicht.pdf|alle Verfahren auf einer Seite]]
+
 
 ## Blätter
 - Altes Lernblatt (Archiv, mit Ergänzungen): [[AN-10 Tangenten, Normalen, Schnittwinkel – Lernblatt]] · ersetzt durch die Verfahren oben

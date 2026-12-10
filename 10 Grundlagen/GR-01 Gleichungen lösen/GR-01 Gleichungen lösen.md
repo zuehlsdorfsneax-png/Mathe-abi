@@ -44,6 +44,8 @@ quellen:
 - [[GR-01b Ausklammern und Nullprodukt]] · [[GR-01b Ausklammern und Nullprodukt.pdf|A4]]
 - [[GR-01c Polynomdivision]] · [[GR-01c Polynomdivision.pdf|A4]]
 <!-- verfahren:end -->
+**A4-Übersicht zum Ausdrucken:** [[GR-01 Gleichungen lösen – A4-Übersicht.pdf|alle Verfahren auf einer Seite]]
+
 
 ## Blätter
 - Altes Lernblatt (Archiv, mit Ergänzungen): [[GR-01 Gleichungen lösen – Lernblatt]] · ersetzt durch die Verfahren oben

@@ -40,6 +40,8 @@ quellen:
 - [[AN-08a Ortskurve der Wendepunkte]] · [[AN-08a Ortskurve der Wendepunkte.pdf|A4]]
 - [[AN-08b Ortskurve der Extrempunkte]] · [[AN-08b Ortskurve der Extrempunkte.pdf|A4]]
 <!-- verfahren:end -->
+**A4-Übersicht zum Ausdrucken:** [[AN-08 Scharen und Ortskurven – A4-Übersicht.pdf|alle Verfahren auf einer Seite]]
+
 
 ## Blätter
 - Altes Lernblatt (Archiv, mit Ergänzungen): [[AN-08 Scharen und Ortskurven – Lernblatt]] · ersetzt durch die Verfahren oben

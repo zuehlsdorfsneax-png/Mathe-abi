@@ -49,6 +49,8 @@ quellen:
 - [[AN-06b Kettenregel]] · [[AN-06b Kettenregel.pdf|A4]]
 - [[AN-06c Quotientenregel]] · [[AN-06c Quotientenregel.pdf|A4]]
 <!-- verfahren:end -->
+**A4-Übersicht zum Ausdrucken:** [[AN-06 Ableitungsregeln – A4-Übersicht.pdf|alle Verfahren auf einer Seite]]
+
 
 ## Blätter
 - Altes Lernblatt (Archiv, mit Ergänzungen): [[AN-06 Ableitungsregeln – Lernblatt]] · ersetzt durch die Verfahren oben

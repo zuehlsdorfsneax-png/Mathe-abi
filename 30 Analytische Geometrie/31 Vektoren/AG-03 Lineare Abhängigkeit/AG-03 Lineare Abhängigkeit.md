@@ -36,6 +36,8 @@ quellen:
 - [[AG-03a Kollinearität und drei Punkte auf einer Geraden]] · [[AG-03a Kollinearität und drei Punkte auf einer Geraden.pdf|A4]]
 - [[AG-03b Lineare Abhängigkeit dreier Vektoren]] · [[AG-03b Lineare Abhängigkeit dreier Vektoren.pdf|A4]]
 <!-- verfahren:end -->
+**A4-Übersicht zum Ausdrucken:** [[AG-03 Lineare Abhängigkeit – A4-Übersicht.pdf|alle Verfahren auf einer Seite]]
+
 
 ## Blätter
 - Altes Lernblatt (Archiv, mit Ergänzungen): [[AG-03 Lineare Abhängigkeit – Lernblatt]] · ersetzt durch die Verfahren oben

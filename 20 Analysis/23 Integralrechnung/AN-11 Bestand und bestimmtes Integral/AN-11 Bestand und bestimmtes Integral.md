@@ -45,6 +45,8 @@ quellen:
 - [[AN-11a Ober- und Untersumme]] · [[AN-11a Ober- und Untersumme.pdf|A4]]
 - [[AN-11b Flächenbilanz deuten]] · [[AN-11b Flächenbilanz deuten.pdf|A4]]
 <!-- verfahren:end -->
+**A4-Übersicht zum Ausdrucken:** [[AN-11 Bestand und bestimmtes Integral – A4-Übersicht.pdf|alle Verfahren auf einer Seite]]
+
 
 ## Blätter
 - Altes Lernblatt (Archiv, mit Ergänzungen): [[AN-11 Bestand und bestimmtes Integral – Lernblatt]] · ersetzt durch die Verfahren oben

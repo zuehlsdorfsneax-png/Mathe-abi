@@ -33,6 +33,8 @@ quellen:
 ## Verfahren (je ein A4-Blatt)
 - [[AN-18 Extremalproblem lösen]] · [[AN-18 Extremalproblem lösen.pdf|A4]]
 <!-- verfahren:end -->
+**A4-Übersicht zum Ausdrucken:** [[AN-18 Extremalprobleme – A4-Übersicht.pdf|alle Verfahren auf einer Seite]]
+
 
 ## Blätter
 - Altes Lernblatt (Archiv, mit Ergänzungen): [[AN-18 Extremalprobleme – Lernblatt]] · ersetzt durch die Verfahren oben

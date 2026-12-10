@@ -34,6 +34,8 @@ quellen:
 - [[GR-05a Umkehrfunktion berechnen]] · [[GR-05a Umkehrfunktion berechnen.pdf|A4]]
 - [[GR-05b Umkehrfunktion von Exponentialfunktionen]] · [[GR-05b Umkehrfunktion von Exponentialfunktionen.pdf|A4]]
 <!-- verfahren:end -->
+**A4-Übersicht zum Ausdrucken:** [[GR-05 Umkehrfunktionen – A4-Übersicht.pdf|alle Verfahren auf einer Seite]]
+
 
 ## Blätter
 - Altes Lernblatt (Archiv, mit Ergänzungen): [[GR-05 Umkehrfunktionen – Lernblatt]] · ersetzt durch die Verfahren oben

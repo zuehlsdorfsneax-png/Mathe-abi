@@ -39,6 +39,8 @@ quellen:
 - [[AN-19b Stärkste Änderung]] · [[AN-19b Stärkste Änderung.pdf|A4]]
 - [[AN-19c Modell mit e-Funktion]] · [[AN-19c Modell mit e-Funktion.pdf|A4]]
 <!-- verfahren:end -->
+**A4-Übersicht zum Ausdrucken:** [[AN-19 Modellieren mit Funktionen – A4-Übersicht.pdf|alle Verfahren auf einer Seite]]
+
 
 ## Blätter
 - Altes Lernblatt (Archiv, mit Ergänzungen): [[AN-19 Modellieren mit Funktionen – Lernblatt]] · ersetzt durch die Verfahren oben

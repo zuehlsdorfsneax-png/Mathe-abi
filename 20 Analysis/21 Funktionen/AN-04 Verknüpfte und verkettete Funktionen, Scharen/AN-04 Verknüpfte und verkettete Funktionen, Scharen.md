@@ -36,6 +36,8 @@ quellen:
 - [[AN-04a Funktionsschar untersuchen]] · [[AN-04a Funktionsschar untersuchen.pdf|A4]]
 - [[AN-04b Bestimmtes Mitglied der Schar finden]] · [[AN-04b Bestimmtes Mitglied der Schar finden.pdf|A4]]
 <!-- verfahren:end -->
+**A4-Übersicht zum Ausdrucken:** [[AN-04 Verknüpfte und verkettete Funktionen, Scharen – A4-Übersicht.pdf|alle Verfahren auf einer Seite]]
+
 
 ## Blätter
 - Altes Lernblatt (Archiv, mit Ergänzungen): [[AN-04 Verknüpfte und verkettete Funktionen, Scharen – Lernblatt]] · ersetzt durch die Verfahren oben

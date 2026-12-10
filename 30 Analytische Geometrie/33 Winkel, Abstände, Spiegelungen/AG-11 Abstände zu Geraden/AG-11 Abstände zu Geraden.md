@@ -35,6 +35,8 @@ quellen:
 ## Verfahren (je ein A4-Blatt)
 - [[AG-11 Abstand Punkt–Gerade]] · [[AG-11 Abstand Punkt–Gerade.pdf|A4]]
 <!-- verfahren:end -->
+**A4-Übersicht zum Ausdrucken:** [[AG-11 Abstände zu Geraden – A4-Übersicht.pdf|alle Verfahren auf einer Seite]]
+
 
 ## Blätter
 - Altes Lernblatt (Archiv, mit Ergänzungen): [[AG-11 Abstände zu Geraden – Lernblatt]] · ersetzt durch die Verfahren oben

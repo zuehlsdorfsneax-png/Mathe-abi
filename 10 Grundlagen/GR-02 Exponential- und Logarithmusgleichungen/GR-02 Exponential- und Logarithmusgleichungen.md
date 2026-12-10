@@ -36,6 +36,8 @@ quellen:
 - [[GR-02b Gleichung mit e]] · [[GR-02b Gleichung mit e.pdf|A4]]
 - [[GR-02c Logarithmusgleichung]] · [[GR-02c Logarithmusgleichung.pdf|A4]]
 <!-- verfahren:end -->
+**A4-Übersicht zum Ausdrucken:** [[GR-02 Exponential- und Logarithmusgleichungen – A4-Übersicht.pdf|alle Verfahren auf einer Seite]]
+
 
 ## Blätter
 - Altes Lernblatt (Archiv, mit Ergänzungen): [[GR-02 Exponential- und Logarithmusgleichungen – Lernblatt]] · ersetzt durch die Verfahren oben

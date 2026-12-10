@@ -36,10 +36,8 @@ tags: [verfahren/geometrie]
 | 4 | **Probe:** in alle 3 Zeilen | $1+4=5$ ✓, $2+2=4$ ✓, $3=3$ ✓ |
 | 5 | Lösung da → $\vec w$ ist Linearkombination, die drei sind **linear abhängig** (komplanar, liegen in einer Ebene) | linear abhängig |
 
-> [!important] Begriffe *(Komplanar/unabhängig: Ergänzung)*
+> [!important] Begriffe
 > - **kollinear:** $\vec u=r\vec v$ (parallel)
-> - **komplanar / linear abhängig:** einer ist Linearkombination der anderen
-> - **linear unabhängig:** $r\vec u+s\vec v+t\vec w=\vec 0$ geht nur mit $r=s=t=0$; dann lässt sich jeder Vektor im Raum daraus kombinieren (wie aus $\begin{pmatrix}1\\0\\0\end{pmatrix},\begin{pmatrix}0\\1\\0\end{pmatrix},\begin{pmatrix}0\\0\\1\end{pmatrix}$)
 
 > [!warning] Sonderfälle
 > - Eine Zeile ist bei beiden 0 (z. B. $\begin{pmatrix}2\\0\\4\end{pmatrix}$, $\begin{pmatrix}1\\0\\2\end{pmatrix}$) → diese Zeile liefert kein $r$, nur die anderen vergleichen.

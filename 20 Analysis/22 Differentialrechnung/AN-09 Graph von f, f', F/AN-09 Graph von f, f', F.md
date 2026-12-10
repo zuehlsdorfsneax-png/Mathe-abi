@@ -38,6 +38,8 @@ quellen:
 - [[AN-09b Vom Graphen von f′ zurück zu f]] · [[AN-09b Vom Graphen von f′ zurück zu f.pdf|A4]]
 - [[AN-09c Stammfunktion F aus dem Graphen von f]] · [[AN-09c Stammfunktion F aus dem Graphen von f.pdf|A4]]
 <!-- verfahren:end -->
+**A4-Übersicht zum Ausdrucken:** [[AN-09 Graph von f, f', F – A4-Übersicht.pdf|alle Verfahren auf einer Seite]]
+
 
 ## Blätter
 - Altes Lernblatt (Archiv, mit Ergänzungen): [[AN-09 Graph von f, f', F – Lernblatt]] · ersetzt durch die Verfahren oben

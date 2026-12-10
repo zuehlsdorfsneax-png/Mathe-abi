@@ -50,6 +50,8 @@ quellen:
 - [[AG-04a Geradengleichung und Punktprobe]] · [[AG-04a Geradengleichung und Punktprobe.pdf|A4]]
 - [[AG-04b Lage zweier Geraden und Schnittpunkt]] · [[AG-04b Lage zweier Geraden und Schnittpunkt.pdf|A4]]
 <!-- verfahren:end -->
+**A4-Übersicht zum Ausdrucken:** [[AG-04 Geraden – A4-Übersicht.pdf|alle Verfahren auf einer Seite]]
+
 
 ## Blätter
 - Altes Lernblatt (Archiv, mit Ergänzungen): [[AG-04 Geraden – Lernblatt]] · ersetzt durch die Verfahren oben

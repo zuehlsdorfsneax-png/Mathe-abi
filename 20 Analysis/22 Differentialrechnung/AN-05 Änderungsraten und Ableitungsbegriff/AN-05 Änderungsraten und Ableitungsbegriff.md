@@ -44,6 +44,8 @@ quellen:
 - [[AN-05b Lokale Änderungsrate mit der h-Methode]] · [[AN-05b Lokale Änderungsrate mit der h-Methode.pdf|A4]]
 - [[AN-05c Lokale Rate näherungsweise]] · [[AN-05c Lokale Rate näherungsweise.pdf|A4]]
 <!-- verfahren:end -->
+**A4-Übersicht zum Ausdrucken:** [[AN-05 Änderungsraten und Ableitungsbegriff – A4-Übersicht.pdf|alle Verfahren auf einer Seite]]
+
 
 ## Blätter
 - Altes Lernblatt (Archiv, mit Ergänzungen): [[AN-05 Änderungsraten und Ableitungsbegriff – Lernblatt]] · ersetzt durch die Verfahren oben

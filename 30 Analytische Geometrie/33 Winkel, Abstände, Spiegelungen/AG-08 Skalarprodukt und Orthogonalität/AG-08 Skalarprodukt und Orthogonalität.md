@@ -38,6 +38,8 @@ quellen:
 - [[AG-08a Orthogonalität prüfen]] · [[AG-08a Orthogonalität prüfen.pdf|A4]]
 - [[AG-08b Senkrechten Vektor finden]] · [[AG-08b Senkrechten Vektor finden.pdf|A4]]
 <!-- verfahren:end -->
+**A4-Übersicht zum Ausdrucken:** [[AG-08 Skalarprodukt und Orthogonalität – A4-Übersicht.pdf|alle Verfahren auf einer Seite]]
+
 
 ## Blätter
 - Altes Lernblatt (Archiv, mit Ergänzungen): [[AG-08 Skalarprodukt und Orthogonalität – Lernblatt]] · ersetzt durch die Verfahren oben

@@ -43,6 +43,8 @@ quellen:
 - [[AN-07b Wendepunkte]] · [[AN-07b Wendepunkte.pdf|A4]]
 - [[AN-07c Nullstellen und Symmetrie]] · [[AN-07c Nullstellen und Symmetrie.pdf|A4]]
 <!-- verfahren:end -->
+**A4-Übersicht zum Ausdrucken:** [[AN-07 Kurvendiskussion – A4-Übersicht.pdf|alle Verfahren auf einer Seite]]
+
 
 ## Blätter
 - Altes Lernblatt (Archiv, mit Ergänzungen): [[AN-07 Kurvendiskussion – Lernblatt]] · ersetzt durch die Verfahren oben

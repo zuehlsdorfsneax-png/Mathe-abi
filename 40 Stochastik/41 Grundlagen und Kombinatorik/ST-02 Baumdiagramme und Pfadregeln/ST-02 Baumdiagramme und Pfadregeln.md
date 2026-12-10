@@ -34,6 +34,8 @@ quellen:
 ## Verfahren (je ein A4-Blatt)
 - [[ST-02 Verkürztes Baumdiagramm]] · [[ST-02 Verkürztes Baumdiagramm.pdf|A4]]
 <!-- verfahren:end -->
+**A4-Übersicht zum Ausdrucken:** [[ST-02 Baumdiagramme und Pfadregeln – A4-Übersicht.pdf|alle Verfahren auf einer Seite]]
+
 
 ## Blätter
 - Altes Lernblatt (Archiv, mit Ergänzungen): [[ST-02 Baumdiagramme und Pfadregeln – Lernblatt]] · ersetzt durch die Verfahren oben

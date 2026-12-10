@@ -36,6 +36,8 @@ quellen:
 - [[AN-16a Parameter in der Funktion]] · [[AN-16a Parameter in der Funktion.pdf|A4]]
 - [[AN-16b Grenze gesucht]] · [[AN-16b Grenze gesucht.pdf|A4]]
 <!-- verfahren:end -->
+**A4-Übersicht zum Ausdrucken:** [[AN-16 Parameter aus Fläche oder Volumen – A4-Übersicht.pdf|alle Verfahren auf einer Seite]]
+
 
 ## Blätter
 - Altes Lernblatt (Archiv, mit Ergänzungen): [[AN-16 Parameter aus Fläche oder Volumen – Lernblatt]] · ersetzt durch die Verfahren oben

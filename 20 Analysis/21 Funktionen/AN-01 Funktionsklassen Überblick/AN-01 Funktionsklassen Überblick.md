@@ -48,6 +48,8 @@ quellen:
 - [[AN-01b Exponentialfunktion aus zwei Punkten]] · [[AN-01b Exponentialfunktion aus zwei Punkten.pdf|A4]]
 - [[AN-01c Ganzrationale Funktion – Grad und Verlauf]] · [[AN-01c Ganzrationale Funktion – Grad und Verlauf.pdf|A4]]
 <!-- verfahren:end -->
+**A4-Übersicht zum Ausdrucken:** [[AN-01 Funktionsklassen Überblick – A4-Übersicht.pdf|alle Verfahren auf einer Seite]]
+
 
 ## Blätter
 - Altes Lernblatt (Archiv, mit Ergänzungen): [[AN-01 Funktionsklassen Überblick – Lernblatt]] · ersetzt durch die Verfahren oben

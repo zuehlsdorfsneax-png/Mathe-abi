@@ -43,6 +43,8 @@ quellen:
 - [[AG-09b Winkel zwischen Gerade und Ebene]] · [[AG-09b Winkel zwischen Gerade und Ebene.pdf|A4]]
 - [[AG-09c Winkel zwischen zwei Ebenen]] · [[AG-09c Winkel zwischen zwei Ebenen.pdf|A4]]
 <!-- verfahren:end -->
+**A4-Übersicht zum Ausdrucken:** [[AG-09 Winkel – A4-Übersicht.pdf|alle Verfahren auf einer Seite]]
+
 
 ## Blätter
 - Altes Lernblatt (Archiv, mit Ergänzungen): [[AG-09 Winkel – Lernblatt]] · ersetzt durch die Verfahren oben

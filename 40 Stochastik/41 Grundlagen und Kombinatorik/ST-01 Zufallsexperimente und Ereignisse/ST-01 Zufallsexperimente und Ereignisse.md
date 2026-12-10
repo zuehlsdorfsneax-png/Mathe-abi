@@ -34,6 +34,8 @@ quellen:
 ## Verfahren (je ein A4-Blatt)
 - [[ST-01 Gegenereignis nutzen]] · [[ST-01 Gegenereignis nutzen.pdf|A4]]
 <!-- verfahren:end -->
+**A4-Übersicht zum Ausdrucken:** [[ST-01 Zufallsexperimente und Ereignisse – A4-Übersicht.pdf|alle Verfahren auf einer Seite]]
+
 
 ## Blätter
 - Altes Lernblatt (Archiv, mit Ergänzungen): [[ST-01 Zufallsexperimente und Ereignisse – Lernblatt]] · ersetzt durch die Verfahren oben

@@ -44,6 +44,8 @@ quellen:
 - [[AG-06c Schnittgerade zweier Ebenen]] · [[AG-06c Schnittgerade zweier Ebenen.pdf|A4]]
 - [[AG-06d Ebene in Parameterform trifft Koordinatenform]] · [[AG-06d Ebene in Parameterform trifft Koordinatenform.pdf|A4]]
 <!-- verfahren:end -->
+**A4-Übersicht zum Ausdrucken:** [[AG-06 Lagebeziehungen mit Ebenen – A4-Übersicht.pdf|alle Verfahren auf einer Seite]]
+
 
 ## Blätter
 - Altes Lernblatt (Archiv, mit Ergänzungen): [[AG-06 Lagebeziehungen mit Ebenen – Lernblatt]] · ersetzt durch die Verfahren oben

@@ -47,6 +47,8 @@ quellen:
 - [[GR-04a LGS mit drei Variablen (Gauß)]] · [[GR-04a LGS mit drei Variablen (Gauß).pdf|A4]]
 - [[GR-04b LGS mit zwei Variablen]] · [[GR-04b LGS mit zwei Variablen.pdf|A4]]
 <!-- verfahren:end -->
+**A4-Übersicht zum Ausdrucken:** [[GR-04 Lineare Gleichungssysteme (Gauß) – A4-Übersicht.pdf|alle Verfahren auf einer Seite]]
+
 
 ## Blätter
 - Altes Lernblatt (Archiv, mit Ergänzungen): [[GR-04 Lineare Gleichungssysteme (Gauß) – Lernblatt]] · ersetzt durch die Verfahren oben

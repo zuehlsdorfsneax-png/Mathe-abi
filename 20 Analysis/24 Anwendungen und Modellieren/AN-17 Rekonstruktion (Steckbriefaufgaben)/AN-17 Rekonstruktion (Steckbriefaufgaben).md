@@ -41,6 +41,8 @@ quellen:
 - [[AN-17b Parabel durch drei Punkte]] · [[AN-17b Parabel durch drei Punkte.pdf|A4]]
 - [[AN-17c Steckbrief mit Symmetrie]] · [[AN-17c Steckbrief mit Symmetrie.pdf|A4]]
 <!-- verfahren:end -->
+**A4-Übersicht zum Ausdrucken:** [[AN-17 Rekonstruktion (Steckbriefaufgaben) – A4-Übersicht.pdf|alle Verfahren auf einer Seite]]
+
 
 ## Blätter
 - Altes Lernblatt (Archiv, mit Ergänzungen): [[AN-17 Rekonstruktion (Steckbriefaufgaben) – Lernblatt]] · ersetzt durch die Verfahren oben

@@ -38,6 +38,8 @@ quellen:
 - [[AN-13a Fläche zwischen Graph und x-Achse]] · [[AN-13a Fläche zwischen Graph und x-Achse.pdf|A4]]
 - [[AN-13b Fläche zwischen zwei Graphen]] · [[AN-13b Fläche zwischen zwei Graphen.pdf|A4]]
 <!-- verfahren:end -->
+**A4-Übersicht zum Ausdrucken:** [[AN-13 Flächenberechnung – A4-Übersicht.pdf|alle Verfahren auf einer Seite]]
+
 
 ## Blätter
 - Altes Lernblatt (Archiv, mit Ergänzungen): [[AN-13 Flächenberechnung – Lernblatt]] · ersetzt durch die Verfahren oben
