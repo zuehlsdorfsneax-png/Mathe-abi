@@ -9,10 +9,10 @@ thema: "32 Geraden und Ebenen"
 semester: "Q3"
 lk: nein
 lk_hinweis: ""
-status: transkribiert
-lernblatt: false
-uebungsblatt: false
-karteikarten: false
+status: fertig
+lernblatt: true
+uebungsblatt: true
+karteikarten: true
 quellen:
   - "[[Merk#Seite 31]]"
   - "[[Merk#Seite 36]]"
@@ -36,10 +36,10 @@ quellen:
 - [[AG-05 Ebenen und Ebenenformen]]
 
 ## Blätter
-- Lernblatt: _noch nicht erstellt_
-- Übungsblatt: _noch nicht erstellt_
-- Lösungen: _noch nicht erstellt_
-- Karteikarten: _noch nicht erstellt_
+- Lernblatt: [[AG-06 Lagebeziehungen mit Ebenen – Lernblatt]]
+- Übungsblatt: [[AG-06 Lagebeziehungen mit Ebenen – Übung]]
+- Lösungen: [[AG-06 Lagebeziehungen mit Ebenen – Lösungen]]
+- Karteikarten: [[AG-06 Lagebeziehungen mit Ebenen – Karteikarten]]
 
 ## Quellen in den Aufzeichnungen
 - [[Merk#Seite 31]] – Aufgabe Geradenschar und Ebene …
