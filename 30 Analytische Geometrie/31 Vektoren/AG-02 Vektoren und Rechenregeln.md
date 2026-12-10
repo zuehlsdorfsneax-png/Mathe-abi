@@ -32,6 +32,12 @@ quellen:
 ## Verwandte Themen
 - [[AG-03 Lineare Abhängigkeit]]
 
+<!-- verfahren:start -->
+## Verfahren (je ein A4-Blatt)
+- [[AG-02a Rechnen mit Vektoren und Vektorkette]] · [[AG-02a Rechnen mit Vektoren und Vektorkette.pdf|A4]]
+- [[AG-02b Betrag eines Vektors]] · [[AG-02b Betrag eines Vektors.pdf|A4]]
+<!-- verfahren:end -->
+
 ## Blätter
 - Lernblatt: [[AG-02 Vektoren und Rechenregeln – Lernblatt]]
 - Übungsblatt: [[AG-02 Vektoren und Rechenregeln – Übung]]

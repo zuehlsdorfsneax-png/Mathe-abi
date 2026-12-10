@@ -32,6 +32,12 @@ quellen:
 ## Verwandte Themen
 - [[AG-05 Ebenen und Ebenenformen]]
 
+<!-- verfahren:start -->
+## Verfahren (je ein A4-Blatt)
+- [[AG-10a Abstand mit Hesse]] · [[AG-10a Abstand mit Hesse.pdf|A4]]
+- [[AG-10b Lotfußpunktverfahren]] · [[AG-10b Lotfußpunktverfahren.pdf|A4]]
+<!-- verfahren:end -->
+
 ## Blätter
 - Lernblatt: [[AG-10 Abstände zu Ebenen – Lernblatt]]
 - Übungsblatt: [[AG-10 Abstände zu Ebenen – Übung]]

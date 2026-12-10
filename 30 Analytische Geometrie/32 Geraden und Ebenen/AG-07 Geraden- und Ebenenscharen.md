@@ -30,6 +30,12 @@ quellen:
 - [[AG-06 Lagebeziehungen mit Ebenen]]
 - [[AN-08 Scharen und Ortskurven]]
 
+<!-- verfahren:start -->
+## Verfahren (je ein A4-Blatt)
+- [[AG-07a Geradenschar und Ebene – Lage je nach Parameter]] · [[AG-07a Geradenschar und Ebene – Lage je nach Parameter.pdf|A4]]
+- [[AG-07b Schar – Parameter für eine Eigenschaft]] · [[AG-07b Schar – Parameter für eine Eigenschaft.pdf|A4]]
+<!-- verfahren:end -->
+
 ## Blätter
 - Lernblatt: [[AG-07 Geraden- und Ebenenscharen – Lernblatt]]
 - Übungsblatt: [[AG-07 Geraden- und Ebenenscharen – Übung]]

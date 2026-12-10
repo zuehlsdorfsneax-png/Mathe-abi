@@ -29,6 +29,12 @@ quellen:
 - [[GR-04 Lineare Gleichungssysteme (Gauß)]]
 - [[AG-04 Geraden]]
 
+<!-- verfahren:start -->
+## Verfahren (je ein A4-Blatt)
+- [[AG-03a Kollinearität und drei Punkte auf einer Geraden]] · [[AG-03a Kollinearität und drei Punkte auf einer Geraden.pdf|A4]]
+- [[AG-03b Lineare Abhängigkeit dreier Vektoren]] · [[AG-03b Lineare Abhängigkeit dreier Vektoren.pdf|A4]]
+<!-- verfahren:end -->
+
 ## Blätter
 - Lernblatt: [[AG-03 Lineare Abhängigkeit – Lernblatt]]
 - Übungsblatt: [[AG-03 Lineare Abhängigkeit – Übung]]

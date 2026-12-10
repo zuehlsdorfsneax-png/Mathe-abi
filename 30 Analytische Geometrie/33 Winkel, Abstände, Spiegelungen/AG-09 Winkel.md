@@ -35,6 +35,13 @@ quellen:
 ## Verwandte Themen
 - [[AG-08 Skalarprodukt und Orthogonalität]]
 
+<!-- verfahren:start -->
+## Verfahren (je ein A4-Blatt)
+- [[AG-09a Winkel zwischen Geraden]] · [[AG-09a Winkel zwischen Geraden.pdf|A4]]
+- [[AG-09b Winkel zwischen Gerade und Ebene]] · [[AG-09b Winkel zwischen Gerade und Ebene.pdf|A4]]
+- [[AG-09c Winkel zwischen zwei Ebenen]] · [[AG-09c Winkel zwischen zwei Ebenen.pdf|A4]]
+<!-- verfahren:end -->
+
 ## Blätter
 - Lernblatt: [[AG-09 Winkel – Lernblatt]]
 - Übungsblatt: [[AG-09 Winkel – Übung]]

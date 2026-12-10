@@ -29,6 +29,11 @@ quellen:
 - [[AG-08 Skalarprodukt und Orthogonalität]]
 - [[AG-10 Abstände zu Ebenen]]
 
+<!-- verfahren:start -->
+## Verfahren (je ein A4-Blatt)
+- [[AG-11 Abstand Punkt–Gerade]] · [[AG-11 Abstand Punkt–Gerade.pdf|A4]]
+<!-- verfahren:end -->
+
 ## Blätter
 - Lernblatt: [[AG-11 Abstände zu Geraden – Lernblatt]]
 - Übungsblatt: [[AG-11 Abstände zu Geraden – Übung]]

@@ -74,6 +74,11 @@ Nach dem Erstellen eines Blatts: in der Themen-Notiz `lernblatt`/`uebungsblatt`/
 
 **Karteikarten:** eigene Datei nach `Vorlage Karteikarten`, Tag in der ersten Zeile nach dem Frontmatter: `#karteikarten/grundlagen`, `#karteikarten/analysis`, `#karteikarten/geometrie` oder `#karteikarten/stochastik` (ein Stapel je Sachgebiet). 8–15 Karten aus den Merksätzen und Formeln des Lernblatts. Einzeilig `Frage::Antwort`, mehrzeilig Frage, Zeile mit `?`, Antwort. LaTeX in Karten ist erlaubt. Keine `==Markierungen==` als Lückentext (abgeschaltet). Das Plugin schreibt Wiederholungsdaten als `<!--SR:...-->` in die Datei: diese Kommentare nie löschen oder ändern.
 
+## Verfahrens-Notizen (seit 2026-12-10, Louis' Wunsch)
+- Ein Verfahren = eine Notiz in `<Unterordner>/Verfahren/`, z. B. `AG-10a Abstand mit Hesse.md` (`typ: verfahren`, `braucht:` Wikilinks, Abschnitt *Weiter mit*), daneben das A4-PDF gleichen Namens im Layout „Verfahren – Schritt für Schritt“ (eine Seite).
+- Nur Louis' eigene Inhalte, keine *(Ergänzung)*-Teile. Die Themen-Notiz listet ihre Verfahren zwischen `<!-- verfahren:start -->` und `<!-- verfahren:end -->`.
+- Erzeugt aus den Lernblatt-Dateien mit dem Generator in den Projektdateien (`lernblaetter-pdf/_generator/`).
+
 ## Visuelle Gestaltung (verbindlich)
 Jedes Lernblatt nutzt die Darstellungsmittel, die zum Thema passen. Faustregel: **mindestens ein Bild pro Lernblatt**, bei Analysis und Geometrie meist mehrere.
 

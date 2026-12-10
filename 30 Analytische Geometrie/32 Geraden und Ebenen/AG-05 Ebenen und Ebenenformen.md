@@ -38,6 +38,15 @@ quellen:
 ## Verwandte Themen
 - [[AG-08 Skalarprodukt und Orthogonalität]]
 
+<!-- verfahren:start -->
+## Verfahren (je ein A4-Blatt)
+- [[AG-05a Ebene aus drei Punkten]] · [[AG-05a Ebene aus drei Punkten.pdf|A4]]
+- [[AG-05b Kreuzprodukt]] · [[AG-05b Kreuzprodukt.pdf|A4]]
+- [[AG-05c Parameterform in Koordinatenform]] · [[AG-05c Parameterform in Koordinatenform.pdf|A4]]
+- [[AG-05d Spurpunkte]] · [[AG-05d Spurpunkte.pdf|A4]]
+- [[AG-05e Koordinatenform in Parameterform]] · [[AG-05e Koordinatenform in Parameterform.pdf|A4]]
+<!-- verfahren:end -->
+
 ## Blätter
 - Lernblatt: [[AG-05 Ebenen und Ebenenformen – Lernblatt]]
 - Übungsblatt: [[AG-05 Ebenen und Ebenenformen – Übung]]

@@ -31,6 +31,12 @@ quellen:
 - [[AG-05 Ebenen und Ebenenformen]]
 - [[AG-09 Winkel]]
 
+<!-- verfahren:start -->
+## Verfahren (je ein A4-Blatt)
+- [[AG-08a Orthogonalität prüfen]] · [[AG-08a Orthogonalität prüfen.pdf|A4]]
+- [[AG-08b Senkrechten Vektor finden]] · [[AG-08b Senkrechten Vektor finden.pdf|A4]]
+<!-- verfahren:end -->
+
 ## Blätter
 - Lernblatt: [[AG-08 Skalarprodukt und Orthogonalität – Lernblatt]]
 - Übungsblatt: [[AG-08 Skalarprodukt und Orthogonalität – Übung]]

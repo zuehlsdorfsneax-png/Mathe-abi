@@ -31,6 +31,12 @@ quellen:
 ## Verwandte Themen
 - [[AG-12 Flächen und Volumina]]
 
+<!-- verfahren:start -->
+## Verfahren (je ein A4-Blatt)
+- [[AG-01a Punkte im Koordinatensystem]] · [[AG-01a Punkte im Koordinatensystem.pdf|A4]]
+- [[AG-01b Abstand und Mittelpunkt]] · [[AG-01b Abstand und Mittelpunkt.pdf|A4]]
+<!-- verfahren:end -->
+
 ## Blätter
 - Lernblatt: [[AG-01 Koordinatensystem und Körper – Lernblatt]]
 - Übungsblatt: [[AG-01 Koordinatensystem und Körper – Übung]]

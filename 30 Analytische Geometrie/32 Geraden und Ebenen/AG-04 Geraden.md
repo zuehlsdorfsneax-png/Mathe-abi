@@ -43,6 +43,12 @@ quellen:
 - [[GR-04 Lineare Gleichungssysteme (Gauß)]]
 - [[AG-03 Lineare Abhängigkeit]]
 
+<!-- verfahren:start -->
+## Verfahren (je ein A4-Blatt)
+- [[AG-04a Geradengleichung und Punktprobe]] · [[AG-04a Geradengleichung und Punktprobe.pdf|A4]]
+- [[AG-04b Lage zweier Geraden und Schnittpunkt]] · [[AG-04b Lage zweier Geraden und Schnittpunkt.pdf|A4]]
+<!-- verfahren:end -->
+
 ## Blätter
 - Lernblatt: [[AG-04 Geraden – Lernblatt]]
 - Übungsblatt: [[AG-04 Geraden – Übung]]

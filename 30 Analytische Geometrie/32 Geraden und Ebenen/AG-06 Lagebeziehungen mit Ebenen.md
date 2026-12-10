@@ -35,6 +35,14 @@ quellen:
 - [[AG-04 Geraden]]
 - [[AG-05 Ebenen und Ebenenformen]]
 
+<!-- verfahren:start -->
+## Verfahren (je ein A4-Blatt)
+- [[AG-06a Punkt in Ebene]] · [[AG-06a Punkt in Ebene.pdf|A4]]
+- [[AG-06b Durchstoßpunkt Gerade–Ebene]] · [[AG-06b Durchstoßpunkt Gerade–Ebene.pdf|A4]]
+- [[AG-06c Schnittgerade zweier Ebenen]] · [[AG-06c Schnittgerade zweier Ebenen.pdf|A4]]
+- [[AG-06d Ebene in Parameterform trifft Koordinatenform]] · [[AG-06d Ebene in Parameterform trifft Koordinatenform.pdf|A4]]
+<!-- verfahren:end -->
+
 ## Blätter
 - Lernblatt: [[AG-06 Lagebeziehungen mit Ebenen – Lernblatt]]
 - Übungsblatt: [[AG-06 Lagebeziehungen mit Ebenen – Übung]]

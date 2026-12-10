@@ -31,6 +31,11 @@ quellen:
 - [[AG-01 Koordinatensystem und Körper]]
 - [[AG-10 Abstände zu Ebenen]]
 
+<!-- verfahren:start -->
+## Verfahren (je ein A4-Blatt)
+- [[AG-12 Besonderes Viereck erkennen]] · [[AG-12 Besonderes Viereck erkennen.pdf|A4]]
+<!-- verfahren:end -->
+
 ## Blätter
 - Lernblatt: [[AG-12 Flächen und Volumina – Lernblatt]]
 - Übungsblatt: [[AG-12 Flächen und Volumina – Übung]]
